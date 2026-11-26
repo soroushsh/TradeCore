@@ -15,4 +15,15 @@ public class PersistenceModelTests
         Assert.Equal(4, risk.GetScale());
         Assert.Contains(entity.GetIndexes(), i => i.IsUnique && i.Properties.Select(p => p.Name).SequenceEqual(new[] { "UserId", "Name" }));
     }
+
+    [Fact]
+    public void SignalSubscriptionRequiresSourceOwnedBySameUser()
+    {
+        var options = new DbContextOptionsBuilder<TradeCoreDbContext>().UseNpgsql("Host=localhost;Database=tradecore;Username=placeholder").Options;
+        using var db = new TradeCoreDbContext(options);
+        var entity = db.Model.FindEntityType(typeof(SignalSubscription))!;
+        Assert.Contains(entity.GetForeignKeys(), fk => fk.PrincipalEntityType.ClrType == typeof(SignalSource)
+            && fk.Properties.Select(p => p.Name).SequenceEqual(new[] { "UserId", "SignalSourceId" })
+            && fk.PrincipalKey.Properties.Select(p => p.Name).SequenceEqual(new[] { "UserId", "Id" }));
+    }
 }

@@ -1,28 +1,32 @@
 # Project status
 
 ## Current phase
-Phase 0 and Phase 1 in progress; Phase 2 has not started.
+Phase 1 completed. Phase 2 has not started and requires user approval to begin.
 
 ## Completed work
-Verified SDK 10.0.404, Node 26.13.1, npm 11.20.0, Git 2.56.1 and PostgreSQL port readiness. Created a .NET solution, foundational projects, PostgreSQL context, provisional user/preferences/risk model, manual initial migration, health checks, User Secrets configuration, initial tests, and a Next.js skeleton.
+- Created and reviewed initial persistence entities for the requested foundation tables. Tenant-owned relationships use composite user-scoped foreign keys where modeled; financial decimals have explicit precision. The entities are schema foundations, not complete trading, Identity, encryption, or authorization implementations.
+- Installed the repository-local EF 10.0.15 tool. Replaced the unvalidated manual migration, which was never applied to the newly created database, with one EF-generated initial migration and snapshot. EF reports no pending model changes.
+- Authenticated using the existing User Secrets `ConnectionStrings:DefaultConnection`, created `tradecore` with explicit user approval, confirmed `public` had no tables, reviewed the forward SQL, and applied the initial migration. The target has 20 application tables and one EF history table, with one recorded migration. A rolled-back database check rejected a cross-user subscription foreign key.
+- Aligned the API configuration and example with the existing User Secrets key.
 
 ## In progress
-Authenticated database connectivity and migration validation. The initial migration has no EF model snapshot. The initial model covers only users, preferences and risk profiles; remaining requested entities are pending. The initial user entity is provisional and must be reconciled with ASP.NET Identity in Phase 2.
+No Phase 1 work in progress. ESLint 9 end-of-life is accepted as non-blocking technical debt.
 
 ## Pending work
-Complete Phase 1 model and schema, generate and verify a consistent migration and snapshot, configure credentials, verify database and run full backend/frontend checks. No database changes have been made. Phase 2 and later remain pending.
+- ESLint 9.39.5 is EOL and retained temporarily as non-blocking technical debt. Next.js and `eslint-config-next` are both 16.4.6; the lockfile and installed tree have `eslint-plugin-import` 2.32.0, `eslint-plugin-jsx-a11y` 6.10.2, and `eslint-plugin-react` 7.37.5. All three currently published latest releases exclude ESLint 10 in their peer ranges. Migrate after all three plugins support ESLint 10 and verify existing lint rules and functionality. No dependency changes were made.
+- Phase 2 and later remain pending. Future phases must flesh out the provisional entities, Identity, ownership checks in application queries, credential encryption, risk policies, and execution behavior before use.
 
 ## Files changed
-Root solution, global.json, AGENTS.md, .gitignore; src foundation projects; tests projects; frontend/tradecore-web; docs files.
+Domain entities, EF context and design-time factory, EF tool manifest, generated migration and snapshot, API connection key and example, persistence model test, and project documentation. The old un-applied manual migration was removed.
 
 ## Last build result
-`dotnet restore TradeCore.sln` and `dotnet build TradeCore.sln --no-restore` succeeded with zero warnings and errors after dependency updates. `npm install` (through create-next-app) and `npm run build` succeeded; the build ran TypeScript.
+Backend restore and build passed with zero warnings and errors in the previous Phase 1 work. On the latest frontend assessment, `npm install`, `npx tsc --noEmit`, and `npm run build` passed; the dependency lockfile was preserved.
 
 ## Last test result
-`dotnet test TradeCore.sln --no-build --no-restore` passed: one unit test and one health-check test. `npm run lint` passed. npm audit during installation found zero vulnerabilities.
+Backend tests previously passed: two unit tests and one health-check test. On the latest assessment, `npm run lint` passed and `npm ls` reported a valid ESLint dependency tree; `npm install` reported zero vulnerabilities. A separate PostgreSQL transaction test previously verified cross-user foreign-key rejection and rolled back its data. The generated migration was applied and its history verified.
 
 ## Known issues
-PostgreSQL authentication not configured. No EF CLI installed; migration was authored manually, is unvalidated and lacks a model snapshot. The initial domain model is incomplete. The generated frontend uses ESLint 9, which npm flagged as unsupported. No tenant isolation or authentication exists yet; do not expose this application as a trading service. The directory is not a Git repository.
+ESLint 9 remains unsupported and is accepted as non-blocking technical debt. The foundation is not a deployable multi-user trading service; Identity, application-level authorization, secret encryption, and trading are not implemented. The migration design-time factory reads `TRADECORE_MIGRATION_CONNECTION` if supplied and otherwise uses a password-free design-only connection string.
 
 ## Exact next task
-Complete dependency restore and checks, then finish the Phase 1 entity model and produce/verify an EF migration and snapshot; configure PostgreSQL credentials securely and verify connectivity before considering database changes.
+Await user approval before starting Phase 2. Revisit ESLint 10 when all three plugins declare compatibility; preserve and verify the existing rules.

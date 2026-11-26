@@ -1,8 +1,8 @@
 # Roadmap
 
-- Phase 0: Tool versions and TCP readiness checked; authenticated PostgreSQL connection pending.
-- Phase 1: In progress. Complete initial domain model and migration/snapshot, verify database connection and migration, and complete frontend and backend checks. Do not apply migrations without reviewing database state and user authorization for any destructive operation.
-- Phase 2: Identity and localization, pending.
+- Phase 0: Completed: tools and authenticated PostgreSQL connectivity verified.
+- Phase 1: Completed. Initial model, EF migration and snapshot created and applied to the explicitly approved new tradecore database; build and tests passed. ESLint 9 end-of-life is accepted as non-blocking technical debt.
+- Phase 2: Identity and localization, pending user approval to start.
 - Phase 3: Risk engine, pending.
 - Phase 4: Messaging, pending.
 - Phase 5: Exchange abstractions and paper trading, pending.
@@ -11,3 +11,5 @@
 - Phase 8: Telegram and frontend, pending.
 - Phase 9: Verified live exchange integrations, pending explicit approval for live trading.
 - Phase 10: Production readiness, pending.
+
+- Technical debt: Migrate to ESLint 10 once all three bundled plugins declare compatibility; preserve and verify existing lint rules and functionality.
