@@ -1,7 +1,7 @@
 # Project status
 
 ## Current phase
-Phase 2 real-browser verification is **DEFERRED**, not passed, by explicit user instruction. Phase 3 risk regression and Phase 4 messaging tests pass. Phase 5 persistence remains incomplete: a transaction plan and reconciliation guard exist, but the transactional store and execution integration do not.
+Phase 2 real-browser verification is **DEFERRED**, not passed, by explicit user instruction. Phase 3 risk regression and Phase 4 messaging tests pass. Phase 5 Stage 1 isolated exact arithmetic is implemented and tested. Persistence remains incomplete: a transaction plan and reconciliation guard exist, but the transactional store and execution integration do not.
 
 ## Current authorization: database permission freeze
 
@@ -19,9 +19,23 @@ Independent Phase 5 work eligible for a later implementation checkpoint without 
 2. Define trusted deterministic frame/specification/schedule contracts and explicit frame-age configuration validation without permissive defaults.
 3. Extend pure decimal, state-machine, reduce-only/OCO, ownership and transaction-plan tests as the contracts evolve. Offline/synchronized tests must never substitute for PostgreSQL evidence.
 
-Prior continuation authorized independent Phase 5 precision/validation work under this unchanged freeze. The current task is independent arithmetic review only, most recently focused on the concrete provider path, capacity certificate and residual posting contract. Stop for manual approval before implementation. Tests may use existing restricted read-only PostgreSQL checks; they may not provision, migrate, modify development data or bypass missing privileges. No execution is enabled.
+Current authorization is **Stage 1 isolated exact arithmetic implementation only**, followed by a stop for manual approval. PostgreSQL connections, including read-only checks, are forbidden in this stage. No EF/Npgsql mapping, ledger/store, matcher/execution integration, migration, permission or credential change is authorized. Earlier read-only database evidence is historical and was not rerun. No execution is enabled.
 
-## Latest Phase 5 checkpoint: independent verification of three arithmetic contracts
+## Latest Phase 5 checkpoint: Stage 1 exact arithmetic complete (2026-11-27)
+
+Implemented the isolated `TradeCore.Application.FinancialArithmetic` namespace in six new source files, with no package/project/interface/service-registration changes. PriceUnits and QuantityUnits use BigInteger at scale 28; MoneyUnits uses scale 112. Rational is GCD-normalized with positive denominator and default/zero=0/1. Exact coefficient/scale parsing, invariant nominal/component serialization and opt-in strict JSON use no CLR decimal/floating-point arithmetic or hidden compatibility conversions.
+
+Pure primitives cover exact typed arithmetic, rational comparison/cross-cancellation, signed floor/ceiling, tick/step alignment, notional/fees, rational margin, cumulative prefixes, fixed-anchor weighted allocation/rebase and exact residual decomposition. Anchor construction rejects inconsistent Pa/side/cost combinations that could not settle to integer book units at flat. No ledger, idempotency, position management or execution was implemented by these helpers.
+
+Validation: **full solution build passed, 0 warnings/errors**. Unit tests **281 passed, 0 failed, 0 skipped**: all 176 existing cases plus **105 new arithmetic cases**. Permitted integration selection **24 passed, 0 failed, 5 skipped**; **9 PostgreSQL cases excluded before execution**. The selected inventory was reviewed for connection paths; only offline/SQLite tests ran. The five existing ledger-schema/privilege skips remain unchanged. No PostgreSQL test, preflight or connection ran. RiskCalculator and MessageBuilder tests remain passing and source unchanged.
+
+New properties cover 2,000 rational identities, 200 wide-ratio cases, 400 exact unit/nominal round trips, 1,000 prefix partitions and **1,000 LONG/SHORT add/reduce histories with 3,489 reductions and 837 decreasing claims**. Tests also cover en-US/fa-IR, malformed/oversized/segmented JSON, beyond-CLR values, 10^-112 fees, delta/2 and delta/3, negative PNL, signed division, rebase and final-flat conservation. The final diagnostic Debug sample of 5,000 fixed-anchor evaluations with 2,048-bit input took **320 ms** on .NET 10.0.15 (earlier sample 539 ms); this is not a production capacity setting or benchmark guarantee.
+
+See `PHASE5_STAGE1_EXACT_ARITHMETIC.md` for APIs, failure behavior, exact test commands, exclusions and remaining risks. Input/work-budget primitives do not constitute the future admission certificate. Resource/profile/asset envelopes, benchmarks at actual operating limits, exact provider mappings, schema/counters/ledger seals, admin integration and committed PostgreSQL transaction tests remain outstanding. Existing 46 decimal mappings, snapshot/migrations/SQL, roles/grants/credentials and development data are unchanged. RiskCalculator SHA-256 remains `4209764C4FD3DE849E3D68AA6723150934D73D6A8B607F1415B00B261BF74531`.
+
+**Next recommendation, requiring separate approval:** Stage 2 offline versioned capacity-profile/certificate and bounded operation-trace implementation/benchmarks against this core. Keep persistence/execution disconnected; any EF/Npgsql or PostgreSQL scope requires explicit approval. Stage 1 is complete; Phase 5 is not. Paper/live execution and Phase 6 remain disabled. Stop and wait for manual approval.
+
+## Previous Phase 5 checkpoint: independent verification of three arithmetic contracts
 
 **Recommendation: APPROVE WITH CONDITIONS, for manual review only.** `PHASE5_ARITHMETIC_INDEPENDENT_VERIFICATION.md` contains the proofs/counterexamples, verification of every C01-C46 and T01-T24 item, missing regression cases and the focused continuation in section 9. The completed quantum/allocation review was not restarted. No proposed arithmetic implementation is approved or present.
 
