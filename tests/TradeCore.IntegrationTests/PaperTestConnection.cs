@@ -51,12 +51,23 @@ internal static class PaperTestConnection
             throw new InvalidOperationException("Paper test database identity or privileges are unsafe.");
     }
 
-    internal static async Task<NpgsqlConnection> OpenVerifiedAsync(IConfiguration configuration, CancellationToken cancellationToken = default)
+    internal static async Task<NpgsqlConnection> OpenVerifiedAsync(IConfiguration configuration, CancellationToken cancellationToken = default,
+        bool readOnly = false)
     {
-        var connection = new NpgsqlConnection(ReadConnection(configuration));
+        var settings = new NpgsqlConnectionStringBuilder(ReadConnection(configuration));
+        // Fixed client startup option, never caller-selected SQL/options or a credential change.
+        // Even the identity SELECT runs in a server-enforced read-only implicit transaction.
+        if (readOnly) settings.Options = "-c default_transaction_read_only=on";
+        var connection = new NpgsqlConnection(settings.ConnectionString);
         try
         {
             await connection.OpenAsync(cancellationToken);
+            if (readOnly)
+            {
+                await using var check = new NpgsqlCommand("SELECT current_setting('transaction_read_only')", connection);
+                if ((string?)await check.ExecuteScalarAsync(cancellationToken) != "on")
+                    throw new InvalidOperationException("Read-only connection required.");
+            }
             const string sql = """
                 SELECT current_database(), current_user, session_user,
                   r.rolsuper OR r.rolcreatedb OR r.rolcreaterole OR r.rolreplication OR r.rolbypassrls,

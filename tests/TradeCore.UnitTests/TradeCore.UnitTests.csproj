@@ -19,6 +19,8 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Compile Include="../Shared/ExactProviderFixture.cs" Link="ExactProviderFixture.cs" />
+    <ProjectReference Include="..\TradeCore.CapacityHarness\TradeCore.CapacityHarness.csproj" ReferenceOutputAssembly="false" />
     <ProjectReference Include="..\..\src\TradeCore.Domain\TradeCore.Domain.csproj" />
     <ProjectReference Include="..\..\src\TradeCore.Infrastructure\TradeCore.Infrastructure.csproj" />
     <ProjectReference Include="..\..\src\TradeCore.Messaging\TradeCore.Messaging.csproj" />

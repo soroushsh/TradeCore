@@ -82,4 +82,12 @@ public readonly struct Rational : IEquatable<Rational>, IComparable<Rational>
             throw new FormatException("A positive, reduced denominator is required.");
         return new(numerator, denominator);
     }
+
+    // Capacity engine only: its metered Euclid has already proved these invariants.
+    // Avoid an additional, unmetered normalization. No public conversion is introduced.
+    internal static Rational FromMeteredNormalization(BigInteger numerator, BigInteger denominator)
+        => new(numerator, denominator, normalized: true);
+
+    private Rational(BigInteger numerator, BigInteger denominator, bool normalized)
+    { Numerator = numerator; this.denominator = denominator; }
 }
