@@ -11,6 +11,59 @@
   <data name="NotFound" xml:space="preserve"><value>مورد موردنظر یافت نشد.</value></data>
   <data name="Forbidden" xml:space="preserve"><value>دسترسی مجاز نیست.</value></data>
   <data name="RequestFailed" xml:space="preserve"><value>درخواست انجام نشد.</value></data>
+  <data name="InvalidRiskPolicy" xml:space="preserve"><value>سیاست ریسک نامعتبر است.</value></data>
+  <data name="InvalidRiskProfile" xml:space="preserve"><value>پروفایل یا درخواست ریسک نامعتبر است.</value></data>
+  <data name="RiskAdjustment_leverage_capped_to_user_maximum" xml:space="preserve"><value>اهرم کانال به حداکثر تعیین‌شده توسط کاربر محدود شد.</value></data>
+  <data name="RiskAdjustment_leverage_fallback_to_user" xml:space="preserve"><value>به دلیل نبود اهرم کانال، اهرم کاربر استفاده شد.</value></data>
+  <data name="RiskAdjustment_risk_capped_to_user_maximum" xml:space="preserve"><value>ریسک کانال به حداکثر تعیین‌شده توسط کاربر محدود شد.</value></data>
+  <data name="RiskAdjustment_risk_fallback_to_user" xml:space="preserve"><value>به دلیل نبود ریسک کانال، ریسک کاربر استفاده شد.</value></data>
+  <data name="RiskReason_arithmetic_overflow" xml:space="preserve"><value>مقادیر ورودی از دقت پشتیبانی‌شده بیشتر هستند.</value></data>
+  <data name="RiskReason_daily_loss_limit" xml:space="preserve"><value>حداکثر زیان روزانه نقض می‌شود.</value></data>
+  <data name="RiskReason_exposure_limit" xml:space="preserve"><value>میزان مواجهه حساب از حد مجاز بیشتر می‌شود.</value></data>
+  <data name="RiskReason_insufficient_balance" xml:space="preserve"><value>موجودی حساب کافی نیست.</value></data>
+  <data name="RiskReason_insufficient_margin" xml:space="preserve"><value>مارجین موجود کافی نیست.</value></data>
+  <data name="RiskReason_invalid_account" xml:space="preserve"><value>مقادیر حساب نامعتبر هستند.</value></data>
+  <data name="RiskReason_invalid_contract" xml:space="preserve"><value>مشخصات قرارداد نامعتبر است.</value></data>
+  <data name="RiskReason_invalid_divisor" xml:space="preserve"><value>یکی از مقسوم‌علیه‌ها نامعتبر است.</value></data>
+  <data name="RiskReason_invalid_input" xml:space="preserve"><value>یکی از ورودی‌های ضروری نامعتبر است.</value></data>
+  <data name="RiskReason_invalid_leverage" xml:space="preserve"><value>اهرم انتخاب‌شده نامعتبر است.</value></data>
+  <data name="RiskReason_invalid_limits" xml:space="preserve"><value>محدودیت‌های ریسک نامعتبر هستند.</value></data>
+  <data name="RiskReason_invalid_policy_or_contract" xml:space="preserve"><value>سیاست یا نوع قرارداد پشتیبانی نمی‌شود.</value></data>
+  <data name="RiskReason_invalid_price_tick" xml:space="preserve"><value>قیمت با گام قیمت قرارداد مطابقت ندارد.</value></data>
+  <data name="RiskReason_invalid_risk" xml:space="preserve"><value>ریسک انتخاب‌شده نامعتبر است.</value></data>
+  <data name="RiskReason_invalid_slippage" xml:space="preserve"><value>لغزش تخمینی به قیمت نامعتبر منجر می‌شود.</value></data>
+  <data name="RiskReason_invalid_stop" xml:space="preserve"><value>قیمت توقف برای جهت معامله معتبر نیست.</value></data>
+  <data name="RiskReason_invalid_unit_loss" xml:space="preserve"><value>زیان تخمینی هر واحد نامعتبر است.</value></data>
+  <data name="RiskReason_invalid_user_risk" xml:space="preserve"><value>درصد ریسک کاربر نامعتبر است.</value></data>
+  <data name="RiskReason_leverage_limit" xml:space="preserve"><value>اهرم انتخاب‌شده از حد کاربر بیشتر است.</value></data>
+  <data name="RiskReason_minimum_margin" xml:space="preserve"><value>مارجین موجود کمتر از حداقل مجاز است.</value></data>
+  <data name="RiskReason_minimum_quantity" xml:space="preserve"><value>حجم مجاز کمتر از حداقل قرارداد است.</value></data>
+  <data name="RiskReason_missing_channel_leverage" xml:space="preserve"><value>اهرم کانال مشخص نشده است.</value></data>
+  <data name="RiskReason_missing_channel_risk" xml:space="preserve"><value>ریسک کانال مشخص نشده است.</value></data>
+  <data name="RiskReason_open_risk_limit" xml:space="preserve"><value>حداکثر ریسک باز نقض می‌شود.</value></data>
+  <data name="RiskReason_position_limit" xml:space="preserve"><value>حداکثر تعداد موقعیت‌های باز فرا رسیده است.</value></data>
+  <data name="RiskReason_position_notional_limit" xml:space="preserve"><value>ارزش موقعیت از حد مجاز بیشتر است.</value></data>
+  <data name="RiskReason_risk_budget_exceeded" xml:space="preserve"><value>زیان تخمینی از بودجه ریسک بیشتر است.</value></data>
+  <data name="RiskReason_risk_budget_limit" xml:space="preserve"><value>بودجه ریسک نامعتبر یا بیشتر از حد مجاز است.</value></data>
+  <data name="RiskReason_risk_limit" xml:space="preserve"><value>ریسک انتخاب‌شده از حد کاربر بیشتر است.</value></data>
+  <data name="RiskReason_system_leverage_limit" xml:space="preserve"><value>اهرم از حداکثر مجاز سیستم بیشتر است.</value></data>
+  <data name="RiskSystemLimitsMissing" xml:space="preserve"><value>محدودیت‌های ریسک سیستم تنظیم نشده‌اند.</value></data>
+  <data name="RiskReason_unsupported_margin_mode" xml:space="preserve"><value>حالت مارجین برای این قرارداد پشتیبانی نمی‌شود.</value></data>
+  <data name="RiskReason_risk_percent_limit" xml:space="preserve"><value>بودجه ریسک از حداکثر درصد مجاز بیشتر است.</value></data>
+  <data name="RiskProfileConflict" xml:space="preserve"><value>پروفایل ریسک تغییر کرده است. دوباره بارگذاری کنید.</value></data>
+  <data name="RiskReason_invalid_system_limits" xml:space="preserve"><value>محدودیت‌های سیستمی نامعتبر هستند.</value></data>
+  <data name="RiskReason_system_risk_percent_limit" xml:space="preserve"><value>ریسک از حداکثر درصد سیستمی بیشتر است.</value></data>
+  <data name="NotificationPreferenceConflict" xml:space="preserve"><value>تنظیم اعلان تغییر کرده است. دوباره بارگذاری کنید.</value></data>
+  <data name="NotificationError_delivery_failed" xml:space="preserve"><value>ارسال اعلان ناموفق بود.</value></data>
+  <data name="NotificationError_channel_unavailable" xml:space="preserve"><value>کانال اعلان در دسترس نیست.</value></data>
+  <data name="NotificationError_attempt_limit" xml:space="preserve"><value>حداکثر تعداد تلاش برای ارسال اعلان سپری شد.</value></data>
 </root>
+
+
+
+
+
+
+
 
 

@@ -21,6 +21,9 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\TradeCore.Domain\TradeCore.Domain.csproj" />
     <ProjectReference Include="..\..\src\TradeCore.Infrastructure\TradeCore.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\TradeCore.Messaging\TradeCore.Messaging.csproj" />
+    <ProjectReference Include="..\..\src\TradeCore.Exchange.Abstractions\TradeCore.Exchange.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\TradeCore.Exchange.Paper\TradeCore.Exchange.Paper.csproj" />
   </ItemGroup>
 
 </Project>

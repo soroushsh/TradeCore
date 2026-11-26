@@ -2,9 +2,11 @@
 
   <ItemGroup>
     <ProjectReference Include="..\TradeCore.Infrastructure\TradeCore.Infrastructure.csproj" />
+    <ProjectReference Include="..\TradeCore.Exchange.Paper\TradeCore.Exchange.Paper.csproj" />
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.2.0" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.15" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.0" />
     <PackageReference Include="Microsoft.OpenApi" Version="2.7.5" />

@@ -3,6 +3,7 @@
   <ItemGroup>
     <ProjectReference Include="..\TradeCore.Domain\TradeCore.Domain.csproj" />
     <ProjectReference Include="..\TradeCore.Application\TradeCore.Application.csproj" />
+    <ProjectReference Include="..\TradeCore.Messaging\TradeCore.Messaging.csproj" />
   </ItemGroup>
 
   <ItemGroup>

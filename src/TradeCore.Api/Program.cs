@@ -7,10 +7,17 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.Extensions.Localization;
 using TradeCore.Api;
+using TradeCore.Application.Risk;
+using FluentValidation;
+using System.Text.Json.Serialization;
 using TradeCore.Infrastructure.Persistence;
 
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddOpenApi();
+builder.Services.ConfigureHttpJsonOptions(options => { options.SerializerOptions.Encoder = System.Text.Encodings.Web.JavaScriptEncoder.Default; options.SerializerOptions.Converters.Add(new DecimalStringConverter()); options.SerializerOptions.Converters.Add(new JsonStringEnumConverter(allowIntegerValues: false)); });
+builder.Services.AddScoped<IRiskCalculator, RiskCalculator>();
+builder.Services.AddScoped<IValidator<RiskProfileInput>, RiskProfileInputValidator>();
+builder.Services.AddTradeCoreMessaging(builder.Configuration);
 builder.Services.AddLocalization();
 builder.Services.Configure<RequestLocalizationOptions>(options => options.SetDefaultCulture("en-US").AddSupportedCultures("en-US", "fa-IR").AddSupportedUICultures("en-US", "fa-IR"));
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
@@ -60,8 +67,11 @@ app.UseRateLimiter(); app.UseAuthentication(); app.UseAuthorization();
 app.MapHealthChecks("/health/live", new() { Predicate = _ => false });
 app.MapHealthChecks("/health/ready");
 app.MapIdentityEndpoints();
+app.MapRiskEndpoints();
+app.MapNotificationEndpoints();
 app.Run();
 public partial class Program;
+
 
 
 

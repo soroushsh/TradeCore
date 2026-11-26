@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>2.0</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Welcome" xml:space="preserve"><value>Welcome, {User}.</value></data>
+  <data name="SignalReceived" xml:space="preserve"><value>Signal received: {Symbol}, {Direction}.</value></data>
+  <data name="TradeOpened" xml:space="preserve"><value>Trade opened: {Symbol}, quantity {Quantity}, entry {Price}.</value></data>
+  <data name="TradeRejected" xml:space="preserve"><value>Trade rejected: {Symbol}. Reason: {Reason}.</value></data>
+  <data name="TradePartiallyFilled" xml:space="preserve"><value>Partially filled: {Symbol}, filled {Filled} of {Quantity}.</value></data>
+  <data name="StopLossUpdated" xml:space="preserve"><value>Stop loss updated: {Symbol}, {Price}.</value></data>
+  <data name="TakeProfitReached" xml:space="preserve"><value>Take profit reached: {Symbol}, {Price}.</value></data>
+  <data name="PositionClosed" xml:space="preserve"><value>Position closed: {Symbol}, profit or loss {Pnl}.</value></data>
+  <data name="DailyLossLimitReached" xml:space="preserve"><value>Daily loss limit reached: {Amount}.</value></data>
+  <data name="ExchangeDisconnected" xml:space="preserve"><value>Exchange disconnected: {Exchange}.</value></data>
+  <data name="ExecutionFailed" xml:space="preserve"><value>Execution failed: {Symbol}. Reason: {Reason}.</value></data>
+  <data name="ManualConfirmationRequired" xml:space="preserve"><value>Confirmation required: {Symbol}, {Direction}.</value></data>
+  <data name="Action_Confirm" xml:space="preserve"><value>Confirm</value></data><data name="Action_Cancel" xml:space="preserve"><value>Cancel</value></data>
+</root>

@@ -11,6 +11,58 @@
   <data name="NotFound" xml:space="preserve"><value>Resource not found.</value></data>
   <data name="Forbidden" xml:space="preserve"><value>Access denied.</value></data>
   <data name="RequestFailed" xml:space="preserve"><value>The request could not be completed.</value></data>
+  <data name="InvalidRiskPolicy" xml:space="preserve"><value>The risk policy is invalid.</value></data>
+  <data name="InvalidRiskProfile" xml:space="preserve"><value>The risk profile or request is invalid.</value></data>
+  <data name="RiskAdjustment_leverage_capped_to_user_maximum" xml:space="preserve"><value>Channel leverage was capped to the configured user maximum.</value></data>
+  <data name="RiskAdjustment_leverage_fallback_to_user" xml:space="preserve"><value>User leverage was used because channel leverage was missing.</value></data>
+  <data name="RiskAdjustment_risk_capped_to_user_maximum" xml:space="preserve"><value>Channel risk was capped to the configured user maximum.</value></data>
+  <data name="RiskAdjustment_risk_fallback_to_user" xml:space="preserve"><value>User risk was used because channel risk was missing.</value></data>
+  <data name="RiskReason_arithmetic_overflow" xml:space="preserve"><value>Input values exceed supported precision.</value></data>
+  <data name="RiskReason_daily_loss_limit" xml:space="preserve"><value>The daily loss limit would be exceeded.</value></data>
+  <data name="RiskReason_exposure_limit" xml:space="preserve"><value>Account exposure would exceed the limit.</value></data>
+  <data name="RiskReason_insufficient_balance" xml:space="preserve"><value>Balance is insufficient.</value></data>
+  <data name="RiskReason_insufficient_margin" xml:space="preserve"><value>Available margin is insufficient.</value></data>
+  <data name="RiskReason_invalid_account" xml:space="preserve"><value>Account values are invalid.</value></data>
+  <data name="RiskReason_invalid_contract" xml:space="preserve"><value>The contract specifications are invalid.</value></data>
+  <data name="RiskReason_invalid_divisor" xml:space="preserve"><value>A required divisor is invalid.</value></data>
+  <data name="RiskReason_invalid_input" xml:space="preserve"><value>A required input is invalid.</value></data>
+  <data name="RiskReason_invalid_leverage" xml:space="preserve"><value>Selected leverage is invalid.</value></data>
+  <data name="RiskReason_invalid_limits" xml:space="preserve"><value>Risk limits are invalid.</value></data>
+  <data name="RiskReason_invalid_policy_or_contract" xml:space="preserve"><value>The policy or contract type is unsupported.</value></data>
+  <data name="RiskReason_invalid_price_tick" xml:space="preserve"><value>A price does not match the contract tick.</value></data>
+  <data name="RiskReason_invalid_risk" xml:space="preserve"><value>Selected risk is invalid.</value></data>
+  <data name="RiskReason_invalid_slippage" xml:space="preserve"><value>Estimated slippage results in an invalid price.</value></data>
+  <data name="RiskReason_invalid_stop" xml:space="preserve"><value>The stop price is invalid for the direction.</value></data>
+  <data name="RiskReason_invalid_unit_loss" xml:space="preserve"><value>The estimated loss per unit is invalid.</value></data>
+  <data name="RiskReason_invalid_user_risk" xml:space="preserve"><value>The user risk percentage is invalid.</value></data>
+  <data name="RiskReason_leverage_limit" xml:space="preserve"><value>Selected leverage exceeds the user limit.</value></data>
+  <data name="RiskReason_minimum_margin" xml:space="preserve"><value>Available margin is below the minimum.</value></data>
+  <data name="RiskReason_minimum_quantity" xml:space="preserve"><value>The safe quantity is below the contract minimum.</value></data>
+  <data name="RiskReason_missing_channel_leverage" xml:space="preserve"><value>Channel leverage is missing.</value></data>
+  <data name="RiskReason_missing_channel_risk" xml:space="preserve"><value>Channel risk is missing.</value></data>
+  <data name="RiskReason_open_risk_limit" xml:space="preserve"><value>The open risk limit would be exceeded.</value></data>
+  <data name="RiskReason_position_limit" xml:space="preserve"><value>The open position limit is reached.</value></data>
+  <data name="RiskReason_position_notional_limit" xml:space="preserve"><value>Position notional exceeds the limit.</value></data>
+  <data name="RiskReason_risk_budget_exceeded" xml:space="preserve"><value>Estimated loss exceeds the risk budget.</value></data>
+  <data name="RiskReason_risk_budget_limit" xml:space="preserve"><value>The risk budget is invalid or exceeds a hard limit.</value></data>
+  <data name="RiskReason_risk_limit" xml:space="preserve"><value>Selected risk exceeds the user limit.</value></data>
+  <data name="RiskReason_system_leverage_limit" xml:space="preserve"><value>The system leverage limit is exceeded.</value></data>
+  <data name="RiskSystemLimitsMissing" xml:space="preserve"><value>System risk limits are not configured.</value></data>
+  <data name="RiskReason_unsupported_margin_mode" xml:space="preserve"><value>The selected margin mode is not supported by the contract.</value></data>
+  <data name="RiskReason_risk_percent_limit" xml:space="preserve"><value>The risk budget exceeds the maximum percentage.</value></data>
+  <data name="RiskProfileConflict" xml:space="preserve"><value>The risk profile has changed. Reload and try again.</value></data>
+  <data name="RiskReason_invalid_system_limits" xml:space="preserve"><value>System risk limits are invalid.</value></data>
+  <data name="RiskReason_system_risk_percent_limit" xml:space="preserve"><value>Risk exceeds the system maximum percentage.</value></data>
+  <data name="NotificationPreferenceConflict" xml:space="preserve"><value>The notification preference has changed. Reload and try again.</value></data>
+  <data name="NotificationError_delivery_failed" xml:space="preserve"><value>Notification delivery failed.</value></data>
+  <data name="NotificationError_channel_unavailable" xml:space="preserve"><value>The notification channel is unavailable.</value></data>
+  <data name="NotificationError_attempt_limit" xml:space="preserve"><value>The notification delivery retry limit was reached.</value></data>
 </root>
+
+
+
+
+
+
 
 

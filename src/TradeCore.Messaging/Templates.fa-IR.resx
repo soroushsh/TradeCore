@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>2.0</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="Welcome" xml:space="preserve"><value>خوش آمدید، {User}.</value></data>
+  <data name="SignalReceived" xml:space="preserve"><value>سیگنال دریافت شد: {Symbol}، {Direction}.</value></data>
+  <data name="TradeOpened" xml:space="preserve"><value>معامله باز شد: {Symbol}، حجم {Quantity}، ورود {Price}.</value></data>
+  <data name="TradeRejected" xml:space="preserve"><value>معامله رد شد: {Symbol}. دلیل: {Reason}.</value></data>
+  <data name="TradePartiallyFilled" xml:space="preserve"><value>تکمیل جزئی: {Symbol}، مقدار {Filled} از {Quantity}.</value></data>
+  <data name="StopLossUpdated" xml:space="preserve"><value>حد ضرر به‌روزرسانی شد: {Symbol}، {Price}.</value></data>
+  <data name="TakeProfitReached" xml:space="preserve"><value>حد سود رسید: {Symbol}، {Price}.</value></data>
+  <data name="PositionClosed" xml:space="preserve"><value>موقعیت بسته شد: {Symbol}، سود یا زیان {Pnl}.</value></data>
+  <data name="DailyLossLimitReached" xml:space="preserve"><value>حد زیان روزانه رسید: {Amount}.</value></data>
+  <data name="ExchangeDisconnected" xml:space="preserve"><value>اتصال صرافی قطع شد: {Exchange}.</value></data>
+  <data name="ExecutionFailed" xml:space="preserve"><value>اجرای معامله ناموفق بود: {Symbol}. دلیل: {Reason}.</value></data>
+  <data name="ManualConfirmationRequired" xml:space="preserve"><value>تأیید لازم است: {Symbol}، {Direction}.</value></data>
+  <data name="Action_Confirm" xml:space="preserve"><value>تأیید</value></data><data name="Action_Cancel" xml:space="preserve"><value>لغو</value></data>
+</root>
