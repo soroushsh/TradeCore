@@ -531,6 +531,565 @@ namespace TradeCore.Infrastructure.Persistence.Migrations
                     b.ToTable("OutboxMessages");
                 });
 
+            modelBuilder.Entity("TradeCore.Domain.PaperAccount", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<decimal>("Available")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<decimal>("Balance")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<decimal>("DeficitLiability")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<long>("JournalSequence")
+                        .HasColumnType("bigint");
+
+                    b.Property<decimal>("OrderReserved")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<decimal>("PositionMargin")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<decimal>("ReservedMargin")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid");
+
+                    b.Property<long>("Version")
+                        .IsConcurrencyToken()
+                        .HasColumnType("bigint");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("PaperAccounts", t =>
+                        {
+                            t.HasCheckConstraint("CK_PaperAccounts_Margin", "\"Balance\" >= 0 AND \"ReservedMargin\" >= 0 AND \"ReservedMargin\" <= \"Balance\"");
+
+                            t.HasCheckConstraint("CK_PaperAccounts_Projection", "\"Available\" >= 0 AND \"OrderReserved\" >= 0 AND \"PositionMargin\" >= 0 AND \"DeficitLiability\" >= 0 AND \"JournalSequence\" >= 0 AND \"ReservedMargin\" = \"OrderReserved\" + \"PositionMargin\" AND \"Balance\" = \"Available\" + \"ReservedMargin\"");
+                        });
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperBalanceEntry", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<Guid>("AccountId")
+                        .HasColumnType("uuid");
+
+                    b.Property<decimal>("BalanceChange")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<DateTime>("CreatedAtUtc")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<Guid?>("FillId")
+                        .HasColumnType("uuid");
+
+                    b.Property<decimal>("MarginChange")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<string>("OperationKey")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("character varying(128)");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid");
+
+                    b.HasKey("Id");
+
+                    b.HasAlternateKey("UserId", "Id");
+
+                    b.HasIndex("UserId", "AccountId", "FillId")
+                        .IsUnique();
+
+                    b.HasIndex("UserId", "AccountId", "OperationKey")
+                        .IsUnique();
+
+                    b.ToTable("PaperBalanceEntries");
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperFill", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<Guid>("AccountId")
+                        .HasColumnType("uuid");
+
+                    b.Property<DateTime>("CreatedAtUtc")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<decimal>("Fee")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<string>("FillKey")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("character varying(128)");
+
+                    b.Property<Guid>("OrderId")
+                        .HasColumnType("uuid");
+
+                    b.Property<Guid>("PositionId")
+                        .HasColumnType("uuid");
+
+                    b.Property<decimal>("Price")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<decimal>("Quantity")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<decimal>("RealizedPnl")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid");
+
+                    b.HasKey("Id");
+
+                    b.HasAlternateKey("UserId", "Id");
+
+                    b.HasIndex("UserId", "AccountId", "PositionId");
+
+                    b.HasIndex("UserId", "AccountId", "OrderId", "FillKey")
+                        .IsUnique();
+
+                    b.ToTable("PaperFills", t =>
+                        {
+                            t.HasCheckConstraint("CK_PaperFills_Values", "\"Quantity\" > 0 AND \"Price\" > 0 AND \"Fee\" >= 0");
+                        });
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperFundingAudit", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<Guid>("AccountId")
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("Action")
+                        .IsRequired()
+                        .HasMaxLength(32)
+                        .HasColumnType("character varying(32)");
+
+                    b.Property<Guid>("ActorId")
+                        .HasColumnType("uuid");
+
+                    b.Property<decimal>("Amount")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<DateTime>("CreatedAtUtc")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("IdempotencyKey")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("character varying(128)");
+
+                    b.Property<Guid>("JournalId")
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("Reason")
+                        .IsRequired()
+                        .HasMaxLength(512)
+                        .HasColumnType("character varying(512)");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid");
+
+                    b.HasKey("Id");
+
+                    b.HasAlternateKey("UserId", "Id");
+
+                    b.HasIndex("ActorId");
+
+                    b.HasIndex("JournalId")
+                        .IsUnique();
+
+                    b.HasIndex("UserId", "AccountId", "IdempotencyKey")
+                        .IsUnique();
+
+                    b.HasIndex("UserId", "AccountId", "JournalId");
+
+                    b.ToTable("PaperFundingAudits", t =>
+                        {
+                            t.HasCheckConstraint("CK_PaperFundingAudits_Values", "\"Action\" IN ('Funding','DeficitSettlement') AND \"Amount\" > 0 AND \"Amount\" <= 999999999999999999 AND length(trim(\"Reason\")) > 0 AND length(trim(\"IdempotencyKey\")) > 0");
+                        });
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperJournal", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<Guid>("AccountId")
+                        .HasColumnType("uuid");
+
+                    b.Property<DateTime>("CreatedAtUtc")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("Kind")
+                        .IsRequired()
+                        .HasMaxLength(32)
+                        .HasColumnType("character varying(32)");
+
+                    b.Property<string>("OperationKey")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("character varying(128)");
+
+                    b.Property<long>("Sequence")
+                        .HasColumnType("bigint");
+
+                    b.Property<long>("TransactionId")
+                        .HasColumnType("bigint");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid");
+
+                    b.HasKey("Id");
+
+                    b.HasAlternateKey("UserId", "Id");
+
+                    b.HasIndex("UserId", "AccountId", "Sequence")
+                        .IsUnique();
+
+                    b.HasIndex("UserId", "AccountId", "OperationKey", "Kind")
+                        .IsUnique();
+
+                    b.ToTable("PaperJournals", t =>
+                        {
+                            t.HasCheckConstraint("CK_PaperJournals_AllowedKind", "\"Kind\" IN ('Funding','DeficitSettlement')");
+
+                            t.HasCheckConstraint("CK_PaperJournals_Values", "length(trim(\"OperationKey\")) > 0 AND length(trim(\"Kind\")) > 0 AND \"Sequence\" > 0 AND \"TransactionId\" > 0");
+                        });
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperJournalLine", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<Guid>("AccountId")
+                        .HasColumnType("uuid");
+
+                    b.Property<decimal>("Amount")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<Guid>("JournalId")
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("LedgerAccount")
+                        .IsRequired()
+                        .HasMaxLength(32)
+                        .HasColumnType("character varying(32)");
+
+                    b.Property<int>("LineNumber")
+                        .HasColumnType("integer");
+
+                    b.Property<string>("Side")
+                        .IsRequired()
+                        .HasMaxLength(6)
+                        .HasColumnType("character varying(6)");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid");
+
+                    b.HasKey("Id");
+
+                    b.HasAlternateKey("UserId", "Id");
+
+                    b.HasIndex("JournalId", "LineNumber")
+                        .IsUnique();
+
+                    b.HasIndex("UserId", "AccountId", "JournalId");
+
+                    b.ToTable("PaperJournalLines", t =>
+                        {
+                            t.HasCheckConstraint("CK_PaperJournalLines_Values", "\"LineNumber\" > 0 AND \"Amount\" > 0 AND \"Amount\" <= 999999999999999999 AND \"Side\" IN ('Debit','Credit') AND \"LedgerAccount\" IN ('Available','OrderReserved','PositionMargin','DeficitLiability','SimulationFunding','FeeExpense','PnlClearing')");
+                        });
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperOrder", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<Guid>("AccountId")
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("ClientOrderId")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("character varying(128)");
+
+                    b.Property<decimal>("FilledQuantity")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<string>("Kind")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("character varying(256)");
+
+                    b.Property<Guid?>("PositionId")
+                        .HasColumnType("uuid");
+
+                    b.Property<decimal>("Quantity")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<string>("RequestHash")
+                        .IsRequired()
+                        .HasMaxLength(64)
+                        .HasColumnType("character varying(64)");
+
+                    b.Property<decimal>("ReservedMargin")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<Guid>("RiskDecisionId")
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("Side")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("character varying(256)");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("character varying(256)");
+
+                    b.Property<string>("Symbol")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("character varying(256)");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid");
+
+                    b.HasKey("Id");
+
+                    b.HasAlternateKey("UserId", "Id");
+
+                    b.HasIndex("UserId", "RiskDecisionId");
+
+                    b.HasIndex("UserId", "AccountId", "ClientOrderId")
+                        .IsUnique();
+
+                    b.HasIndex("UserId", "AccountId", "PositionId");
+
+                    b.ToTable("PaperOrders", t =>
+                        {
+                            t.HasCheckConstraint("CK_PaperOrders_Integrity", "\"Side\" IN ('Long','Short') AND \"Kind\" IN ('Market','Limit') AND \"Status\" IN ('Pending','New','PartiallyFilled','Filled','Cancelled','Rejected','Expired') AND length(trim(\"Symbol\")) > 0");
+
+                            t.HasCheckConstraint("CK_PaperOrders_Values", "\"Quantity\" > 0 AND \"FilledQuantity\" >= 0 AND \"FilledQuantity\" <= \"Quantity\" AND \"ReservedMargin\" >= 0");
+                        });
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperPosition", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<Guid>("AccountId")
+                        .HasColumnType("uuid");
+
+                    b.Property<decimal>("AverageEntryPrice")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<bool>("IsOpen")
+                        .HasColumnType("boolean");
+
+                    b.Property<decimal>("Leverage")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<decimal>("Multiplier")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<decimal>("PriceTick")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<decimal>("Quantity")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<decimal>("QuantityStep")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<decimal>("RealizedPnl")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<decimal>("ReservedMargin")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<string>("Side")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("character varying(256)");
+
+                    b.Property<string>("Symbol")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("character varying(256)");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid");
+
+                    b.Property<long>("Version")
+                        .IsConcurrencyToken()
+                        .HasColumnType("bigint");
+
+                    b.HasKey("Id");
+
+                    b.HasAlternateKey("UserId", "Id");
+
+                    b.HasIndex("UserId", "AccountId", "Symbol")
+                        .IsUnique()
+                        .HasFilter("\"IsOpen\" = TRUE");
+
+                    b.ToTable("PaperPositions", t =>
+                        {
+                            t.HasCheckConstraint("CK_PaperPositions_Integrity", "\"Side\" IN ('Long','Short') AND length(trim(\"Symbol\")) > 0 AND \"AverageEntryPrice\" > 0 AND CASE WHEN \"QuantityStep\" > 0 THEN mod(\"Quantity\", \"QuantityStep\") = 0 ELSE FALSE END");
+
+                            t.HasCheckConstraint("CK_PaperPositions_Values", "\"Quantity\" >= 0 AND \"QuantityStep\" > 0 AND \"PriceTick\" > 0 AND \"ReservedMargin\" >= 0 AND \"Leverage\" > 0 AND \"Multiplier\" > 0 AND (\"IsOpen\" = (\"Quantity\" > 0))");
+                        });
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperProtection", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<Guid>("AccountId")
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("Kind")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("character varying(256)");
+
+                    b.Property<Guid>("PositionId")
+                        .HasColumnType("uuid");
+
+                    b.Property<decimal>("Quantity")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<long>("Sequence")
+                        .HasColumnType("bigint");
+
+                    b.Property<string>("Side")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("character varying(256)");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("character varying(256)");
+
+                    b.Property<decimal>("TriggerPrice")
+                        .HasPrecision(28, 10)
+                        .HasColumnType("numeric(28,10)");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid");
+
+                    b.HasKey("Id");
+
+                    b.HasAlternateKey("UserId", "Id");
+
+                    b.HasIndex("UserId", "AccountId", "PositionId", "Sequence")
+                        .IsUnique();
+
+                    b.ToTable("PaperProtections", t =>
+                        {
+                            t.HasCheckConstraint("CK_PaperProtections_Integrity", "\"Kind\" IN ('StopLoss','TakeProfit') AND \"Side\" IN ('Buy','Sell') AND \"Status\" IN ('Active','Filled','Cancelled') AND (\"Status\" <> 'Active' OR \"Quantity\" > 0) AND \"Sequence\" > 0");
+
+                            t.HasCheckConstraint("CK_PaperProtections_Values", "\"TriggerPrice\" > 0 AND \"Quantity\" >= 0");
+                        });
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperReceipt", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<Guid>("AccountId")
+                        .HasColumnType("uuid");
+
+                    b.Property<DateTime>("CreatedAtUtc")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("IdempotencyKey")
+                        .IsRequired()
+                        .HasMaxLength(128)
+                        .HasColumnType("character varying(128)");
+
+                    b.Property<string>("RequestHash")
+                        .IsRequired()
+                        .HasMaxLength(64)
+                        .HasColumnType("character varying(64)");
+
+                    b.Property<string>("ResponseJson")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("jsonb");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid");
+
+                    b.HasKey("Id");
+
+                    b.HasAlternateKey("UserId", "Id");
+
+                    b.HasIndex("UserId", "AccountId", "IdempotencyKey")
+                        .IsUnique();
+
+                    b.ToTable("PaperReceipts");
+                });
+
             modelBuilder.Entity("TradeCore.Domain.Position", b =>
                 {
                     b.Property<Guid>("Id")
@@ -586,8 +1145,6 @@ namespace TradeCore.Infrastructure.Persistence.Migrations
                         .HasColumnType("uuid");
 
                     b.HasKey("Id");
-
-                    b.HasAlternateKey("UserId", "Id");
 
                     b.HasIndex("UserId", "CreatedAtUtc");
 
@@ -1205,6 +1762,219 @@ namespace TradeCore.Infrastructure.Persistence.Migrations
                     b.HasOne("TradeCore.Domain.TradeExecution", null)
                         .WithMany()
                         .HasForeignKey("UserId", "TradeExecutionId")
+                        .HasPrincipalKey("UserId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperAccount", b =>
+                {
+                    b.HasOne("TradeCore.Domain.User", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperBalanceEntry", b =>
+                {
+                    b.HasOne("TradeCore.Domain.User", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperAccount", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId")
+                        .HasPrincipalKey("UserId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperFill", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId", "FillId")
+                        .HasPrincipalKey("UserId", "AccountId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict);
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperFill", b =>
+                {
+                    b.HasOne("TradeCore.Domain.User", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperAccount", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId")
+                        .HasPrincipalKey("UserId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperOrder", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId", "OrderId")
+                        .HasPrincipalKey("UserId", "AccountId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperPosition", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId", "PositionId")
+                        .HasPrincipalKey("UserId", "AccountId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperFundingAudit", b =>
+                {
+                    b.HasOne("TradeCore.Infrastructure.Persistence.ApplicationUser", null)
+                        .WithMany()
+                        .HasForeignKey("ActorId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.User", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperAccount", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId")
+                        .HasPrincipalKey("UserId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperJournal", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId", "JournalId")
+                        .HasPrincipalKey("UserId", "AccountId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperJournal", b =>
+                {
+                    b.HasOne("TradeCore.Domain.User", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperAccount", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId")
+                        .HasPrincipalKey("UserId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperJournalLine", b =>
+                {
+                    b.HasOne("TradeCore.Domain.User", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperAccount", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId")
+                        .HasPrincipalKey("UserId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperJournal", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId", "JournalId")
+                        .HasPrincipalKey("UserId", "AccountId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperOrder", b =>
+                {
+                    b.HasOne("TradeCore.Domain.User", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperAccount", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId")
+                        .HasPrincipalKey("UserId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.RiskDecisionRecord", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "RiskDecisionId")
+                        .HasPrincipalKey("UserId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperPosition", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId", "PositionId")
+                        .HasPrincipalKey("UserId", "AccountId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict);
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperPosition", b =>
+                {
+                    b.HasOne("TradeCore.Domain.User", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperAccount", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId")
+                        .HasPrincipalKey("UserId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperProtection", b =>
+                {
+                    b.HasOne("TradeCore.Domain.User", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperAccount", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId")
+                        .HasPrincipalKey("UserId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperPosition", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId", "PositionId")
+                        .HasPrincipalKey("UserId", "AccountId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+                });
+
+            modelBuilder.Entity("TradeCore.Domain.PaperReceipt", b =>
+                {
+                    b.HasOne("TradeCore.Domain.User", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("TradeCore.Domain.PaperAccount", null)
+                        .WithMany()
+                        .HasForeignKey("UserId", "AccountId")
                         .HasPrincipalKey("UserId", "Id")
                         .OnDelete(DeleteBehavior.Restrict)
                         .IsRequired();

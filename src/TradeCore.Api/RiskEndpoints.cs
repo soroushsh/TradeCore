@@ -6,6 +6,7 @@ using FluentValidation;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Localization;
 using TradeCore.Application.Risk;
+using TradeCore.Application.Precision;
 using TradeCore.Domain;
 using TradeCore.Infrastructure.Persistence;
 
@@ -100,7 +101,7 @@ public static class RiskEndpoints
     }
     private static SystemRiskLimits? ReadSystemLimits(IConfiguration config)
     {
-        bool Read(string key, out decimal value) => decimal.TryParse(config["Risk:System:"+key],NumberStyles.Number,CultureInfo.InvariantCulture,out value);
+        bool Read(string key, out decimal value) => DecimalPrecision.TryParseExact(config["Risk:System:"+key], out value);
         if (!Read("MaxRiskPercent",out var percent) || percent<=0 || percent>100 || !Read("MaxRiskUsdt",out var amount) || amount<=0 || !Read("MaxLeverage",out var leverage) || leverage<=0 || !Read("MaxDailyLoss",out var daily) || daily<=0 || !Read("MaxOpenRisk",out var openRisk) || openRisk<=0 || !int.TryParse(config["Risk:System:MaxPositions"],NumberStyles.Integer,CultureInfo.InvariantCulture,out var positions) || positions<=0 || !Read("MaxExposure",out var exposure) || exposure<=0 || !Read("MinAvailableMargin",out var reserve) || reserve<0 || !Read("MaxPositionNotional",out var notional) || notional<=0) return null;
         return new(percent,amount,leverage,daily,openRisk,positions,exposure,reserve,notional);
     }

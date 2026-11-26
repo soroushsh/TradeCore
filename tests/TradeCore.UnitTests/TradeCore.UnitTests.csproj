@@ -24,6 +24,7 @@
     <ProjectReference Include="..\..\src\TradeCore.Messaging\TradeCore.Messaging.csproj" />
     <ProjectReference Include="..\..\src\TradeCore.Exchange.Abstractions\TradeCore.Exchange.Abstractions.csproj" />
     <ProjectReference Include="..\..\src\TradeCore.Exchange.Paper\TradeCore.Exchange.Paper.csproj" />
+    <ProjectReference Include="..\..\src\TradeCore.DbMigrator\TradeCore.DbMigrator.csproj" />
   </ItemGroup>
 
 </Project>
