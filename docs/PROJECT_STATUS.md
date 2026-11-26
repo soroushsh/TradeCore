@@ -1,32 +1,34 @@
 # Project status
 
 ## Current phase
-Phase 1 completed. Phase 2 has not started and requires user approval to begin.
+Phase 2 implemented; browser end-to-end verification is pending. Phase 3 has not started.
 
 ## Completed work
-- Created and reviewed initial persistence entities for the requested foundation tables. Tenant-owned relationships use composite user-scoped foreign keys where modeled; financial decimals have explicit precision. The entities are schema foundations, not complete trading, Identity, encryption, or authorization implementations.
-- Installed the repository-local EF 10.0.15 tool. Replaced the unvalidated manual migration, which was never applied to the newly created database, with one EF-generated initial migration and snapshot. EF reports no pending model changes.
-- Authenticated using the existing User Secrets `ConnectionStrings:DefaultConnection`, created `tradecore` with explicit user approval, confirmed `public` had no tables, reviewed the forward SQL, and applied the initial migration. The target has 20 application tables and one EF history table, with one recorded migration. A rolled-back database check rejected a cross-user subscription foreign key.
-- Aligned the API configuration and example with the existing User Secrets key.
+- ASP.NET Core Identity registration, password policy and lockout, login, JWT authentication, refresh rotation and logout. Refresh tokens are hashed at rest, rotated with optimistic concurrency, and sent through HttpOnly cookies. Access tokens are checked against the active session and current account status and roles.
+- User/Admin roles, authorization policies, self-owned profiles and preferences, and cross-user denial. Preferences include language and time zone.
+- English and Persian resource-backed API errors; next-intl dictionaries, RTL/LTR, localized frontend navigation and authentication forms, language switcher, and persisted language preference synchronized to the signed-in account.
+- Applied the reviewed, additive Identity migration to the existing local tradecore database. No initial migration was changed. Local JWT settings are in .NET User Secrets; no credentials are committed.
 
 ## In progress
-No Phase 1 work in progress. ESLint 9 end-of-life is accepted as non-blocking technical debt.
+Browser authentication verification remains in progress. Computer-use and browser-control runtimes both failed to initialize with a kernel-assets path error. Exact manual steps are in `docs/PHASE2_HTTPS_VERIFICATION.md`.
 
 ## Pending work
-- ESLint 9.39.5 is EOL and retained temporarily as non-blocking technical debt. Next.js and `eslint-config-next` are both 16.4.6; the lockfile and installed tree have `eslint-plugin-import` 2.32.0, `eslint-plugin-jsx-a11y` 6.10.2, and `eslint-plugin-react` 7.37.5. All three currently published latest releases exclude ESLint 10 in their peer ranges. Migrate after all three plugins support ESLint 10 and verify existing lint rules and functionality. No dependency changes were made.
-- Phase 2 and later remain pending. Future phases must flesh out the provisional entities, Identity, ownership checks in application queries, credential encryption, risk policies, and execution behavior before use.
+- Phase 3 and later remain pending. Do not start Phase 3 automatically.
+- ESLint 9.39.5 remains accepted, non-blocking end-of-life technical debt; migrate when all three affected Next.js lint plugins support ESLint 10, retaining existing rules.
 
 ## Files changed
-Domain entities, EF context and design-time factory, EF tool manifest, generated migration and snapshot, API connection key and example, persistence model test, and project documentation. The old un-applied manual migration was removed.
+API authentication/localization and configuration example; Identity persistence models, additive migration and snapshot; frontend localization, session actions, forms and translations; integration and localization tests; project documentation. The latest verification added cookie-attribute assertions and `docs/PHASE2_HTTPS_VERIFICATION.md`.
 
 ## Last build result
-Backend restore and build passed with zero warnings and errors in the previous Phase 1 work. On the latest frontend assessment, `npm install`, `npx tsc --noEmit`, and `npm run build` passed; the dependency lockfile was preserved.
+`dotnet restore` and `dotnet build` passed with zero warnings and errors. `npm install`, lint, `npx tsc --noEmit`, and production build passed. npm reported no vulnerabilities and warned that two dependency install scripts were not approved; the build passed without approving them.
 
 ## Last test result
-Backend tests previously passed: two unit tests and one health-check test. On the latest assessment, `npm run lint` passed and `npm ls` reported a valid ESLint dependency tree; `npm install` reported zero vulnerabilities. A separate PostgreSQL transaction test previously verified cross-user foreign-key rejection and rolled back its data. The generated migration was applied and its history verified.
+`dotnet test`: two unit and two integration tests passed. The Identity flow test uses isolated in-memory SQLite and covers registration, password rejection, login, invalid credentials, refresh rotation/replay, logout, token expiry, role authorization, ownership, Persian/English messages, and API refresh-cookie security attributes. Frontend translation-key parity test passed previously. Node TLS checks with certificate verification enabled returned HTTPS 200 for the frontend and backend readiness, and 401 for an unauthenticated profile request. An untrusted cross-origin preflight received no allow-origin header. These checks do not establish a real browser login flow.
 
 ## Known issues
-ESLint 9 remains unsupported and is accepted as non-blocking technical debt. The foundation is not a deployable multi-user trading service; Identity, application-level authorization, secret encryption, and trading are not implemented. The migration design-time factory reads `TRADECORE_MIGRATION_CONNECTION` if supplied and otherwise uses a password-free design-only connection string.
+- Full frontend-to-backend registration, login, cookie/session persistence, refresh, logout, and account-language synchronization have not been exercised in a real browser. A trusted .NET development certificate was configured for the current user, exported with its private key to an access-restricted local user directory, and used by both local services. See the manual verification checklist.
+- Local .NET User Secrets are a development configuration mechanism, not encrypted production key storage. Provision production JWT configuration through an appropriate secret store. ESLint 9 remains EOL.
+- Exchange credential encryption, risk and trading are later work; the platform is not production-ready.
 
 ## Exact next task
-Await user approval before starting Phase 2. Revisit ESLint 10 when all three plugins declare compatibility; preserve and verify the existing rules.
+Complete and record the manual browser checks in `docs/PHASE2_HTTPS_VERIFICATION.md`; do not start Phase 3 until verification is complete. Review production key management and security before deployment.

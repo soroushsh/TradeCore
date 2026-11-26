@@ -1,13 +1,16 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using TradeCore.Domain;
 namespace TradeCore.Infrastructure.Persistence;
 
-public sealed class TradeCoreDbContext(DbContextOptions<TradeCoreDbContext> options) : DbContext(options)
+public sealed class TradeCoreDbContext(DbContextOptions<TradeCoreDbContext> options) : IdentityDbContext<ApplicationUser, IdentityRole<Guid>, Guid>(options)
 {
-    public DbSet<User> Users => Set<User>();
+    public DbSet<User> DomainUsers => Set<User>();
+    public DbSet<RefreshToken> RefreshTokens => Set<RefreshToken>();
     public DbSet<UserPreference> UserPreferences => Set<UserPreference>();
     public DbSet<RiskProfile> RiskProfiles => Set<RiskProfile>();
-    public DbSet<Role> Roles => Set<Role>();
+    public DbSet<Role> DomainRoles => Set<Role>();
     public DbSet<ExchangeAccount> ExchangeAccounts => Set<ExchangeAccount>();
     public DbSet<SignalSource> SignalSources => Set<SignalSource>();
     public DbSet<SignalSubscription> SignalSubscriptions => Set<SignalSubscription>();
@@ -32,6 +35,14 @@ public sealed class TradeCoreDbContext(DbContextOptions<TradeCoreDbContext> opti
     }
     protected override void OnModelCreating(ModelBuilder model)
     {
+        base.OnModelCreating(model);
+        model.Entity<User>().ToTable("Users");
+        model.Entity<Role>().ToTable("Roles");
+        model.Entity<ApplicationUser>().HasOne<User>().WithOne().HasForeignKey<ApplicationUser>(x => x.Id).OnDelete(DeleteBehavior.Restrict);
+        model.Entity<RefreshToken>(e => { e.HasIndex(x => x.TokenHash).IsUnique(); e.Property(x => x.TokenHash).HasMaxLength(64); e.Property(x => x.Version).IsConcurrencyToken(); e.HasOne<ApplicationUser>().WithMany().HasForeignKey(x => x.UserId).OnDelete(DeleteBehavior.Cascade); });
+        model.Entity<IdentityRole<Guid>>().HasData(
+            new IdentityRole<Guid> { Id = Guid.Parse("2845f963-bdde-4525-94aa-a64602d021c8"), Name = "User", NormalizedName = "USER", ConcurrencyStamp = "user-role" },
+            new IdentityRole<Guid> { Id = Guid.Parse("82533f8d-635b-4d0d-a5f8-a6e9b0fd4057"), Name = "Admin", NormalizedName = "ADMIN", ConcurrencyStamp = "admin-role" });
         model.Entity<User>().HasKey(x => x.Id);
         model.Entity<Role>().HasIndex(x => x.Name).IsUnique();
         model.Entity<UserPreference>(e => { e.HasKey(x => x.UserId); e.Property(x => x.Language).HasMaxLength(16); e.HasOne(x => x.User).WithOne().HasForeignKey<UserPreference>(x => x.UserId).OnDelete(DeleteBehavior.Restrict); });
@@ -73,4 +84,5 @@ public sealed class TradeCoreDbContext(DbContextOptions<TradeCoreDbContext> opti
         model.Entity<TDependent>().HasOne<TPrincipal>().WithMany().HasForeignKey(nameof(IUserOwned.UserId), foreignId).HasPrincipalKey(nameof(IUserOwned.UserId), nameof(IUserOwned.Id)).OnDelete(DeleteBehavior.Restrict);
     }
 }
+
 

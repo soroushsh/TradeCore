@@ -3,7 +3,7 @@
 public interface IUserOwned { Guid Id { get; set; } Guid UserId { get; set; } }
 public sealed class User { public Guid Id { get; set; } public DateTime CreatedAtUtc { get; set; } }
 public sealed class Role { public Guid Id { get; set; } public string Name { get; set; } = string.Empty; }
-public sealed class UserPreference { public Guid UserId { get; set; } public User User { get; set; } = null!; public string Language { get; set; } = "en-US"; }
+public sealed class UserPreference { public Guid UserId { get; set; } public User User { get; set; } = null!; public string Language { get; set; } = "en-US"; public string TimeZone { get; set; } = "UTC"; }
 public sealed class ExchangeAccount : IUserOwned { public Guid Id { get; set; } public Guid UserId { get; set; } public string Name { get; set; } = string.Empty; public string Exchange { get; set; } = string.Empty; public byte[] EncryptedCredentials { get; set; } = []; public DateTime CreatedAtUtc { get; set; } }
 public sealed class RiskProfile : IUserOwned { public Guid Id { get; set; } public Guid UserId { get; set; } public User User { get; set; } = null!; public string Name { get; set; } = string.Empty; public decimal RiskPercent { get; set; } public DateTime CreatedAtUtc { get; set; } }
 public sealed class SignalSource : IUserOwned { public Guid Id { get; set; } public Guid UserId { get; set; } public string Name { get; set; } = string.Empty; public string SourceType { get; set; } = string.Empty; public DateTime CreatedAtUtc { get; set; } }
@@ -21,3 +21,4 @@ public sealed class MessageTemplate { public Guid Id { get; set; } public string
 public sealed class AuditLog : IUserOwned { public Guid Id { get; set; } public Guid UserId { get; set; } public string Action { get; set; } = string.Empty; public DateTime CreatedAtUtc { get; set; } }
 public sealed class InboxMessage { public Guid Id { get; set; } public string Source { get; set; } = string.Empty; public string IdempotencyKey { get; set; } = string.Empty; public string Payload { get; set; } = "{}"; public DateTime ReceivedAtUtc { get; set; } }
 public sealed class OutboxMessage { public Guid Id { get; set; } public string IdempotencyKey { get; set; } = string.Empty; public string Payload { get; set; } = "{}"; public DateTime CreatedAtUtc { get; set; } }
+
