@@ -52,6 +52,7 @@ public class ExactNumericProviderTests
     {
         var n = bits > 1 ? (BigInteger.One << bits) - 1 : new BigInteger(bits);
         using var db = Context(); using var command = new NpgsqlCommand();
+        using var operation = ExactProviderFixture.Operation(db.NumericPolicy);
         var entity = db.Model.FindEntityType(typeof(ExactProbeRow))!;
         foreach (var sign in new[] { 1, -1 })
         foreach (var field in new[] { "Price", "Quantity", "Money", "Coefficient", "OptionalPrice" })
@@ -78,6 +79,7 @@ public class ExactNumericProviderTests
         {
             CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo(culture);
             var policy = ExactProviderFixture.Policy();
+            using var operation = ExactProviderFixture.Operation(policy);
             var huge = -((BigInteger.One << 65536) - 1);
             Assert.Equal(huge, policy.ParseComponent(policy.FormatComponent(huge)));
             Assert.Equal(BigInteger.One, MoneyUnits.ParseNominal("0." + new string('0', 111) + "1", new(113,112)).Value);
@@ -93,6 +95,7 @@ public class ExactNumericProviderTests
     public void SignedBitBoundaryRejectsOnlyOutOfRangeValues(int offset)
     {
         var p = ExactProviderFixture.Policy(16384); var value = (BigInteger.One << p.MaximumBits) - 1 + offset;
+        using var operation = ExactProviderFixture.Operation(p);
         foreach (var sign in new[] { -1, 1 })
         {
             if (offset > 0) Assert.Throws<ExactArithmeticLimitException>(() => p.Validate(sign * value));
@@ -106,6 +109,7 @@ public class ExactNumericProviderTests
         Assert.Throws<ArgumentNullException>(() => new ExactNumericPolicy(null!));
         Assert.Throws<ExactArithmeticLimitException>(() => ExactProviderFixture.Policy(65537));
         using var db = Context(ExactProviderFixture.Policy(16384)); using var cmd = new NpgsqlCommand();
+        using var operation = ExactProviderFixture.Operation(db.NumericPolicy);
         var mapping = db.Model.FindEntityType(typeof(ExactProbeRow))!.FindProperty("Money")!.GetRelationalTypeMapping();
         Assert.Throws<ExactArithmeticLimitException>(() => mapping.CreateParameter(cmd, "v", new MoneyUnits(BigInteger.One<<16384)));
         Assert.Empty(cmd.Parameters);
@@ -116,12 +120,17 @@ public class ExactNumericProviderTests
     [InlineData("1.1")] [InlineData("1.0")] [InlineData("1e10")] [InlineData(" 1")]
     [InlineData("NaN")] [InlineData("Infinity")] [InlineData("۱")]
     public void NoncanonicalAndNonintegralTextIsRejected(string value)
-        => Assert.Throws<FormatException>(() => ExactProviderFixture.Policy().ParseComponent(value));
+    {
+        var policy = ExactProviderFixture.Policy();
+        using var operation = ExactProviderFixture.Operation(policy);
+        Assert.Throws<FormatException>(() => policy.ParseComponent(value));
+    }
 
     [Fact]
     public void NullOversizedTextAndInvalidRatiosRejectWithoutRepair()
     {
         var p = ExactProviderFixture.Policy();
+        using var operation = ExactProviderFixture.Operation(p);
         Assert.Throws<ArgumentNullException>(() => p.ParseComponent(null!));
         Assert.Throws<ExactArithmeticLimitException>(() => p.ParseComponent(new string('9', p.MaximumDigits+1)));
         foreach (var pair in new[] { (2,4), (0,2), (1,0), (1,-1) })
@@ -135,6 +144,7 @@ public class ExactNumericProviderTests
     public void NullableMappingComparersAndTrackingAreExact()
     {
         using var db = Context(); var p = db.NumericPolicy;
+        using var operation = ExactProviderFixture.Operation(p);
         var n = BigInteger.One<<512;
         var row = new ExactProbeRow { Id=1,Price=new(n),Quantity=new(1),Money=new(n),Coefficient=n,
             Ratio=ExactRationalComponents.From(new Rational(1,3),p) };
@@ -158,14 +168,17 @@ public class ExactNumericProviderTests
         var n=BigInteger.One<<20000;
         var largeConverter=large.Model.FindEntityType(typeof(ExactProbeRow))!.FindProperty("Coefficient")!.GetValueConverter()!;
         var smallConverter=small.Model.FindEntityType(typeof(ExactProbeRow))!.FindProperty("Coefficient")!.GetValueConverter()!;
-        Assert.Equal(n,largeConverter.ConvertToProvider(n));
-        Assert.Throws<ExactArithmeticLimitException>(()=>smallConverter.ConvertToProvider(n));
+        using (ExactProviderFixture.Operation(large.NumericPolicy))
+            Assert.Equal(n,largeConverter.ConvertToProvider(n));
+        using (ExactProviderFixture.Operation(small.NumericPolicy))
+            Assert.Throws<ExactArithmeticLimitException>(()=>smallConverter.ConvertToProvider(n));
     }
 
     [Fact]
     public void MaximumSignedRationalComponentsRetainMagnitudeAndCanonicalPair()
     {
         var p=ExactProviderFixture.Policy(); var n=(BigInteger.One<<p.MaximumBits)-1;
+        using var operation = ExactProviderFixture.Operation(p);
         Assert.Equal(new Rational(n,n-2),p.ReadRational(n,n-2));
         Assert.Equal(new Rational(-n,n-2),p.ReadRational(-n,n-2));
         Assert.Throws<ExactArithmeticLimitException>(()=>p.ReadRational(-n-1,n-2));

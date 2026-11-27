@@ -52,8 +52,9 @@ internal static class PaperTestConnection
     }
 
     internal static async Task<NpgsqlConnection> OpenVerifiedAsync(IConfiguration configuration, CancellationToken cancellationToken = default,
-        bool readOnly = false)
+        bool readOnly = true)
     {
+        if (!readOnly) throw new InvalidOperationException("Only read-only paper test connections are authorized.");
         var settings = new NpgsqlConnectionStringBuilder(ReadConnection(configuration));
         // Fixed client startup option, never caller-selected SQL/options or a credential change.
         // Even the identity SELECT runs in a server-enforced read-only implicit transaction.

@@ -12,11 +12,13 @@ public static class ExactProviderFixture
     public static ExactNumericPolicy Policy(int bits = 65536)
     {
         var limits = new CapacityLimits(bits, bits, bits, bits, 10000000, 20000000,
-            1000000000000, 10000000, 10000000, long.MaxValue, 1000000,
+            100000000000000, 10000000, 10000000, long.MaxValue, 1000000,
             BigInteger.One << 240, BigInteger.One << 200, 2000000, 2, 2, 128, 2000000);
-        return new(new CapacityProfile("provider-fixture", 1, 256, "stage3a-test-only",
+        return new(new CapacityProfile("provider-fixture", 2, 256, "stage3a1-test-only",
             "Explicit synthetic profile; no production admission or persistence.", limits));
     }
+    public static ExactProviderOperation Operation(ExactNumericPolicy policy)
+        => policy.BeginOperation(new CapacityOperationBudget(policy.Profile));
 }
 
 public sealed class ExactProbeRow

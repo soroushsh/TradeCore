@@ -51,6 +51,7 @@ public class ExactNumericPostgresTests(ITestOutputHelper output)
     public async Task NativeBinaryAndTextNumericRoundTripsAtProfileBoundaries(int bits)
     {
         var p=ExactProviderFixture.Policy(); var positive=(BigInteger.One<<bits)-1;
+        using var operation=ExactProviderFixture.Operation(p);
         await using var session=await Open();
         foreach(var sign in new[]{1,-1})
         {
@@ -70,6 +71,7 @@ public class ExactNumericPostgresTests(ITestOutputHelper output)
     public async Task FullEfUnitAndRationalPipelineUsesOnlySelectExpressions(int bits)
     {
         var policy=ExactProviderFixture.Policy(); var n=(BigInteger.One<<bits)-1;
+        using var operation=ExactProviderFixture.Operation(policy);
         await using var session=await Open();
         await using var db=new ExactProbeContext(new DbContextOptionsBuilder().UseNpgsql(session.Connection).Options,policy);
         await db.Database.UseTransactionAsync(session.Transaction);
@@ -129,6 +131,7 @@ public class ExactNumericPostgresTests(ITestOutputHelper output)
             CultureInfo.CurrentCulture=CultureInfo.GetCultureInfo(culture);
             await using var session=await Open();
             await using var db=new ExactProbeContext(new DbContextOptionsBuilder().UseNpgsql(session.Connection).Options,ExactProviderFixture.Policy());
+            using var operation=ExactProviderFixture.Operation(db.NumericPolicy);
             await db.Database.UseTransactionAsync(session.Transaction);
             var row=await SelectRow(db,db.NumericPolicy,1,1,3);
             Assert.Equal(BigInteger.One,row.Money.Value); Assert.Equal(BigInteger.One,row.Price.Value);
@@ -172,6 +175,7 @@ public class ExactNumericPostgresTests(ITestOutputHelper output)
     {
         await using var session=await Open();
         await using var db=new ExactProbeContext(new DbContextOptionsBuilder().UseNpgsql(session.Connection).Options,ExactProviderFixture.Policy());
+        using var operation=ExactProviderFixture.Operation(db.NumericPolicy);
         await db.Database.UseTransactionAsync(session.Transaction);
         await Assert.ThrowsAsync<InvalidCastException>(()=>SelectRow(db,db.NumericPolicy,1,1,3,!requiredNull,requiredNull));
     }
@@ -182,6 +186,7 @@ public class ExactNumericPostgresTests(ITestOutputHelper output)
     {
         await using var session=await Open();
         await using var db=new ExactProbeContext(new DbContextOptionsBuilder().UseNpgsql(session.Connection).Options,ExactProviderFixture.Policy());
+        using var operation=ExactProviderFixture.Operation(db.NumericPolicy);
         await db.Database.UseTransactionAsync(session.Transaction);
         await Assert.ThrowsAsync<ArgumentException>(()=>SelectRow(db,db.NumericPolicy,1,n,d));
     }
@@ -192,6 +197,7 @@ public class ExactNumericPostgresTests(ITestOutputHelper output)
     {
         await using var session=await Open();
         await using var db=new ExactProbeContext(new DbContextOptionsBuilder().UseNpgsql(session.Connection).Options,ExactProviderFixture.Policy());
+        using var operation=ExactProviderFixture.Operation(db.NumericPolicy);
         await db.Database.UseTransactionAsync(session.Transaction);
         await Assert.ThrowsAsync<ArgumentException>(()=>SelectRow(db,db.NumericPolicy,1,1,denominator,rawDenominator:true));
     }
@@ -201,6 +207,7 @@ public class ExactNumericPostgresTests(ITestOutputHelper output)
     {
         await using var session=await Open();
         await using var db=new ExactProbeContext(new DbContextOptionsBuilder().UseNpgsql(session.Connection).Options,ExactProviderFixture.Policy());
+        using var operation=ExactProviderFixture.Operation(db.NumericPolicy);
         await db.Database.UseTransactionAsync(session.Transaction);
         await Assert.ThrowsAsync<ExactArithmeticLimitException>(()=>SelectRow(db,db.NumericPolicy,
             BigInteger.One<<db.NumericPolicy.MaximumBits,1,1,quantityValue:1,moneyValue:1,coefficientValue:1,rawPrice:true));

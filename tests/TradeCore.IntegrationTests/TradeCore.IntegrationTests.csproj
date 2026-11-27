@@ -22,6 +22,7 @@
 
   <ItemGroup>
     <Compile Include="../Shared/ExactProviderFixture.cs" Link="ExactProviderFixture.cs" />
+    <Compile Include="../Shared/ExactProviderRegressionVectors.cs" Link="ExactProviderRegressionVectors.cs" />
     <ProjectReference Include="..\..\src\TradeCore.Api\TradeCore.Api.csproj" />
     <ProjectReference Include="..\..\src\TradeCore.Exchange.Paper\TradeCore.Exchange.Paper.csproj" />
   </ItemGroup>

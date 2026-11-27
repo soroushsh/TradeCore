@@ -1,6 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.EntityFrameworkCore.Infrastructure;
+using Microsoft.EntityFrameworkCore.Query;
+using Microsoft.EntityFrameworkCore.Storage;
 
 namespace TradeCore.Infrastructure.Persistence.ExactNumerics;
 
@@ -15,7 +17,11 @@ public abstract class ExactFinancialDbContext(DbContextOptions options, ExactNum
         // Model converter closures capture the policy; the ordinary type-only cache key
         // would incorrectly reuse a different profile's limits in the same process.
         optionsBuilder.ReplaceService<IModelCacheKeyFactory, ExactFinancialModelCacheKeyFactory>();
-        optionsBuilder.AddInterceptors(ExactRationalMaterializer.Instance);
+        optionsBuilder.ReplaceService<IRelationalSqlTranslatingExpressionVisitorFactory, ExactSqlVisitorFactory>();
+        optionsBuilder.ReplaceService<IQuerySqlGeneratorFactory, ExactQuerySqlGeneratorFactory>();
+        optionsBuilder.ReplaceService<IRelationalQueryStringFactory, ExactQueryStringFactory>();
+        optionsBuilder.ReplaceService<IRelationalTypeMappingSource, ExactTypeMappingSource>();
+        optionsBuilder.AddInterceptors(ExactProviderCommandInterceptor.Instance);
     }
 
     public sealed override int SaveChanges(bool acceptAllChangesOnSuccess)
@@ -31,27 +37,6 @@ public sealed class ExactFinancialModelCacheKeyFactory : IModelCacheKeyFactory
     {
         if (context is not ExactFinancialDbContext exact)
             throw new InvalidOperationException("Exact model caching requires an exact provider context.");
-        return (context.GetType(), exact.NumericPolicy.Profile.Hash, ExactNumericPolicy.Format, designTime);
-    }
-}
-
-internal sealed class ExactRationalMaterializer : IMaterializationInterceptor
-{
-    internal static readonly ExactRationalMaterializer Instance = new();
-    private ExactRationalMaterializer() { }
-    public object InitializedInstance(MaterializationInterceptionData materializationData, object entity)
-    {
-        var context = materializationData.Context as ExactFinancialDbContext
-            ?? throw new InvalidOperationException("Exact rational materialization requires its pinned context.");
-        // Complex values are not entities, so EF invokes this interceptor for their owner.
-        // EF's owner initialization includes its complex values before this callback.
-        foreach (var complex in materializationData.EntityType.GetComplexProperties())
-        {
-            if (complex.ClrType != typeof(ExactRationalComponents)) continue;
-            var value = complex.PropertyInfo?.GetValue(entity) as ExactRationalComponents
-                ?? throw new InvalidOperationException("A required exact rational value was not materialized.");
-            _ = value.ToRational(context.NumericPolicy);
-        }
-        return entity;
+        return (context.GetType(), exact.NumericPolicy.Profile.Hash, exact.NumericPolicy.MaximumArrayElements, ExactNumericPolicy.Format, designTime);
     }
 }

@@ -54,10 +54,19 @@ public sealed class PaperTestConfigurationTests
 
 public sealed class PaperTestIdentityTests
 {
+    [Fact] public async Task WritableConnectionModeRejectsBeforeConnecting()
+    {
+        var configuration = new ConfigurationBuilder().Build();
+        var error = await Assert.ThrowsAsync<InvalidOperationException>(()=>PaperTestConnection.OpenVerifiedAsync(configuration,readOnly:false));
+        Assert.Equal("Only read-only paper test connections are authorized.",error.Message);
+    }
+
     [Fact] public async Task DedicatedRunnerPassesReadOnlyIdentityVerification()
     {
         var configuration=PaperTestConnection.CreateConfiguration();
         await using var connection=await PaperTestConnection.OpenVerifiedAsync(configuration);
         Assert.Equal(PaperTestConnection.ExpectedDatabase,connection.Database);
+        await using var command=new Npgsql.NpgsqlCommand("SELECT current_setting('transaction_read_only')",connection);
+        Assert.Equal("on",(string?)await command.ExecuteScalarAsync());
     }
 }

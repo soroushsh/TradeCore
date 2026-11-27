@@ -35,8 +35,8 @@ public static class ExactFinancialMappings
     public static void HasExactRational(this ComplexPropertyBuilder<ExactRationalComponents> owned,
         ExactNumericPolicy policy)
     {
-        // The context's whole-pair materializer validates direct entity complex properties.
-        // Do not silently accept nested/shadow shapes that would evade that validation.
+        // Constructor binding validates the whole pair in every result shape. Retain the
+        // Stage 3A direct/required CLR mapping scope; nested/shadow shapes are unsupported.
         if (owned.Metadata.DeclaringType is not IMutableEntityType || owned.Metadata.PropertyInfo is null)
             throw new NotSupportedException("Stage 3A supports direct CLR rational complex properties only.");
         owned.IsRequired();
@@ -62,19 +62,31 @@ public static class ExactFinancialMappings
     }
 }
 
-/// <summary>Immutable complex persistence component pair. Construction validates the entire
-/// ratio; exact provider contexts also validate the complete pair on materialization.</summary>
+/// <summary>Immutable complex persistence pair. The sole constructor binds both mapped
+/// scalar values and validates their canonical pair, including direct/DTO projections.</summary>
 public sealed class ExactRationalComponents
 {
-    public BigInteger Numerator { get; private set; }
-    public BigInteger Denominator { get; private set; } = BigInteger.One;
-    private ExactRationalComponents() { } // EF only; interception validates after both setters.
+    public BigInteger Numerator { get; }
+    public BigInteger Denominator { get; }
+    private readonly Rational normalized;
+    private readonly string profileHash;
     private ExactRationalComponents(BigInteger numerator, BigInteger denominator)
-    { Numerator = numerator; Denominator = denominator; }
+    {
+        var operation = ExactProviderOperation.Current;
+        normalized = operation.Policy.ReadRational(numerator, denominator);
+        profileHash = operation.Policy.Profile.Hash;
+        Numerator = numerator; Denominator = denominator;
+    }
     public static ExactRationalComponents From(Rational value, ExactNumericPolicy policy)
     {
-        policy.ReadRational(value.Numerator, value.Denominator);
+        _ = ExactProviderOperation.Require(policy);
         return new(value.Numerator, value.Denominator);
     }
-    public Rational ToRational(ExactNumericPolicy policy) => policy.ReadRational(Numerator, Denominator);
+    public Rational ToRational(ExactNumericPolicy policy)
+    {
+        _ = ExactProviderOperation.Require(policy);
+        if (policy.Profile.Hash != profileHash) throw new InvalidOperationException("Rational profile mismatch.");
+        policy.ValidateNumerator(Numerator); policy.ValidateDenominator(Denominator);
+        return normalized;
+    }
 }
