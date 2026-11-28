@@ -39,6 +39,7 @@ internal sealed class ExactProviderDataReader(DbDataReader inner, ExactNumericPo
         }
         if (Protected(ordinal)) throw Untyped();
         if (typeof(T) == typeof(string)) return (T)(object)GetString(ordinal);
+        if (typeof(T) == typeof(char)) return (T)(object)GetChar(ordinal);
         if (typeof(T) != typeof(bool) && typeof(T) != typeof(int) && typeof(T) != typeof(long) && typeof(T) != typeof(short) &&
             typeof(T) != typeof(byte) && typeof(T) != typeof(char) && typeof(T) != typeof(Guid) && typeof(T) != typeof(DateTime) && typeof(T) != typeof(DateTimeOffset))
             throw Untyped();
@@ -69,23 +70,18 @@ internal sealed class ExactProviderDataReader(DbDataReader inner, ExactNumericPo
     public override object this[int ordinal] => GetValue(ordinal);
     public override object this[string name] => GetValue(GetOrdinal(name));
     public override string GetString(int ordinal)
-    {
-        if (Protected(ordinal)) throw Untyped();
-        var length = inner.GetChars(ordinal, 0, null, 0, 0);
-        var operation = ExactProviderOperation.Require(policy);
-        if(length>policy.Profile.Limits.InputBytes-operation.Budget.Usage.InputBytes)
-            throw new Application.FinancialArithmetic.Capacity.CapacityExceededException("input-bytes");
-        operation.Reserve(ExactProviderCosts.Codec(0, checked(4L * length), 0, policy.Profile.Limits) with {InputBytes=0});
-        var value=inner.GetString(ordinal);
-        _=ExactProviderEncoding.Measure(value,policy,false);
-        return value;
-    }
+        => ExactProviderEncoding.ReadText(inner,ordinal,policy);
     public override decimal GetDecimal(int ordinal) => throw Untyped();
     public override double GetDouble(int ordinal) => throw Untyped();
     public override float GetFloat(int ordinal) => throw Untyped();
     public override bool GetBoolean(int ordinal) => Protected(ordinal) ? throw Untyped() : inner.GetBoolean(ordinal);
     public override byte GetByte(int ordinal) => Protected(ordinal) ? throw Untyped() : inner.GetByte(ordinal);
-    public override char GetChar(int ordinal) => Protected(ordinal) ? throw Untyped() : inner.GetChar(ordinal);
+    public override char GetChar(int ordinal)
+    {
+        var value=GetString(ordinal);
+        if(value.Length!=1)throw new InvalidCastException("A single UTF-16 character is required.");
+        return value[0];
+    }
     public override DateTime GetDateTime(int ordinal) => Protected(ordinal) ? throw Untyped() : inner.GetDateTime(ordinal);
     public override Guid GetGuid(int ordinal) => Protected(ordinal) ? throw Untyped() : inner.GetGuid(ordinal);
     public override short GetInt16(int ordinal) => Protected(ordinal) ? throw Untyped() : inner.GetInt16(ordinal);

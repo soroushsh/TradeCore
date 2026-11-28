@@ -8,7 +8,7 @@ namespace TradeCore.Infrastructure.Persistence.ExactNumerics;
 /// caller-owned operation budget; model caching never captures a mutable per-context meter.</summary>
 public sealed class ExactNumericPolicy
 {
-    public const string Format = "bigint-numeric-components-v3";
+    public const string Format = "bigint-numeric-components-v4";
     public const int VerifiedMaximumBits = 65_536;
     public CapacityProfile Profile { get; }
     public int MaximumBits => Profile.Limits.IntegerBits;
@@ -116,7 +116,8 @@ public sealed class ExactNumericPolicy
         // A maximum-length decimal can exceed the component cap by a few bits. Account for
         // that parse scratch before parsing, then reject the unsupported magnitude exactly.
         var parseBits = checked((int)Math.Min(MaximumBits + 4L, 4L * Math.Max(1, digits)));
-        operation.Reserve(ExactProviderCosts.Codec(parseBits, chargeInput ? value.Length : 0, 0, Profile.Limits));
+        if(chargeInput)_=ExactProviderEncoding.Measure(value,this,false);
+        operation.Reserve(ExactProviderCosts.Codec(parseBits, 0, 0, Profile.Limits));
         return Validate(CanonicalInteger.Parse(value, new ExactInputLimits(MaximumDigits, 0)));
     }
 

@@ -59,9 +59,12 @@ internal sealed class ExactIntegerTypeMapping : NpgsqlBigIntegerTypeMapping
     public override string GenerateProviderValueSqlLiteral(object? value)
     {
         if (value is not null) return base.GenerateProviderValueSqlLiteral(value);
-        ExactProviderOperation.Current.Reserve(ExactProviderCosts.Codec(0, 0, 4, ExactProviderOperation.Current.Policy.Profile.Limits));
-        return "NULL";
+        return ExactProviderLiterals.Null();
     }
+    // Npgsql's embedded overloads have their own NULL branch and do not dispatch to
+    // GenerateProviderValueSqlLiteral. Route both through the same guarded boundary.
+    public override string GenerateEmbeddedSqlLiteral(object? value) => GenerateSqlLiteral(value);
+    public override string GenerateEmbeddedProviderValueSqlLiteral(object? value) => GenerateProviderValueSqlLiteral(value);
 }
 
 internal sealed class ExactArrayTypeMapping<TCollection, TElement> : NpgsqlArrayTypeMapping<TCollection, TCollection, TElement>
@@ -116,8 +119,7 @@ internal sealed class ExactArrayTypeMapping<TCollection, TElement> : NpgsqlArray
     {
         _ = ExactProviderOperation.Current;
         if (value is not null) throw new NotSupportedException("Use bounded NUMERIC array parameters.");
-        ExactProviderOperation.Current.Reserve(ExactProviderCosts.Codec(0, 0, 4, ExactProviderOperation.Current.Policy.Profile.Limits));
-        return "NULL";
+        return ExactProviderLiterals.Null();
     }
 }
 
@@ -139,6 +141,18 @@ internal static class ExactArrayComparison
         var copy=Copy(value);if(copy is null)return 0;
         // Only EF's in-process collection hash, never an idempotency/certificate digest.
         var hash=17;foreach(var item in (IEnumerable)copy)hash=unchecked(hash*31+(item?.GetHashCode()??0));return hash;
+    }
+}
+
+internal static class ExactProviderLiterals
+{
+    internal static string Null()
+    {
+        var operation=ExactProviderOperation.Current;
+        // Canonical ASCII NULL is exactly four UTF-8 bytes. Atomic charge failure
+        // publishes no partial counters, and no result is returned before payment.
+        operation.Reserve(ExactProviderCosts.Codec(0,0,4,operation.Policy.Profile.Limits));
+        return "NULL";
     }
 }
 #pragma warning restore EF1001

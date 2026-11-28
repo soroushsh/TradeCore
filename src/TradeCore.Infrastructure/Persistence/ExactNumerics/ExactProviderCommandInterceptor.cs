@@ -18,6 +18,11 @@ internal sealed class ExactProviderCommandInterceptor : DbCommandInterceptor
         var policy = (eventData.Context as ExactFinancialDbContext)?.NumericPolicy
             ?? throw new InvalidOperationException("Exact provider context required.");
         var operation = ExactProviderOperation.Require(policy);
+        // Raw text decoding below is explicitly UTF-8. Verify negotiated session
+        // metadata, without executing SQL or changing any connection setting.
+        if(command.Connection is not NpgsqlConnection connection ||
+            !connection.PostgresParameters.TryGetValue("client_encoding",out var encoding) || encoding!="UTF8")
+            throw new NotSupportedException("Exact provider requires UTF8 transport.");
         operation.FixedCost(65536, 65536);
         if (command.CommandText.Length > policy.Profile.Limits.InputBytes)
             throw new Application.FinancialArithmetic.Capacity.CapacityExceededException("input-bytes");

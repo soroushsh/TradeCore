@@ -15,7 +15,7 @@ public sealed class ExactProviderOperation : IDisposable
     private bool disposed;
     public ExactNumericPolicy Policy { get; }
     public CapacityOperationBudget Budget { get; }
-    public const string ResourceModel = "exact-provider-resources-v3";
+    public const string ResourceModel = "exact-provider-resources-v4";
 
     private ExactProviderOperation(ExactNumericPolicy policy, CapacityOperationBudget budget, Authority authority)
     {
@@ -30,15 +30,19 @@ public sealed class ExactProviderOperation : IDisposable
         if (policy.Profile.Hash != budget.Profile.Hash)
             throw new InvalidOperationException("Provider budget/profile mismatch.");
         if (Ambient.Value is not null) throw new InvalidOperationException("An exact provider operation is already active.");
-        budget.ChargeResources(new(0, 0, 1, 0, checked(4096L * policy.Profile.Limits.AllocationSafetyFactor),
-            checked(4096L * policy.Profile.Limits.WorkSafetyFactor), 0, 0));
         var authority = Authorities.GetValue(budget, _ => new());
         lock (authority.Gate)
         {
             if (authority.Active) throw new InvalidOperationException("The provider arena already has an owner.");
-            authority.Active = true;
+            // Ownership and the opening reservation are one authority decision. A
+            // rejected contender must never spend the current owner's allowance.
+            // ChargeResources publishes no counters on failure; do not publish an
+            // owner until that reservation and ambient installation have succeeded.
+            budget.ChargeResources(new(0, 0, 1, 0, checked(4096L * policy.Profile.Limits.AllocationSafetyFactor),
+                checked(4096L * policy.Profile.Limits.WorkSafetyFactor), 0, 0));
             var operation = new ExactProviderOperation(policy, budget, authority);
             Ambient.Value = operation;
+            authority.Active = true;
             return operation;
         }
     }
@@ -74,8 +78,14 @@ public sealed class ExactProviderOperation : IDisposable
     {
         lock (authority.Gate)
         {
-            if (disposed) return;
-            disposed = true; authority.Active = false;
+            // Shared disposal releases this ownership once. A later owner can use
+            // the same authority, so repeated disposal must never release it again.
+            if (!disposed)
+            {
+                disposed = true; authority.Active = false;
+            }
+            // AsyncLocal assignments affect only the calling execution context.
+            // Inheriting contexts must each be able to detach their stale reference.
             if (ReferenceEquals(Ambient.Value, this)) Ambient.Value = null;
         }
     }
