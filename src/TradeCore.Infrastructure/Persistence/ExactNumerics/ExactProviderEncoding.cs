@@ -45,7 +45,7 @@ internal static class ExactProviderEncoding
     {
         var op=ExactProviderOperation.Require(policy);
         op.FixedCost(); // before any reader/metadata call, including a rejected read
-        if(reader.GetDataTypeName(ordinal) is not ("text" or "character varying" or "character" or "varchar" or "bpchar" or "name" or "citext" or "unknown"))
+        if(!IsPlainTextMetadata(reader.GetDataTypeName(ordinal)))
             throw new NotSupportedException("Exact text reads require a plain UTF-8 text field.");
         var length=reader.GetBytes(ordinal,0,null,0,0);
         if(length<0 || length>Array.MaxLength || length>policy.Profile.Limits.InputBytes-op.Budget.Usage.InputBytes)
@@ -59,5 +59,30 @@ internal static class ExactProviderEncoding
         if(stream.ReadByte()!=-1)throw new FormatException("Inconsistent text field length.");
         try {return Utf8.GetString(data);}
         catch(DecoderFallbackException){throw new FormatException("Malformed UTF-8.");}
+    }
+
+    // Npgsql 10 canonicalizes bpchar/varchar to character/character varying and
+    // appends a size facet. PostgreSQL 18 permits lengths 1..MaxAttrSize (10 MiB).
+    // This is a metadata grammar, NOT a payload-size estimate or domain resolver.
+    // The existing prepaid 512-unit metadata step covers this bounded scan (<=27
+    // UTF-16 units). No substring, regex, general numeric parser or allocation.
+    private static bool IsPlainTextMetadata(string type)
+    {
+        if(type.Length>27)return false;
+        if(type is "text" or "character varying" or "character" or "varchar" or "bpchar" or "name" or "citext" or "unknown")return true;
+        var name=type.AsSpan();
+        var prefix=name.StartsWith("character varying(",StringComparison.Ordinal)?18:
+            name.StartsWith("character(",StringComparison.Ordinal)?10:0;
+        if(prefix==0 || name.Length<prefix+2 || name[^1]!=')')return false;
+        var digits=name[prefix..^1];
+        if(digits.Length>8 || digits[0]<'1' || digits[0]>'9')return false;
+        var length=0;
+        foreach(var digit in digits)
+        {
+            if(digit<'0' || digit>'9')return false;
+            // At most eight digits: no integer overflow, including rejected input.
+            length=length*10+(digit-'0');
+        }
+        return length<=10*1024*1024;
     }
 }

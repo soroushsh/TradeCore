@@ -20,6 +20,10 @@ public sealed class ExactTextObservationReader : DbDataReader
     public int StringDecodes { get; private set; }
     public int StreamOpens { get; private set; }
     public long BytesRead { get; private set; }
+    // Optional TEST-ONLY composition gates. Invoked only by the reader-owning worker;
+    // controllers may signal/wait but must not touch the underlying native reader.
+    public Action? AfterLengthRead { get; init; }
+    public Action? BeforeStreamOpen { get; init; }
     public ExactTextObservationReader(byte[] data,long? metadataLength=null)
     { this.data=data;length=metadataLength??data.LongLength; }
     public ExactTextObservationReader(DbDataReader native)
@@ -33,7 +37,11 @@ public sealed class ExactTextObservationReader : DbDataReader
     public override long GetBytes(int ordinal,long offset,byte[]? buffer,int start,int count)
     {
         LengthCalls++;
-        if(native is not null)return native.GetBytes(ordinal,offset,buffer,start,count);
+        if(native is not null)
+        {
+            var result=native.GetBytes(ordinal,offset,buffer,start,count);
+            AfterLengthRead?.Invoke();return result;
+        }
         if(buffer is not null)throw new NotSupportedException();
         return length;
     }
@@ -44,6 +52,7 @@ public sealed class ExactTextObservationReader : DbDataReader
     public override T GetFieldValue<T>(int ordinal)
     {
         if(typeof(T)!=typeof(Stream))throw new NotSupportedException();
+        BeforeStreamOpen?.Invoke();
         StreamOpens++;
         return (T)(object)new ObservedStream(native?.GetFieldValue<Stream>(ordinal)??new MemoryStream(data),this);
     }
