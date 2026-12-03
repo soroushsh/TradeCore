@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\TradeCore.Domain\TradeCore.Domain.csproj" />
+    <ProjectReference Include="..\TradeCore.Exchange.Abstractions\TradeCore.Exchange.Abstractions.csproj" />
   </ItemGroup>
 
   <PropertyGroup>

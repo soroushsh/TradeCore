@@ -1,3 +1,15 @@
+## Master requirements reconciliation — 2026-12-03 (current)
+
+**MASTER REQUIREMENTS RECONCILED — DOCUMENTATION SYNCHRONIZED — IMPLEMENTATION NOT STARTED BY THIS MISSION.** The [canonical inventory](TRADECORE_MASTER_REQUIREMENTS.md) additively consolidates PR-01–PR-16, D01–D12, original specification/shared agreement and the current owner directive. Existing text below remains historical and unchanged. Requirements are not implementation or acceptance claims; no historical approval is broadened.
+
+The current owner confirms separate crypto Futures/Forex, independent internal/external signals, source allowlist/denylist, LONG/SHORT/BOTH controls, distinct signal/order/fill/position/partial/full-close counters and configurable daily signal/new/opened/closed-trade plus channel/strategy/market limits. TC-MR-A–N preserves every mission domain, O preserves Discover/licensing/ranking, P preserves the original technical/messaging/API/quality requirements, Q preserves exact finance/recovery and AR01–AR12 records bounded responsibilities. No numeric quota default is selected. Closed-trade quotas must not block authorized reducing exits; counting/admission policy remains an owner decision.
+
+All six period gates remain required: daily profit/loss, weekly profit/loss, monthly loss, yearly loss, with configurable maximum losses for all four periods. Financial accounting, timezone/calendar/currency/reset and realized/unrealized semantics remain open. TP count/percentages, breakeven condition/anchor, trailing/momentum algorithms, source conflict/precedence and stage triggers/reallocation remain unresolved. Preserve valid supplied entry/SL/TP; fallback only for missing values under approved configuration. Existing 30/70, 20/30/50, one parent budget/no recycling, minimum-R:R inclusive rejection, Follow Signal/Isolated fallback/reject-notify and 30-minute validated-receipt/no-extension directions remain intact.
+
+[MR acceptance scenarios](PHASE5_STAGE3B2_REQUIREMENT_ACCEPTANCE_MATRIX.md) are PLANNED / NOT RUN; [open settings](PHASE5_STAGE3B2_OPEN_DECISIONS_REGISTER.md) remain open. Incoming account foundation is implemented/author-validated pending independent review; Stage 3B.1 retention-only/R1 acceptance is unchanged. No source/test/build/database/credential/exchange-selection/trading/Git commit action occurs. See [preservation report](TRADECORE_MASTER_REQUIREMENTS_RECONCILIATION_REPORT.md). STOP.
+
+---
+
 # Confirmed product requirements addendum
 
 ## PR-16 — Concurrent multi-signal and multi-position trading — 2026-11-29
