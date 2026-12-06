@@ -14,6 +14,7 @@ using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
+using Microsoft.Extensions.Logging;
 using Microsoft.IdentityModel.Tokens;
 using TradeCore.Infrastructure.Persistence;
 
@@ -42,6 +43,8 @@ public class IdentityFlowTests
         await connection.OpenAsync();
         await using var factory = new WebApplicationFactory<Program>().WithWebHostBuilder(builder => {
             builder.UseEnvironment("Development");
+            // In-memory API tests must not require permission to write Windows Event Log.
+            builder.ConfigureLogging(logging => logging.ClearProviders().AddConsole());
             builder.ConfigureAppConfiguration((_, cfg) => cfg.AddInMemoryCollection(new Dictionary<string, string?> { ["Jwt:SigningKey"] = key, ["Jwt:Issuer"] = "test", ["Jwt:Audience"] = "test" }));
             builder.ConfigureTestServices(services => {
                 services.RemoveAll<DbContextOptions<TradeCoreDbContext>>();

@@ -1,3 +1,8 @@
+> Current implementation, acceptance, Git and execution status: [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md). Updated 6 December 2026. All earlier checkpoint/ownership/schedule statements are dated history; permanent instructions and requirements below retain their original scope.
+
+<details>
+<summary>Historical checkpoint prefixes - preserved, superseded for current status</summary>
+
 ## Latest verified handoff — independent review dispatch blocked
 
 6 December 2026. **No independent OP-IR-01 R1 review is running.** The prepared
@@ -496,6 +501,9 @@ New closure evidence: `bin/WorkBudgetIndependentReview01-20261203/owner-authoriz
 [Independent review](docs/PHASE5_STAGE3B1_WORK_BUDGET_INDEPENDENT_REVIEW.md) | [Stage 3B.2 design handoff](docs/PHASE5_STAGE3B2_ARCHITECTURE_DATABASE_SECURITY_HANDOFF.md).
 
 ---
+
+</details>
+
 # TradeCore — Developer 2 Context Recovery and Cross-Developer Synchronization
 
 Date: **2026-11-29, Asia/Dubai**. Repository: **E:\Development\TradeCore**. This report complements, rather than replaces, `MEE_PROJECT_HANDOVER.md`. Discovery only; no implementation, tests, database access or acceptance verdict.

@@ -1,3 +1,8 @@
+> Current implementation, acceptance, Git and execution status: [docs/PROJECT_STATUS.md](docs/PROJECT_STATUS.md). Updated 6 December 2026. All earlier checkpoint/ownership/schedule statements are dated history; permanent instructions and requirements below retain their original scope.
+
+<details>
+<summary>Historical checkpoint prefixes - preserved, superseded for current status</summary>
+
 ## Latest verified handoff — independent review dispatch blocked
 
 6 December 2026. **No independent OP-IR-01 R1 review is running.** The prepared
@@ -579,6 +584,9 @@ M01-A/M02 and bounded M03/M04 acceptance preserved; M05/G02 incomplete. Accepted
 Exact next action: bind locked original parent configuration and stage version/head/quantity/time projections to TBOOT1/TADM1 and add contradiction probes; continue remaining M05 provenance/plan materialization, controlled writer migration safeguards and authenticated durability/concurrency/expiry validation before full independent M05 acceptance and dependent G02 missions. No staging, commit, reset, stash or deletion of incoming work/evidence.
 
 ---
+
+</details>
+
 # TradeCore working instructions
 
 Read docs/PROJECT_STATUS.md and docs/ROADMAP.md before beginning work. Continue from the recorded checkpoint and update the status, roadmap, and decisions at each milestone. Do not start a later phase without completing the preceding phase or explicit user direction.

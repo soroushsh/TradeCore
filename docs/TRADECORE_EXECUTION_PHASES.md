@@ -1,3 +1,8 @@
+> Current implementation, acceptance, Git and execution status: [PROJECT_STATUS.md](PROJECT_STATUS.md). Updated 6 December 2026. All earlier checkpoint/ownership/schedule statements are dated history; permanent instructions and requirements below retain their original scope.
+
+<details>
+<summary>Historical checkpoint prefixes - preserved, superseded for current status</summary>
+
 ## Latest verified handoff — independent review dispatch blocked
 
 6 December 2026. **No independent OP-IR-01 R1 review is running.** The prepared
@@ -880,6 +885,9 @@ The owner's G02-M01-A request explicitly requires a separate exact recovery-cont
 Phase 5 remains incomplete. O06–O10, detailed D06/D12, S01–S04, historical allocation cause 99,528 > 16,384 bytes, Cross N, production policy, venue/live integration and protected-resource release authority remain unchanged. Documentation-only closure creates the review report and adds checkpoints to these six shared requirement/status documents; original report, provenance, six design-package documents, source/tests/configuration and retained evidence are preserved. No builds/tests, DB/exchange/credential access, provider registration, installation, trading, staging/commits, cleanup or deletion. **STOP after account review and handoff; complete the separate exact recovery-contract prerequisites before implementation.**
 
 ---
+
+
+</details>
 
 # TradeCore execution phases — Mission 00
 

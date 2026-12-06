@@ -126,23 +126,14 @@ public sealed class ExactProviderOptionalCitextAcceptanceTests
     {
         var p=Policy(10000);using var op=ExactProviderFixture.Operation(p);
         await using var c=await Open();
-        await using(var check=new NpgsqlCommand("""
-            SELECT EXISTS (SELECT 1 FROM pg_catalog.pg_type t
-              JOIN pg_catalog.pg_namespace n ON n.oid=t.typnamespace
-              JOIN pg_catalog.pg_depend d ON d.classid='pg_catalog.pg_type'::regclass
-                AND d.objid=t.oid AND d.refclassid='pg_catalog.pg_extension'::regclass AND d.deptype='e'
-              JOIN pg_catalog.pg_extension e ON e.oid=d.refobjid
-              WHERE n.nspname='public' AND t.typname='citext' AND t.typtype='b' AND e.extname='citext'
-                AND t.typinput='pg_catalog.textin'::regproc AND t.typoutput='pg_catalog.textout'::regproc
-                AND t.typreceive='pg_catalog.textrecv'::regproc AND t.typsend='pg_catalog.textsend'::regproc)
-            """,c))
-            Assert.True((bool)(await check.ExecuteScalarAsync())!,"Existing public.citext prerequisite absent: do not install it; leave optional branch unverified.");
+        await using(var check=new NpgsqlCommand("SELECT "+CitextQualificationSql,c))
+            Assert.True((bool)(await check.ExecuteScalarAsync())!,"Existing public.citext native text I/O qualification failed; inspect catalogs without installing or altering it.");
         foreach(var value in new string?[]{"-123","éفارسی🙂","",null})
         {
             await using var cmd=new NpgsqlCommand("SELECT @v::public.citext",c);
             cmd.Parameters.Add(new NpgsqlParameter("v",NpgsqlDbType.Text){Value=(object?)value??DBNull.Value});
             await using var raw=await cmd.ExecuteReaderAsync();Assert.True(await raw.ReadAsync());
-            Assert.Equal("citext",raw.GetDataTypeName(0));using var observed=new ExactTextObservationReader(raw);
+            Assert.Equal("public.citext",raw.GetDataTypeName(0));using var observed=new ExactTextObservationReader(raw);
             using var guarded=ExactTextObservationReader.Guard(observed,p);var before=op.Budget.Usage;
             if(value is null){Assert.True(guarded.IsDBNull(0));Assert.Equal(before,op.Budget.Usage);}
             else {Assert.Equal(value,guarded.GetString(0));Assert.Equal(ReadText(before,p,value),op.Budget.Usage);}

@@ -1,0 +1,7 @@
+# Engineering audit evidence - 6 December 2026
+
+Audited base main/40cdcbb3673a56aa4e7d7c0d3c0506133fe536b4. See [current status](../../PROJECT_STATUS.md), [continuation](../../TRADECORE_CONTINUATION_CHECKPOINT.md), [commands and outcomes](../../TEST_EXECUTION_REPORT.md), [code changes](../../CODE_CHANGES.md), [approval restrictions](../../POSTGRESQL_TEST_APPROVAL_REPORT.md) and [citext correction](../../CITEXT_QUALIFICATION_REMEDIATION.md).
+
+validation-evidence.zip freezes original baseline/hash inventories, exact argument/UTC/native-exit logs, TRX including failures/skips, final2159unit/32TAOD1/311safe-integration results per configuration, direct allocation output, role/catalog/89-table read-only preservation, original documentation bytes, approval source snapshot, source delta and review-source copies/manifests. It contains no credentials or table contents. The same complete package is delivered to the owner outside the repository. This is author/audit evidence, not independent acceptance. The five skipped and all withheld suites remain explicit.
+
+No production, migrations, extension installation, privilege changes or synthetic fixture commits occurred. Native fsync/capacity/crash claims remain unverified. Git delivery is contingent on metadata access and a fresh fast-forward remote check; see the separately recorded delivery receipt rather than assuming a commit/push from this evidence.

@@ -1,3 +1,10 @@
+> Current implementation, acceptance, Git and execution status: [PROJECT_STATUS.md](PROJECT_STATUS.md). Updated 6 December 2026. All earlier checkpoint/ownership/schedule statements are dated history; permanent instructions and requirements below retain their original scope.
+
+> Audit chat 01a24c0b-4437-71d1-9890-fbd3f6bbba43 finishes its operations and releases the sole modifier/validator slot after final evidence recording. No reviewer was dispatched. Verify actual activity before reacquisition.
+
+<details>
+<summary>Historical checkpoint prefixes - preserved, superseded for current status</summary>
+
 ## Latest verified handoff — independent review dispatch blocked
 
 6 December 2026. **No independent OP-IR-01 R1 review is running.** The prepared
@@ -766,6 +773,9 @@ Reviewer has completed the intermediate REQUEST CHANGES review and released the 
 Two P2 findings: result dependency identity is not bound before history metadata is discarded; transaction-start time permits authority invocation after permission expiry. Independent builds/preflights and full/focused test evidence are preserved separately, including the historical optional citext failure, five skips and the author's acknowledged earlier evidence collision. No applied migration was repeated, no feature source/test was modified and no persistent helper/grant remains. One worktree, main / 96cc321425c24d903e2dc243f636849eddf62b84, zero staging/commits. This explicit release supersedes only the preceding active-review assignment; all historical records remain below.
 
 ---
+
+
+</details>
 
 # G02 shared worktree coordination
 

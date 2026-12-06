@@ -1,0 +1,349 @@
+# PostgreSQL test execution approval report
+
+Status: WITHHELD. This report requests no implicit approval. Owner selected diagnostics/tests without permission changes. No tests listed below have been executed by this audit. Target is only localhost:5432/tradecore_paper_test, PostgreSQL 18.7. No migration or extension installation is proposed.
+
+## Decision required
+
+The existing privileged suites are incompatible with the latest instruction to avoid modifying existing roles/privileges. Some grant EXECUTE to the existing shared runtime role, and the durability lease commits its grants and fixtures before revoking them. They cannot be described as using isolated roles. Approval to inspect this report is not permission to execute them. The recommended next step is to design a separately reviewed disposable database and uniquely scoped login/fixture plan; no such environment has been provisioned and no executable cleanup guarantee is asserted.
+
+## Exact commands and test identities
+
+For each CONFIG in Debug, Release, the existing commands would be:
+
+```powershell
+dotnet test tests/TradeCore.IntegrationTests -c CONFIG --no-build --no-restore --filter "FullyQualifiedName~G02" --logger trx --results-directory <new-evidence-directory>
+dotnet test tests/TradeCore.IntegrationTests -c CONFIG --no-build --no-restore --logger trx --results-directory <new-evidence-directory>
+```
+
+Both commands are BLOCKED; CONFIG and evidence directory must be resolved before approval. The full command also includes safe tests, historical skips and optional citext behavior. No failed test will be suppressed or edited into a skip. Individual suite selection uses `--filter FullyQualifiedName~TradeCore.IntegrationTests.CLASS` with the exact class names below. Exact method identities follow; theory attributes/member-data values are retained in the source snapshot and compiled discovery evidence.
+
+| Class | Method |
+|---|---|
+| `G02ConcurrentSealPostgresTests` | `MemberInsertedBeforeSealVisibilityCannotCommitInAnotherTransaction` |
+| `G02ConcurrentSealPostgresTests` | `SameTransactionCanInsertDeclaredSourceBeforeReceiptAndSeal` |
+| `G02ConcurrentSealPostgresTests` | `DependencyChildOfUncommittedSnapshotNeverBecomesALateMember` |
+| `G02ConcurrentSealPostgresTests` | `DependencyObservationCannotCommitAfterAnInvisibleConcurrentSeal` |
+| `G02FinancialBootstrapPostgresTests` | `UnknownOrExplicitlyMissingCommandFactsStageOnlyConservativeHold` |
+| `G02FinancialBootstrapPostgresTests` | `FailureAfterEveryFinancialWriteAbortsTheCallerMarkerAndEntireSet` |
+| `G02FinancialBootstrapPostgresTests` | `DeferredFinancialFaultThrowsBeforeStagedOrSameTransactionReplayAndRollsBackEverything` |
+| `G02FinancialBootstrapPostgresTests` | `SuccessfulStagingAndReplayRestoreDeferredConstraintsForCallerContinuation` |
+| `G02FinancialBootstrapPostgresTests` | `ServerIntegerPackingUsesExactQuotientsAtWideNonPowerOfTwoBoundaries` |
+| `G02FinancialBootstrapPostgresTests` | `DirectRuntimeEndpointRejectsChangedTemplatesOriginalFloorsAndAuthorityWithoutPartialWrites` |
+| `G02FinancialBootstrapPostgresTests` | `CallerOwnedParticipantStagesTheWholeZeroDeltaSetReplaysExactCommandAndRollsBack` |
+| `G02FinancialBootstrapPostgresTests` | `OriginalCanonicalFinancialBootstrapReachesTheCompleteLockedSnapshotAndRollsBack` |
+| `G02FinancialBootstrapPostgresTests` | `LockedOriginalProjectionContradictionsRejectBeforeFinancialStaging` |
+| `G02FinancialBootstrapPostgresTests` | `SealedOriginalObligationMaterializesAndRemainsUnchangedThroughRetentionOrUnknownHold` |
+| `G02FinancialBootstrapPostgresTests` | `SealedOriginalObligationPreservesBothOwnedPositionAndProtectionLinks` |
+| `G02FinancialBootstrapPostgresTests` | `LockedObligationProjectionCannotReplaceItsSealedOriginalCertificate` |
+| `G02FinancialBootstrapPostgresTests` | `ForeignAccountProtectionCannotBorrowAnOwnedPositionThroughTheHistoricalUserOnlyForeignKey` |
+| `G02FinancialServicePostgresTests` | `DedicatedLoginAuthenticatesWithNoImplicitFinancialPrivileges` |
+| `G02FinancialServicePostgresTests` | `DedicatedLoginCannotBypassRestrictedEndpoints` |
+| `G02FinancialServicePostgresTests` | `ProspectiveAuthorityReadsRequireAllCurrentOwnedGates` |
+| `G02RetentionAttemptPostgresTests` | `ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion` |
+| `G02RetentionAttemptPostgresTests` | `TerminalCommittedDuplicateRechecksItsImmutableVerifiedResultAnchor` |
+| `G02RetentionAttemptPostgresTests` | `ProspectiveOutcomeWriterPreservesOriginalsAndHoldsWithBoundedImmutableObservations` |
+| `G02RetentionAttemptPostgresTests` | `WholeOriginalCallerRollbackProducesProofOnlyAfterTheMarkerAndCompleteFinancialSetAreRolledBack` |
+| `G02RetentionAttemptPostgresTests` | `RollingBackReplayFinishesTheCallerButNeverProducesOriginalAbortedProof` |
+| `G02RetentionAttemptPostgresTests` | `MissingOriginalReceiptNeverStagesOrClearsAnExistingHold` |
+| `G02RetentionAttemptPostgresTests` | `HeldAccountCanInspectItsOwnProvisionalReceiptWithoutTreatingItAsCommittedOrChangingAnyState` |
+| `G02RetentionAttemptPostgresTests` | `ProspectiveChargeKeepsOneExactOriginalAcrossDuplicateRequestsAndRollsBackItsEntireSchemaAndData` |
+| `G02RetentionCompanionPostgresTests` | `CompanionConstraintsAndRuntimeDenialAreActuallyInstalled` |
+| `G02RetentionCompanionPostgresTests` | `SameTransactionEvidenceCommitsAndLaterMutationOrAppendRejects` |
+| `G02RetentionCompanionPostgresTests` | `CallerRollbackLeavesNoEvidenceOrReceipt` |
+| `G02RetentionCompanionPostgresTests` | `EvidenceCannotBorrowAnotherOwnersSeal` |
+| `G02RetentionDurabilityPostgresTests` | `EndpointLeaseCleanupUsesFreshAdministrationAfterOriginalConnectionCloses` |
+| `G02RetentionDurabilityPostgresTests` | `AuthenticatedCommitAndFreshReplayPreserveOriginalWideFinancialSet` |
+| `G02RetentionDurabilityPostgresTests` | `CallerMarkerCommitsWithFinancialSetAndPureRejectionRollsBackWholeCaller` |
+| `G02RetentionDurabilityPostgresTests` | `AuthenticatedSameKeyContentionCommitsOneSetAndExplicitFreshReplayWithoutRetry` |
+| `G02RetentionDurabilityPostgresTests` | `BusinessLockExpiryHitsFinalPrewriteGateAndRollsBackEveryTable` |
+| `G02RetentionOperatorAuthorityPostgresTests` | `OperatorOriginalReceiptInspectionHasNoStagingOrDecisionFallback` |
+| `G02RetentionOperatorAuthorityPostgresTests` | `ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority` |
+| `G02RetentionReadBoundaryPostgresTests` | `CanonicalOwnedEnvelopePrefixExtractsItsExactKeyAndRollbackPreservesInventory` |
+| `G02RetentionReadBoundaryPostgresTests` | `MigratorCannotBecomeAnApplicationWriterThroughSecurityDefinerOwnership` |
+| `G02RetentionReadBoundaryPostgresTests` | `CaptureRejectsMissingScopeBeforeAuthorityLookup` |
+| `G02RetentionReadBoundaryPostgresTests` | `ServerWholeSetMatchesIndependentVectorAndRejectsInvalidWork` |
+| `G02RetentionReadBoundaryPostgresTests` | `TransactionScopeCanBeReenteredButCannotChangeAnyOwnedIdentity` |
+| `G02RetentionReadBoundaryPostgresTests` | `ServerTemplateMatchesCanonicalSuccessorAndKeepsAllOtherFields` |
+| `G02SchemaPostgresTests` | `AllSelectedTablesAndColumnsMatchTheExplicitEfCatalog` |
+| `G02SchemaPostgresTests` | `RuntimeAndPublicCannotWriteTablesOrExecuteUnapprovedFunctions` |
+| `G02SchemaPostgresTests` | `Historical46DecimalMappingsRemainExactAndUnmodified` |
+| `G02SchemaPostgresTests` | `IntegralDomainRejectsNonfiniteAndFractionalValues` |
+| `G02SchemaPostgresTests` | `CanonicalIdentifiersPreserveNulAndTheExactDomainPreservesWideIntegers` |
+| `G02SealedMembershipPostgresTests` | `MissingAuditOrOutboxRollsBackReceiptAndAllFixtureRows` |
+| `G02SealedMembershipPostgresTests` | `MissingSealCannotCommitReceipt` |
+| `G02SealedMembershipPostgresTests` | `CompleteSchemaFixtureCommitsOnceAndCannotGainLateOutboxMembers` |
+| `G02SealedMembershipPostgresTests` | `OwnedBindingRejectsAnExistingAccountUnderAForeignUser` |
+| `G02SealedMembershipPostgresTests` | `ImmutableProfileRejectsEvenAnOwnerUpdate` |
+| `G02SealedMembershipPostgresTests` | `CompetingOriginalKeysHaveOneDatabaseWinnerAndNoAutomaticRetry` |
+
+## Role and permission impact
+
+The operator suite creates the fixed role `tradecore_financial_test_operator` as LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOREPLICATION NOBYPASSRLS inside its transaction; it requires prior absence and fails if present. It grants `tradecore_financial_admin` WITH ADMIN FALSE, INHERIT TRUE, SET FALSE; USAGE on tc_finance; EXECUTE on retention_operator_authority_v1(uuid,uuid,uuid), and receipt tests also retention_operator_receipt_v1(uuid,uuid,uuid,uuid,bytea,bytea). The authority grant includes the existing `tradecore_financial_test_service` too. A negative case grants runtime membership to the new operator. These fixtures use privileged SET LOCAL SESSION AUTHORIZATION, not a genuine new operator login.
+
+Other suites grant the existing `tradecore_financial_test_runtime` EXECUTE on capture_retention_v1(uuid,uuid,uuid,uuid,uuid), load_retention_v1(uuid,uuid,uuid,uuid,bytea,bytea), stage_retain_protection_v1 and prospective charge/observe/resolve endpoints. Negative service tests temporarily grant CREATE on tc_finance to the existing runtime capability. Continuation tests grant INSERT on temporary g02_continuation_parent/g02_continuation_child and SELECT on g02_caller_marker. Prospective SQL revokes PUBLIC execution on newly created helpers. The exact source statements, multiline continuations, signature expressions and file/line locations are exhaustively enumerated in `postgresql-approval-statements.json`; the source snapshot resolves composed signatures without guessing generated SQL. No new password, credential reset or role provisioning is approved.
+
+Role identifiers referenced across fixture/prospective SQL closure (a reference does not mean every role is changed):
+
+`tradecore_financial_admin`, `tradecore_financial_recovery`, `tradecore_financial_test_operator`, `tradecore_financial_test_runtime`, `tradecore_financial_test_service`, `tradecore_paper_ledger_owner`, `tradecore_paper_test`, `tradecore_paper_test_migrator`, `tradecore_paper_test_owner`
+
+## Synthetic table and record scope
+
+`G02SchemaFixture.Seed`, `G02DependencySchemaFixture`, and `G02FinancialBootstrapFixture.Seed` allocate fresh Guid identities for user/account/venue/profile/reservation/operation and their owned closure. Exact column lists, literal values and bound parameter construction are preserved in PostgreSQL_Approval_Source.zip. UUID values do not exist before execution and cannot honestly be prelisted as concrete record IDs. A future approved runner must record them before committing and reject collisions; this audit has created none.
+
+The fixture/prospective implementation write-target inventory follows. It includes conditional negative probes and underlying function writes, not a claim that every test changes every table:
+
+- `g02_attempt_rollback_marker`
+- `g02_caller_marker`
+- `g02_continuation_child`
+- `g02_continuation_parent`
+- `g02_deferred_marker`
+- `g02_durable_caller_marker`
+- `g02_failure_marker`
+- `public."ExchangeAccounts"`
+- `public."PaperAccounts"`
+- `public."Users"`
+- `tc_finance."AccountAuthorityHeads"`
+- `tc_finance."AccountingDomains"`
+- `tc_finance."AuthorizationAuthorityHeads"`
+- `tc_finance."CapacityProfileHistory"`
+- `tc_finance."DependencyBuckets"`
+- `tc_finance."DependencyMembers"`
+- `tc_finance."DependencyObservations"`
+- `tc_finance."DependencySnapshots"`
+- `tc_finance."DomainDimensions"`
+- `tc_finance."EntryLifecycleHeads"`
+- `tc_finance."EntryStages"`
+- `tc_finance."FinancialOperationReceipts"`
+- `tc_finance."FinancialOutbox"`
+- `tc_finance."GlobalAuthorityHeads"`
+- `tc_finance."OperationAttemptFacts"`
+- `tc_finance."OperationControls"`
+- `tc_finance."OperationEffects"`
+- `tc_finance."OperationSeals"`
+- `tc_finance."OperationSourceUses"`
+- `tc_finance."OwnedVenueBindings"`
+- `tc_finance."ParentTradeIntents"`
+- `tc_finance."ProtectedCloseObligations"`
+- `tc_finance."RecoveryAuthorityHead"`
+- `tc_finance."RecoveryGenerations"`
+- `tc_finance."ReservationBalances"`
+- `tc_finance."ReservationEpochs"`
+- `tc_finance."ReservationEventAmounts"`
+- `tc_finance."ReservationEvents"`
+- `tc_finance."Reservations"`
+- `tc_finance."RetainOperationEvidence"`
+- `tc_finance."SecurityAuditEvents"`
+- `tc_finance."ServiceAccountBindings"`
+- `tc_finance."UnitDefinitions"`
+- `tc_finance."UserAuthorityHeads"`
+- `tc_finance."WriterAuthorityHeads"`
+- `tc_finance."WriterGrants"`
+
+The retained seed includes owned user/venue/Paper account, capacity/profile/history, authority and service binding, grant/recovery/writer/account/lifecycle/parent/dependency/reservation state and immutable member evidence. Selected retention additionally writes receipt/evidence/seal, security audit/outbox, version/history and amount facts; attempt fixtures write OperationControls/OperationAttemptFacts and affected account hold/cause. Refer to the source snapshot for exact parameter-to-record maps and conditional cardinalities. Prospective M06 fixtures temporarily replace CK_T31_2 and install helpers/triggers transactionally; even rollback-only DDL is withheld here.
+
+## Commit, rollback and cleanup
+
+Most prospective/operator fixtures explicitly roll back transaction-local roles, grants, helpers, constraint changes and seeded rows and compare all 89 data-table fingerprints. G02RetentionDurabilityPostgresTests.Lease.Create COMMITS grants plus synthetic state; Dispose uses a fresh administrative connection, commits REVOKE ALL on the three endpoint signatures, and separately disables only the fixture binding by full owned scope/principal. It intentionally retains financial evidence. Other committed/concurrency fixtures also retain synthetic evidence. This is not database-wide preservation and not a safe restoration of arbitrary pre-existing grants: REVOKE ALL could remove an incoming grant unless the zero-grant precondition holds.
+
+Do not delete retained evidence, drop a pre-existing role, repair an unexpected role, alter original user records, or repeat uncertain financial operations. On cleanup failure, retain evidence, disable further execution and report exact residual state; do not retry an uncertain financial operation automatically. No destructive cleanup is approved on the shared database. A new isolated plan must use unique roles and a recorded fixture identity manifest; remove only newly created resources after exact identity/hash verification and separate approval for destructive cleanup, or retain the entire disposable database quarantined.
+
+## Before/after preservation and overwrite confirmation
+
+Before approved execution: verify target/configuration origin, login/current role, server version, schema owner, five migration IDs, zero pending, zero other active transactions, exact source/artifact hashes, all 89 row counts/content digests, full role/membership/schema ACL/function owner/body/config/ACL inventories, triggers/constraints/indexes and all enabled service bindings. Fail if a proposed isolated role already exists or any precondition differs. After each rollback and final connection disposal: repeat inventories, compare semantically, verify no new operator role/helpers/transactions and unchanged runtime privileges. For committed tests, use a preapproved per-record delta allowlist and unchanged pre-existing-record digests; whole-database equality must not be claimed.
+
+Current confirmation: this audit has not overwritten or changed any database user data, role or permission. Future blanket confirmation is IMPOSSIBLE for these existing fixtures because they explicitly change shared-role grants. They remain unexecuted. An isolated revised plan, exact generated SQL and explicit owner approval are prerequisites. This report is an impact inventory and rejection of the current shared-role execution plan, not an assurance that it is safe to run unchanged.
+
+
+## Compiled blocked case identities
+
+These names were discovered without executing a test; parameterized cases are expanded by the installed runner.
+
+```text
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.MemberInsertedBeforeSealVisibilityCannotCommitInAnotherTransaction(isolation: ReadCommitted, beforeSeal: False)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.MemberInsertedBeforeSealVisibilityCannotCommitInAnotherTransaction(isolation: ReadCommitted, beforeSeal: True)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.MemberInsertedBeforeSealVisibilityCannotCommitInAnotherTransaction(isolation: RepeatableRead, beforeSeal: False)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.MemberInsertedBeforeSealVisibilityCannotCommitInAnotherTransaction(isolation: RepeatableRead, beforeSeal: True)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.MemberInsertedBeforeSealVisibilityCannotCommitInAnotherTransaction(isolation: Serializable, beforeSeal: False)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.MemberInsertedBeforeSealVisibilityCannotCommitInAnotherTransaction(isolation: Serializable, beforeSeal: True)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.MemberInsertedBeforeSealVisibilityCannotCommitInAnotherTransaction(isolation: ReadUncommitted, beforeSeal: False)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.MemberInsertedBeforeSealVisibilityCannotCommitInAnotherTransaction(isolation: ReadUncommitted, beforeSeal: True)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.SameTransactionCanInsertDeclaredSourceBeforeReceiptAndSeal(isolation: ReadCommitted)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.SameTransactionCanInsertDeclaredSourceBeforeReceiptAndSeal(isolation: RepeatableRead)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.SameTransactionCanInsertDeclaredSourceBeforeReceiptAndSeal(isolation: Serializable)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.SameTransactionCanInsertDeclaredSourceBeforeReceiptAndSeal(isolation: ReadUncommitted)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.DependencyChildOfUncommittedSnapshotNeverBecomesALateMember(isolation: ReadCommitted)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.DependencyChildOfUncommittedSnapshotNeverBecomesALateMember(isolation: RepeatableRead)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.DependencyChildOfUncommittedSnapshotNeverBecomesALateMember(isolation: Serializable)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.DependencyChildOfUncommittedSnapshotNeverBecomesALateMember(isolation: ReadUncommitted)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.DependencyObservationCannotCommitAfterAnInvisibleConcurrentSeal(isolation: ReadCommitted)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.DependencyObservationCannotCommitAfterAnInvisibleConcurrentSeal(isolation: RepeatableRead)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.DependencyObservationCannotCommitAfterAnInvisibleConcurrentSeal(isolation: Serializable)
+TradeCore.IntegrationTests.G02ConcurrentSealPostgresTests.DependencyObservationCannotCommitAfterAnInvisibleConcurrentSeal(isolation: ReadUncommitted)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.UnknownOrExplicitlyMissingCommandFactsStageOnlyConservativeHold(missingFacts: False)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.UnknownOrExplicitlyMissingCommandFactsStageOnlyConservativeHold(missingFacts: True)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.FailureAfterEveryFinancialWriteAbortsTheCallerMarkerAndEntireSet(table: "AccountAuthorityHeads", operation: "UPDATE")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.FailureAfterEveryFinancialWriteAbortsTheCallerMarkerAndEntireSet(table: "EntryLifecycleHeads", operation: "UPDATE")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.FailureAfterEveryFinancialWriteAbortsTheCallerMarkerAndEntireSet(table: "FinancialOperationReceipts", operation: "INSERT")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.FailureAfterEveryFinancialWriteAbortsTheCallerMarkerAndEntireSet(table: "ReservationEvents", operation: "INSERT")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.FailureAfterEveryFinancialWriteAbortsTheCallerMarkerAndEntireSet(table: "ReservationEventAmounts", operation: "INSERT")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.FailureAfterEveryFinancialWriteAbortsTheCallerMarkerAndEntireSet(table: "OperationEffects", operation: "INSERT")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.FailureAfterEveryFinancialWriteAbortsTheCallerMarkerAndEntireSet(table: "DependencyObservations", operation: "INSERT")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.FailureAfterEveryFinancialWriteAbortsTheCallerMarkerAndEntireSet(table: "RetainOperationEvidence", operation: "INSERT")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.FailureAfterEveryFinancialWriteAbortsTheCallerMarkerAndEntireSet(table: "SecurityAuditEvents", operation: "INSERT")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.FailureAfterEveryFinancialWriteAbortsTheCallerMarkerAndEntireSet(table: "FinancialOutbox", operation: "INSERT")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.FailureAfterEveryFinancialWriteAbortsTheCallerMarkerAndEntireSet(table: "OperationSeals", operation: "INSERT")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.DeferredFinancialFaultThrowsBeforeStagedOrSameTransactionReplayAndRollsBackEverything(replay: False)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.DeferredFinancialFaultThrowsBeforeStagedOrSameTransactionReplayAndRollsBackEverything(replay: True)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.SuccessfulStagingAndReplayRestoreDeferredConstraintsForCallerContinuation(replay: False)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.SuccessfulStagingAndReplayRestoreDeferredConstraintsForCallerContinuation(replay: True)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.ServerIntegerPackingUsesExactQuotientsAtWideNonPowerOfTwoBoundaries
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.DirectRuntimeEndpointRejectsChangedTemplatesOriginalFloorsAndAuthorityWithoutPartialWrites
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.CallerOwnedParticipantStagesTheWholeZeroDeltaSetReplaysExactCommandAndRollsBack(wide: False)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.CallerOwnedParticipantStagesTheWholeZeroDeltaSetReplaysExactCommandAndRollsBack(wide: True)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.OriginalCanonicalFinancialBootstrapReachesTheCompleteLockedSnapshotAndRollsBack(wide: False)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.OriginalCanonicalFinancialBootstrapReachesTheCompleteLockedSnapshotAndRollsBack(wide: True)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedOriginalProjectionContradictionsRejectBeforeFinancialStaging(variant: "configuration")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedOriginalProjectionContradictionsRejectBeforeFinancialStaging(variant: "parent-version")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedOriginalProjectionContradictionsRejectBeforeFinancialStaging(variant: "initial-risk")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedOriginalProjectionContradictionsRejectBeforeFinancialStaging(variant: "lifetime-risk")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedOriginalProjectionContradictionsRejectBeforeFinancialStaging(variant: "stage-version")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedOriginalProjectionContradictionsRejectBeforeFinancialStaging(variant: "stage-ordinal")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedOriginalProjectionContradictionsRejectBeforeFinancialStaging(variant: "allocation")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedOriginalProjectionContradictionsRejectBeforeFinancialStaging(variant: "filled")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedOriginalProjectionContradictionsRejectBeforeFinancialStaging(variant: "pending")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedOriginalProjectionContradictionsRejectBeforeFinancialStaging(variant: "planned")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedOriginalProjectionContradictionsRejectBeforeFinancialStaging(variant: "received")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedOriginalProjectionContradictionsRejectBeforeFinancialStaging(variant: "deadline")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.SealedOriginalObligationMaterializesAndRemainsUnchangedThroughRetentionOrUnknownHold(wide: False, unknown: False)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.SealedOriginalObligationMaterializesAndRemainsUnchangedThroughRetentionOrUnknownHold(wide: True, unknown: False)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.SealedOriginalObligationMaterializesAndRemainsUnchangedThroughRetentionOrUnknownHold(wide: False, unknown: True)
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.SealedOriginalObligationPreservesBothOwnedPositionAndProtectionLinks
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedObligationProjectionCannotReplaceItsSealedOriginalCertificate(variant: "status")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedObligationProjectionCannotReplaceItsSealedOriginalCertificate(variant: "version")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedObligationProjectionCannotReplaceItsSealedOriginalCertificate(variant: "head")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedObligationProjectionCannotReplaceItsSealedOriginalCertificate(variant: "certificate")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.LockedObligationProjectionCannotReplaceItsSealedOriginalCertificate(variant: "vector")
+TradeCore.IntegrationTests.G02FinancialBootstrapPostgresTests.ForeignAccountProtectionCannotBorrowAnOwnedPositionThroughTheHistoricalUserOnlyForeignKey
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.DedicatedLoginAuthenticatesWithNoImplicitFinancialPrivileges
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.DedicatedLoginCannotBypassRestrictedEndpoints(sql: "SELECT * FROM tc_finance.\"AccountAuthorityHeads\"")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.DedicatedLoginCannotBypassRestrictedEndpoints(sql: "SET ROLE tradecore_paper_ledger_owner")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.DedicatedLoginCannotBypassRestrictedEndpoints(sql: "SET ROLE tradecore_financial_admin")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.DedicatedLoginCannotBypassRestrictedEndpoints(sql: "SET ROLE tradecore_financial_recovery")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.ProspectiveAuthorityReadsRequireAllCurrentOwnedGates(variant: "valid", expectedError: null)
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.ProspectiveAuthorityReadsRequireAllCurrentOwnedGates(variant: "revoked", expectedError: "TC004")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.ProspectiveAuthorityReadsRequireAllCurrentOwnedGates(variant: "expired", expectedError: "TC004")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.ProspectiveAuthorityReadsRequireAllCurrentOwnedGates(variant: "expired-after-begin", expectedError: "TC004")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.ProspectiveAuthorityReadsRequireAllCurrentOwnedGates(variant: "disabled", expectedError: "TC004")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.ProspectiveAuthorityReadsRequireAllCurrentOwnedGates(variant: "recovery-held", expectedError: "TC005")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.ProspectiveAuthorityReadsRequireAllCurrentOwnedGates(variant: "global-held", expectedError: "TC005")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.ProspectiveAuthorityReadsRequireAllCurrentOwnedGates(variant: "user-held", expectedError: "TC005")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.ProspectiveAuthorityReadsRequireAllCurrentOwnedGates(variant: "account-held", expectedError: "TC005")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.ProspectiveAuthorityReadsRequireAllCurrentOwnedGates(variant: "foreign-account", expectedError: "TC004")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.ProspectiveAuthorityReadsRequireAllCurrentOwnedGates(variant: "writer-mismatch", expectedError: "TC005")
+TradeCore.IntegrationTests.G02FinancialServicePostgresTests.ProspectiveAuthorityReadsRequireAllCurrentOwnedGates(variant: "unsafe-schema-create", expectedError: "TC004")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "valid-unknown")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "operator-closed")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "clear-hold")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "gap")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "terminal")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "immutable")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "oversize")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "token")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "ordinal")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "truncate")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "delete")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "sticky")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "namespace")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "policy")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "started")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "canonical")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "codec")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "deadline")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "saturation")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveImmutableAttemptGuardsEnforceOriginalsClosedBoundsAndDeferredCompletion(fault: "observation-id")
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.TerminalCommittedDuplicateRechecksItsImmutableVerifiedResultAnchor(change: 0)
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.TerminalCommittedDuplicateRechecksItsImmutableVerifiedResultAnchor(change: 1)
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.TerminalCommittedDuplicateRechecksItsImmutableVerifiedResultAnchor(change: 2)
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveOutcomeWriterPreservesOriginalsAndHoldsWithBoundedImmutableObservations(mode: 0)
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveOutcomeWriterPreservesOriginalsAndHoldsWithBoundedImmutableObservations(mode: 1)
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveOutcomeWriterPreservesOriginalsAndHoldsWithBoundedImmutableObservations(mode: 2)
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveOutcomeWriterPreservesOriginalsAndHoldsWithBoundedImmutableObservations(mode: 3)
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveOutcomeWriterPreservesOriginalsAndHoldsWithBoundedImmutableObservations(mode: 4)
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveOutcomeWriterPreservesOriginalsAndHoldsWithBoundedImmutableObservations(mode: 5)
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveOutcomeWriterPreservesOriginalsAndHoldsWithBoundedImmutableObservations(mode: 6)
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.WholeOriginalCallerRollbackProducesProofOnlyAfterTheMarkerAndCompleteFinancialSetAreRolledBack
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.RollingBackReplayFinishesTheCallerButNeverProducesOriginalAbortedProof
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.MissingOriginalReceiptNeverStagesOrClearsAnExistingHold(held: False)
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.MissingOriginalReceiptNeverStagesOrClearsAnExistingHold(held: True)
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.HeldAccountCanInspectItsOwnProvisionalReceiptWithoutTreatingItAsCommittedOrChangingAnyState
+TradeCore.IntegrationTests.G02RetentionAttemptPostgresTests.ProspectiveChargeKeepsOneExactOriginalAcrossDuplicateRequestsAndRollsBackItsEntireSchemaAndData
+TradeCore.IntegrationTests.G02RetentionCompanionPostgresTests.CompanionConstraintsAndRuntimeDenialAreActuallyInstalled
+TradeCore.IntegrationTests.G02RetentionCompanionPostgresTests.SameTransactionEvidenceCommitsAndLaterMutationOrAppendRejects
+TradeCore.IntegrationTests.G02RetentionCompanionPostgresTests.CallerRollbackLeavesNoEvidenceOrReceipt
+TradeCore.IntegrationTests.G02RetentionCompanionPostgresTests.EvidenceCannotBorrowAnotherOwnersSeal
+TradeCore.IntegrationTests.G02RetentionDurabilityPostgresTests.EndpointLeaseCleanupUsesFreshAdministrationAfterOriginalConnectionCloses
+TradeCore.IntegrationTests.G02RetentionDurabilityPostgresTests.AuthenticatedCommitAndFreshReplayPreserveOriginalWideFinancialSet(wide: False)
+TradeCore.IntegrationTests.G02RetentionDurabilityPostgresTests.AuthenticatedCommitAndFreshReplayPreserveOriginalWideFinancialSet(wide: True)
+TradeCore.IntegrationTests.G02RetentionDurabilityPostgresTests.CallerMarkerCommitsWithFinancialSetAndPureRejectionRollsBackWholeCaller
+TradeCore.IntegrationTests.G02RetentionDurabilityPostgresTests.AuthenticatedSameKeyContentionCommitsOneSetAndExplicitFreshReplayWithoutRetry
+TradeCore.IntegrationTests.G02RetentionDurabilityPostgresTests.BusinessLockExpiryHitsFinalPrewriteGateAndRollsBackEveryTable(lifecycle: False)
+TradeCore.IntegrationTests.G02RetentionDurabilityPostgresTests.BusinessLockExpiryHitsFinalPrewriteGateAndRollsBackEveryTable(lifecycle: True)
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.OperatorOriginalReceiptInspectionHasNoStagingOrDecisionFallback(scenario: "missing")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.OperatorOriginalReceiptInspectionHasNoStagingOrDecisionFallback(scenario: "provisional")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.OperatorOriginalReceiptInspectionHasNoStagingOrDecisionFallback(scenario: "wrong-current-principal")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.OperatorOriginalReceiptInspectionHasNoStagingOrDecisionFallback(scenario: "runtime-caller")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority(scenario: "held-owner")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority(scenario: "wrong-scope")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority(scenario: "binding-disabled")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority(scenario: "permission-expired-after-begin")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority(scenario: "permission-revoked")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority(scenario: "wrong-writer")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority(scenario: "runtime-caller")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority(scenario: "privileged-caller")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority(scenario: "missing-admin-capability")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority(scenario: "mixed-runtime-capability")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority(scenario: "global-held")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority(scenario: "user-held")
+TradeCore.IntegrationTests.G02RetentionOperatorAuthorityPostgresTests.ProspectiveOperatorInspectionRequiresSeparateCurrentOwnedAuthority(scenario: "recovery-held")
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.CanonicalOwnedEnvelopePrefixExtractsItsExactKeyAndRollbackPreservesInventory
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.MigratorCannotBecomeAnApplicationWriterThroughSecurityDefinerOwnership
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.CaptureRejectsMissingScopeBeforeAuthorityLookup(missing: 0, empty: False)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.CaptureRejectsMissingScopeBeforeAuthorityLookup(missing: 1, empty: False)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.CaptureRejectsMissingScopeBeforeAuthorityLookup(missing: 2, empty: False)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.CaptureRejectsMissingScopeBeforeAuthorityLookup(missing: 3, empty: False)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.CaptureRejectsMissingScopeBeforeAuthorityLookup(missing: 4, empty: False)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.CaptureRejectsMissingScopeBeforeAuthorityLookup(missing: 0, empty: True)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.CaptureRejectsMissingScopeBeforeAuthorityLookup(missing: 1, empty: True)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.CaptureRejectsMissingScopeBeforeAuthorityLookup(missing: 2, empty: True)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.CaptureRejectsMissingScopeBeforeAuthorityLookup(missing: 3, empty: True)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.CaptureRejectsMissingScopeBeforeAuthorityLookup(missing: 4, empty: True)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.ServerWholeSetMatchesIndependentVectorAndRejectsInvalidWork(variant: "valid")
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.ServerWholeSetMatchesIndependentVectorAndRejectsInvalidWork(variant: "negative")
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.ServerWholeSetMatchesIndependentVectorAndRejectsInvalidWork(variant: "weighted-total")
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.ServerWholeSetMatchesIndependentVectorAndRejectsInvalidWork(variant: "truncated")
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.TransactionScopeCanBeReenteredButCannotChangeAnyOwnedIdentity(changedIdentity: 0)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.TransactionScopeCanBeReenteredButCannotChangeAnyOwnedIdentity(changedIdentity: 1)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.TransactionScopeCanBeReenteredButCannotChangeAnyOwnedIdentity(changedIdentity: 2)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.TransactionScopeCanBeReenteredButCannotChangeAnyOwnedIdentity(changedIdentity: 3)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.TransactionScopeCanBeReenteredButCannotChangeAnyOwnedIdentity(changedIdentity: 4)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.ServerTemplateMatchesCanonicalSuccessorAndKeepsAllOtherFields(complex: False, held: False)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.ServerTemplateMatchesCanonicalSuccessorAndKeepsAllOtherFields(complex: False, held: True)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.ServerTemplateMatchesCanonicalSuccessorAndKeepsAllOtherFields(complex: True, held: False)
+TradeCore.IntegrationTests.G02RetentionReadBoundaryPostgresTests.ServerTemplateMatchesCanonicalSuccessorAndKeepsAllOtherFields(complex: True, held: True)
+TradeCore.IntegrationTests.G02SchemaPostgresTests.AllSelectedTablesAndColumnsMatchTheExplicitEfCatalog
+TradeCore.IntegrationTests.G02SchemaPostgresTests.RuntimeAndPublicCannotWriteTablesOrExecuteUnapprovedFunctions
+TradeCore.IntegrationTests.G02SchemaPostgresTests.Historical46DecimalMappingsRemainExactAndUnmodified
+TradeCore.IntegrationTests.G02SchemaPostgresTests.IntegralDomainRejectsNonfiniteAndFractionalValues(number: "NaN")
+TradeCore.IntegrationTests.G02SchemaPostgresTests.IntegralDomainRejectsNonfiniteAndFractionalValues(number: "Infinity")
+TradeCore.IntegrationTests.G02SchemaPostgresTests.IntegralDomainRejectsNonfiniteAndFractionalValues(number: "-Infinity")
+TradeCore.IntegrationTests.G02SchemaPostgresTests.IntegralDomainRejectsNonfiniteAndFractionalValues(number: "0.5")
+TradeCore.IntegrationTests.G02SchemaPostgresTests.CanonicalIdentifiersPreserveNulAndTheExactDomainPreservesWideIntegers
+TradeCore.IntegrationTests.G02SealedMembershipPostgresTests.MissingAuditOrOutboxRollsBackReceiptAndAllFixtureRows(audit: False, outbox: True)
+TradeCore.IntegrationTests.G02SealedMembershipPostgresTests.MissingAuditOrOutboxRollsBackReceiptAndAllFixtureRows(audit: True, outbox: False)
+TradeCore.IntegrationTests.G02SealedMembershipPostgresTests.MissingAuditOrOutboxRollsBackReceiptAndAllFixtureRows(audit: False, outbox: False)
+TradeCore.IntegrationTests.G02SealedMembershipPostgresTests.MissingSealCannotCommitReceipt
+TradeCore.IntegrationTests.G02SealedMembershipPostgresTests.CompleteSchemaFixtureCommitsOnceAndCannotGainLateOutboxMembers
+TradeCore.IntegrationTests.G02SealedMembershipPostgresTests.OwnedBindingRejectsAnExistingAccountUnderAForeignUser
+TradeCore.IntegrationTests.G02SealedMembershipPostgresTests.ImmutableProfileRejectsEvenAnOwnerUpdate
+TradeCore.IntegrationTests.G02SealedMembershipPostgresTests.CompetingOriginalKeysHaveOneDatabaseWinnerAndNoAutomaticRetry
+```

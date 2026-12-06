@@ -1,3 +1,34 @@
+# TradeCore continuation checkpoint
+
+Audit date: 6 December 2026 (Asia/Dubai). Audited base: `main/40cdcbb3673a56aa4e7d7c0d3c0506133fe536b4`. Current checks are audit execution, not independent milestone acceptance. See [current project status](PROJECT_STATUS.md), [test evidence](TEST_EXECUTION_REPORT.md) and [approval scope](POSTGRESQL_TEST_APPROVAL_REPORT.md).
+
+## Execution and baseline
+
+Audit identity: 01a24c0b-4437-71d1-9890-fbd3f6bbba43. Existing E:/Development/TradeCore, branch main, audited base HEAD 40cdcbb3673a56aa4e7d7c0d3c0506133fe536b4. Entry staged/unstaged/untracked: zero/zero/zero. GitHub main and successful fetch --no-write-fetch-head match that base. No clone, reset, clean, force, migration, production/trading or schedule action occurred.
+
+The latest ordinary fetch cannot create .git/FETCH_HEAD. Staging verified own test files fails creating .git/index.lock with Permission denied despite granted repository/.git access. No commit was created and no push attempted while staging is blocked. Exact final Git delivery receipt and inventory must be read with this checkpoint. Do not claim a pushed SHA until GitHub verification succeeds. The user authorizes a normal local commit and origin/main push of only verified own changes, after fresh safe fast-forward comparison; stop if remote advances.
+
+## Delivered and validated
+
+Seven implementation/test paths changed: new deterministic TAOD1 boundary/allocation tests; test-host console logging; exact public.citext provider metadata alias; provider regressions; and shared strict native-I/O qualification used by two existing integration tests. SQL/migrations/mappings and original M05/M06 contracts/reviews are unchanged. Documentation is reconciled with preserved historical content. Final both-config builds 0 warnings/errors; full units 2159/0/0; focused TAOD1 32/0/0; read-only preflight exit0. Selected integration both311pass/0fail/5skips exit0; full unfiltered and shared-role PostgreSQL suites withheld. Original 2139 unit IDs/names/outcomes all retained plus20 (12 TAOD1 and8provider). Raw failed development/environmental commands remain in evidence.
+
+DB: localhost5432/tradecore_paper_test/PostgreSQL18.7; fiveG02/11public migrations, zero pendingG02;45financialtables484columns,89fingerprints unchanged,27M05functions/runtimeEXECUTE0; no tenM06helpers/operatorrole/activepeertransaction. Full recorded catalog/role/membership/ACL equality. No committed fixture or temporary role was created by this audit.
+
+## Acceptance, owner gates and next action
+
+Full selected M05 and earlier IR-01 R1 acceptances stand only in their historical scopes. OP-IR-01 R1 independent verdict remains pending. No reviewer was dispatched; current audit tests are not independent acceptance. Full M06/G02/Phase5 is incomplete; M07–M11 and G03 have not started. ADMIN human-decision/audit application, inverse-state/dispatch/slot10, reviewed additive migration and actual committed/ACK-loss/restart/authenticated/operator/concurrency proofs remain unfinished.
+
+The owner reconfirmed keeping shared-role fixture exceptions WITHHELD after the approval report. Do not run these suites, modify existing roles, drop/re-add CK_T31_2, install citext or perform migrations without new explicit authorization. Native storage/capacity/production custody/recovery decisions remain open. Scheduler historical cancellation is unconfirmed; schedules were not queried or changed because the current task prohibits it.
+
+Exact next action: restore authorized Git metadata write capability for this existing checkout, then stage only the listed audited files, create a local commit, fetch origin/main without overwriting work, stop if remote advanced, push a safe fast-forward and verify the resulting SHA against GitHub main. After delivery, the next engineering gate is the eligible designated nonauthor OP-IR-01 R1 review of the frozen package. Reviewer must verify ownership and acquire the sole slot; no self-acceptance.
+
+This audit finishes its own active operations and releases the sole modifier/validator slot after final evidence/delivery recording. No database or build/test operation is left running. A successor must recheck actual activity and Git state rather than relying on historical ownership text.
+
+Final Git delivery record: branch `main`, HEAD/GitHub main `40cdcbb3673a56aa4e7d7c0d3c0506133fe536b4`, zero staged, 20 modified tracked and 17 untracked own files. Native staging exit128; no new commit SHA and no push. The narrowly scoped metadata grant did not resolve index.lock permission denial. An exit0 fetch's optional pack-refs error is retained; a later no-maintenance fetch completed cleanly.
+
+<details>
+<summary>Historical continuation records - original dates and bytes retained</summary>
+
 ## Latest verified handoff — independent review dispatch blocked
 
 6 December 2026. **No independent OP-IR-01 R1 review is running.** The prepared
@@ -1715,3 +1746,5 @@ M06 author validation event,6December2026,sole root01a23e2cslot retained: data-D
 
 M06 author validation event,6December2026,sole root01a23e2cslot retained: data-Debug pass=op-r1-green1 exit=0; outcomes={"Outcome":"Passed","Count":20}. Exact arguments/UTC/exits/log/TRX E:\Development\TradeCore\bin\G02M06-01a23e2c-20261206\op-r1-green1. Implementation acceptance and database deployment are not inferred. M05 selectedscope independently accepted; M06/G02 incomplete, no M07/G03. Five existing applied migrations remain unchanged, no migration run by this check. 14:25PM Dec6 UTC+4 one-time continuation delivered/current execution; consumed06:32 and09:50 schedulesDELETED; old19:50PAUSED/other schedulesunchanged. Next inspect this result and continue current bounded M06 component; no automatic financial retry. Historical evidence preserved.
 
+
+</details>

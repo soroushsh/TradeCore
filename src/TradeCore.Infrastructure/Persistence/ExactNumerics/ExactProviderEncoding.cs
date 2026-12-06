@@ -69,7 +69,9 @@ internal static class ExactProviderEncoding
     private static bool IsPlainTextMetadata(string type)
     {
         if(type.Length>27)return false;
-        if(type is "text" or "character varying" or "character" or "varchar" or "bpchar" or "name" or "citext" or "unknown")return true;
+        // Npgsql 10 reports the existing public extension type as public.citext.
+        // Accept this exact alias; arbitrary schemas, domains and arrays stay closed.
+        if(type is "text" or "character varying" or "character" or "varchar" or "bpchar" or "name" or "citext" or "public.citext" or "unknown")return true;
         var name=type.AsSpan();
         var prefix=name.StartsWith("character varying(",StringComparison.Ordinal)?18:
             name.StartsWith("character(",StringComparison.Ordinal)?10:0;

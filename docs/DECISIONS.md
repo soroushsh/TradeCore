@@ -1,3 +1,10 @@
+> Current implementation, acceptance, Git and execution status: [PROJECT_STATUS.md](PROJECT_STATUS.md). Updated 6 December 2026. All earlier checkpoint/ownership/schedule statements are dated history; permanent instructions and requirements below retain their original scope.
+
+> Owner audit/delivery authority permits verified own changes and a normal fast-forward origin/main push. Latest specific decision keeps shared test-role exceptions withheld. No business-policy change, migration, production/trading or schedule action is approved.
+
+<details>
+<summary>Historical checkpoint prefixes - preserved, superseded for current status</summary>
+
 ## Latest verified handoff — independent review dispatch blocked
 
 6 December 2026. **No independent OP-IR-01 R1 review is running.** The prepared
@@ -1514,6 +1521,9 @@ Older provider-pending/no-expiry/no-stage-weights/immediate-next-task labels bel
 ---
 
 The complete pre-synchronization document follows unchanged. Current authority above supersedes only conflicting status/next-task labels; all historical milestones and decisions remain preserved.
+
+
+</details>
 
 # Decisions
 

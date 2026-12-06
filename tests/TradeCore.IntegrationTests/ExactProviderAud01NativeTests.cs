@@ -26,20 +26,13 @@ public sealed class ExactProviderAud01NativeTests(ITestOutputHelper output)
     {
         await using var c=await Open();
         await using var tx=await c.BeginTransactionAsync();
-        await using var command=new NpgsqlCommand("""
+        await using var command=new NpgsqlCommand($$"""
             SELECT current_database(),session_user,current_user,current_schema(),current_setting('search_path'),
               current_setting('default_transaction_read_only'),current_setting('transaction_read_only'),
               current_setting('server_encoding'),current_setting('client_encoding'),current_setting('server_version'),
               (SELECT count(*) FROM pg_catalog.pg_extension WHERE extname='citext'),
               (SELECT count(*) FROM pg_catalog.pg_type WHERE typname='citext'),
-              EXISTS (SELECT 1 FROM pg_catalog.pg_type t
-                JOIN pg_catalog.pg_namespace n ON n.oid=t.typnamespace
-                JOIN pg_catalog.pg_depend d ON d.classid='pg_catalog.pg_type'::regclass AND d.objid=t.oid
-                  AND d.refclassid='pg_catalog.pg_extension'::regclass AND d.deptype='e'
-                JOIN pg_catalog.pg_extension e ON e.oid=d.refobjid
-                WHERE n.nspname='public' AND t.typname='citext' AND t.typtype='b' AND e.extname='citext'
-                  AND t.typinput='pg_catalog.textin'::regproc AND t.typoutput='pg_catalog.textout'::regproc
-                  AND t.typreceive='pg_catalog.textrecv'::regproc AND t.typsend='pg_catalog.textsend'::regproc)
+              {{CitextQualificationSql}}
             """,c,tx);
         await using var r=await command.ExecuteReaderAsync();Assert.True(await r.ReadAsync());
         Assert.Equal(PaperTestConnection.ExpectedDatabase,r.GetString(0));

@@ -12,6 +12,34 @@ namespace TradeCore.IntegrationTests;
 // Preparation only: never opens a connection implicitly or initializes schema.
 internal static class ExactProviderAcceptanceSupport
 {
+    // Standard citext has extension-owned internal wrappers around the native
+    // text I/O routines, with distinct pg_proc OIDs and citext signatures.
+    // Verify their implementation, signatures and membership, not just names.
+    internal const string CitextQualificationSql = """
+        EXISTS (SELECT 1 FROM pg_catalog.pg_type t
+          JOIN pg_catalog.pg_namespace n ON n.oid=t.typnamespace
+          JOIN pg_catalog.pg_depend d ON d.classid='pg_catalog.pg_type'::regclass
+            AND d.objid=t.oid AND d.refclassid='pg_catalog.pg_extension'::regclass AND d.deptype='e'
+          JOIN pg_catalog.pg_extension e ON e.oid=d.refobjid
+          WHERE n.nspname='public' AND t.typname='citext' AND t.typtype='b' AND e.extname='citext'
+            AND (SELECT count(*)=4 AND bool_and(
+              l.lanname='internal' AND p.prosrc=io.native AND p.pronargs=1
+              AND p.proargtypes[0]=io.argument AND p.prorettype=io.result
+              AND p.prokind='f' AND NOT p.prosecdef AND p.proisstrict
+              AND EXISTS (SELECT 1 FROM pg_catalog.pg_depend fd
+                WHERE fd.classid='pg_catalog.pg_proc'::regclass AND fd.objid=p.oid
+                  AND fd.refclassid='pg_catalog.pg_extension'::regclass
+                  AND fd.refobjid=e.oid AND fd.deptype='e'))
+              FROM (VALUES
+                (t.typinput,'textin','pg_catalog.cstring'::regtype::oid,t.oid),
+                (t.typoutput,'textout',t.oid,'pg_catalog.cstring'::regtype::oid),
+                (t.typreceive,'textrecv','pg_catalog.internal'::regtype::oid,t.oid),
+                (t.typsend,'textsend',t.oid,'pg_catalog.bytea'::regtype::oid)
+              ) io(function_oid,native,argument,result)
+              JOIN pg_catalog.pg_proc p ON p.oid=io.function_oid
+              JOIN pg_catalog.pg_language l ON l.oid=p.prolang))
+        """;
+
     internal static ExactNumericPolicy Policy(long input = 10000000, int version = 41)
         => new(new CapacityProfile("provider-acceptance-preparation", version, 256, "test-only",
             "SELECT-only synthetic arena; logical estimates, not production capacity.",

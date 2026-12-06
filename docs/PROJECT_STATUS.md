@@ -1,3 +1,34 @@
+# Project status - current engineering checkpoint
+
+Updated 6 December 2026, Asia/Dubai. This is the single authoritative current implementation/acceptance status. Older dated records below are historical evidence.
+
+Audited repository: E:/Development/TradeCore, branch main, HEAD 40cdcbb3673a56aa4e7d7c0d3c0506133fe536b4. Entry staged/unstaged/untracked: 0/0/0. Fresh fetch --no-write-fetch-head and GitHub main match. Only this audit's listed changes are pending: zero staged, 20 modified tracked and 17 untracked files. Git cannot create .git/index.lock, so no commit/push is claimed; delivery receipt accompanies the audit package.
+
+| Area | Current disposition |
+|---|---|
+| Historical Phase 5 / G02 | INCOMPLETE; M06 in progress; M07–M11 unfinished; no G03 |
+| M05 selected revision-3 retention | Historical independent acceptance retained only within that scope |
+| Earlier M06 IR-01 R1 | Independently accepted only for its listed correction |
+| OP-IR-01 R1 | Committed author correction rechecked; bounded independent verdict remains PENDING |
+| This audit | TAOD1 boundary evidence, test-host logging isolation, standard citext qualification/metadata correction and documentation reconciliation |
+| Final builds | Debug and Release exit0, zero warnings/errors |
+| Final unit suites | Debug and Release each 2159 passed, 0 failed, 0 skipped; 2139 baseline IDs/names/outcomes preserved plus20 |
+| Focused TAOD1 | Both configurations 32/0/0; direct rejection allocation 304 bytes for both 1/8 MiB inputs in recorded probes; regression detector only |
+| Permitted integration | Both configurations 311 passed, 0 failed, 5 existing skips; exact allowlist retained; not the unfiltered suite |
+| Full PostgreSQL/unfiltered integration | Shared-role/constraint-replacement/committed fixture suites WITHHELD under latest owner answer; no full green claim |
+| Database | localhost:5432/tradecore_paper_test/PostgreSQL18.7; fiveG02/11public migrations, zero pendingG02;45 tables/484 columns,27M05functions/runtimeEXECUTE0; all89 data fingerprints/catalogs unchanged |
+| Optional citext | Existing public.citext1.8 verified; old failure caused by wrong I/O-OID assumption and qualified metadata spelling; no extension installation or DB change |
+| Environment | NuGet audit blocked by TLS; frontend dependencies absent; localization test passes in-process after child-spawn EPERM |
+
+No human-decision/application boundary, hold release, financial retry, new execution route or migration was enabled. ADMIN decision/audit application, complete inverse-state/dispatch/slot10, reviewed additive M06 migration and real committed/ACK-loss/restart/authenticated/operator/concurrency evidence remain open. No independent acceptance of this audit's own corrections is claimed.
+
+See [documentation entry](README.md), [continuation](TRADECORE_CONTINUATION_CHECKPOINT.md), [remediation](G02_M06_REMEDIATION_REPORT.md), [gap matrix](G02_M06_GAP_ANALYSIS.md), [test report](TEST_EXECUTION_REPORT.md) and [approval scope](POSTGRESQL_TEST_APPROVAL_REPORT.md). Exact logs/TRX/hashes/catalogs are in [dated audit evidence](audits/2026-12-06/README.md).
+
+Schedules were not queried or changed. Historical cancellation uncertainty is preserved; no automatic continuation is configured. The audit execution slot is released after final evidence recording; a successor must verify actual activity and acquire it explicitly.
+
+<details>
+<summary>Historical status records - preserved unchanged, superseded for current status</summary>
+
 ## Latest verified handoff — independent review dispatch blocked
 
 6 December 2026. **No independent OP-IR-01 R1 review is running.** The prepared
@@ -3056,3 +3087,5 @@ M06 author validation event,6December2026,sole root01a23e2cslot retained: data-D
 
 M06 author validation event,6December2026,sole root01a23e2cslot retained: data-Debug pass=op-r1-green1 exit=0; outcomes={"Outcome":"Passed","Count":20}. Exact arguments/UTC/exits/log/TRX E:\Development\TradeCore\bin\G02M06-01a23e2c-20261206\op-r1-green1. Implementation acceptance and database deployment are not inferred. M05 selectedscope independently accepted; M06/G02 incomplete, no M07/G03. Five existing applied migrations remain unchanged, no migration run by this check. 14:25PM Dec6 UTC+4 one-time continuation delivered/current execution; consumed06:32 and09:50 schedulesDELETED; old19:50PAUSED/other schedulesunchanged. Next inspect this result and continue current bounded M06 component; no automatic financial retry. Historical evidence preserved.
 
+
+</details>

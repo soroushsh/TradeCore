@@ -31,7 +31,7 @@ public sealed class ExactProviderTypmodTests
 
     public static IEnumerable<object[]> Accepted()
     {
-        foreach(var type in new[]{"text","character","character varying","varchar","bpchar","name","citext","unknown",
+        foreach(var type in new[]{"text","character","character varying","varchar","bpchar","name","citext","public.citext","unknown",
             "character(1)","character(2)","character(10485759)","character(10485760)",
             "character varying(1)","character varying(2)","character varying(10485759)","character varying(10485760)"})
             foreach(var value in new[]{"", "éفارسی🙂"}) yield return [type,value];
@@ -50,7 +50,7 @@ public sealed class ExactProviderTypmodTests
             "character (16)","character\tvarying(16)","character varying()","character varying(0)",
             "character varying(10485761)","character varying((16))","character varying(16) trailing",
             "character varying(00000001)","varchar(16)","bpchar(16)","char(16)","text(16)","name(16)",
-            "citext(16)","unknown(16)","numeric(16)","numeric(16,2)","public.character(16)",
+            "citext(16)","public.citext(16)","other.citext","public.citext[]","unknown(16)","numeric(16)","numeric(16,2)","public.character(16)",
             "pg_catalog.character(16)","\"character\"(16)","my_character(16)","character_domain(16)",
             "character[]","character varying[]","character varying(16)[]","","character(\ud800)"}) yield return [type];
     }
@@ -72,6 +72,7 @@ public sealed class ExactProviderTypmodTests
 
     [Theory] [InlineData("character(16)",-1)] [InlineData("character(16)",0)] [InlineData("character(16)",1)]
     [InlineData("character varying(16)",-1)] [InlineData("character varying(16)",0)] [InlineData("character varying(16)",1)]
+    [InlineData("public.citext",-1)] [InlineData("public.citext",0)] [InlineData("public.citext",1)]
     public void RemainingWireBytesNotCharacterCountDetermineAdmission(string type,int spare)
     {
         const string text="éیک             ";var bytes=Encoding.UTF8.GetByteCount(text);

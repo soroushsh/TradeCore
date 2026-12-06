@@ -1,3 +1,8 @@
+> Current implementation, acceptance, Git and execution status: [PROJECT_STATUS.md](PROJECT_STATUS.md). Updated 6 December 2026. All earlier checkpoint/ownership/schedule statements are dated history; permanent instructions and requirements below retain their original scope.
+
+<details>
+<summary>Historical checkpoint prefixes - preserved, superseded for current status</summary>
+
 ## Latest verified handoff — independent review dispatch blocked
 
 6 December 2026. **No independent OP-IR-01 R1 review is running.** The prepared
@@ -120,6 +125,9 @@ proof, complete guards/dispatch/closed-slot10, controlled migration and genuine
 committed/ACK-loss/restart/concurrency/privilege proofs. Production gates stay open.
 
 ---
+
+
+</details>
 
 # English documentation review and completion record
 
