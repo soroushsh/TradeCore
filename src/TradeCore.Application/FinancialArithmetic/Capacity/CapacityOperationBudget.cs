@@ -6,9 +6,13 @@ namespace TradeCore.Application.FinancialArithmetic.Capacity;
 public sealed class CapacityOperationBudget
 {
     private readonly object gate = new();
+    private readonly Action<ResourceRequirements>? observer;
     public CapacityProfile Profile { get; }
     public ResourceRequirements Usage { get; private set; } = new(0, 0, 0, 0, 0, 0, 0, 0);
     public CapacityOperationBudget(CapacityProfile profile) => Profile = profile;
+    // Internal prepaid-primitive bridge. The observer must debit before the primitive runs.
+    internal CapacityOperationBudget(CapacityProfile profile, Action<ResourceRequirements> observer)
+        : this(profile) => this.observer = observer;
     public void Preflight(ResourceRequirements additional) => ResourceProof.Fits(Sum(Usage, additional), Profile.Limits);
     internal void PrepareWholeOperation(ResourceRequirements proof) => ResourceProof.Fits(proof, Profile.Limits);
     /// <summary>Provider implementations must charge their bounded infrastructure work before
@@ -41,7 +45,9 @@ public sealed class CapacityOperationBudget
     {
         lock (gate)
         {
-            var next = Sum(Usage, additional); ResourceProof.Fits(next, Profile.Limits); Usage = next;
+            var next = Sum(Usage, additional); ResourceProof.Fits(next, Profile.Limits);
+            observer?.Invoke(additional);
+            Usage = next;
         }
     }
     internal static ResourceRequirements Sum(ResourceRequirements a, ResourceRequirements b) => new(

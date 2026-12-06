@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
@@ -16,6 +16,9 @@
 
   <ItemGroup>
     <Using Include="Xunit" />
+    <None Update="Fixtures/writer-envelope-v1.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Fixtures/retention-companions-v1.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../docs/G02_RETENTION_WRITER.sql" Link="Fixtures/G02_RETENTION_WRITER.sql" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
   <ItemGroup>

@@ -1,0 +1,3429 @@
+{
+  "revision": "g02-dev-3",
+  "environment": "local-synthetic-only",
+  "schema": "tc_finance",
+  "tables": [
+    {
+      "id": 1,
+      "name": "OwnedVenueBindings",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "UserId",
+          "AccountId"
+        ]
+      ],
+      "checks": [],
+      "indexes": [
+        [
+          "UserId",
+          "VenueAccountId"
+        ]
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId"
+          ],
+          "target": "Users",
+          "targetColumns": [
+            "Id"
+          ],
+          "schema": "public",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId"
+          ],
+          "target": "PaperAccounts",
+          "targetColumns": [
+            "UserId",
+            "Id"
+          ],
+          "schema": "public",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "VenueAccountId"
+          ],
+          "target": "ExchangeAccounts",
+          "targetColumns": [
+            "UserId",
+            "Id"
+          ],
+          "schema": "public",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "UnitDefinitions",
+      "key": [
+        "UnitId",
+        "UnitVersion"
+      ],
+      "columns": {
+        "UnitId": "u",
+        "UnitVersion": "l",
+        "Asset": "t?",
+        "Kind": "i",
+        "Scale": "i",
+        "QuantumNumerator": "n",
+        "QuantumDenominator": "n",
+        "Grammar": "t"
+      },
+      "mutable": false,
+      "unique": [],
+      "checks": [
+        "\"UnitVersion\">0",
+        "\"Scale\" IN (0,28,112)",
+        "\"QuantumNumerator\">0 AND \"QuantumDenominator\">0",
+        "pg_catalog.gcd(\"QuantumNumerator\",\"QuantumDenominator\")=1"
+      ],
+      "indexes": [],
+      "foreignKeys": []
+    },
+    {
+      "id": 3,
+      "name": "CapacityProfileHistory",
+      "key": [
+        "ProfileId",
+        "ProfileVersion"
+      ],
+      "columns": {
+        "ProfileId": "u",
+        "ProfileVersion": "l",
+        "ProfileHash": "b",
+        "TextualId": "t",
+        "CanonicalBytes": "b"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "TextualId",
+          "ProfileVersion"
+        ],
+        [
+          "ProfileId",
+          "ProfileVersion",
+          "ProfileHash"
+        ]
+      ],
+      "checks": [
+        "\"ProfileVersion\" BETWEEN 1 AND 4294967295",
+        "octet_length(\"ProfileHash\")=32"
+      ],
+      "indexes": [],
+      "foreignKeys": []
+    },
+    {
+      "id": 4,
+      "name": "AccountingDomains",
+      "key": [
+        "DomainId"
+      ],
+      "columns": {
+        "DomainId": "u",
+        "ProfileId": "u",
+        "ProfileVersion": "l",
+        "ProfileHash": "b",
+        "Kind": "i"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "DomainId",
+          "ProfileId",
+          "ProfileVersion",
+          "ProfileHash"
+        ]
+      ],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "ProfileId",
+            "ProfileVersion",
+            "ProfileHash"
+          ],
+          "target": "CapacityProfileHistory",
+          "targetColumns": [
+            "ProfileId",
+            "ProfileVersion",
+            "ProfileHash"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "DomainDimensions",
+      "key": [
+        "DomainId",
+        "DimensionCode"
+      ],
+      "columns": {
+        "DomainId": "u",
+        "DimensionCode": "i",
+        "UnitId": "u",
+        "UnitVersion": "l"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "DomainId",
+          "DimensionCode",
+          "UnitId",
+          "UnitVersion"
+        ]
+      ],
+      "checks": [
+        "\"DimensionCode\" BETWEEN 1 AND 4"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "DomainId"
+          ],
+          "target": "AccountingDomains",
+          "targetColumns": [
+            "DomainId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UnitId",
+            "UnitVersion"
+          ],
+          "target": "UnitDefinitions",
+          "targetColumns": [
+            "UnitId",
+            "UnitVersion"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "GlobalAuthorityHeads",
+      "key": [
+        "AuthorityKind",
+        "AuthorityId"
+      ],
+      "columns": {
+        "AuthorityKind": "i",
+        "AuthorityId": "u",
+        "Version": "n",
+        "Head": "u",
+        "ProducingOperation": "u",
+        "GenerationId": "u",
+        "WriterGrantId": "u",
+        "Held": "z",
+        "Cause": "t"
+      },
+      "mutable": true,
+      "unique": [],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": []
+    },
+    {
+      "id": 7,
+      "name": "UserAuthorityHeads",
+      "key": [
+        "UserId",
+        "AuthorityKind",
+        "AuthorityId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AuthorityKind": "i",
+        "AuthorityId": "u",
+        "Version": "n",
+        "Head": "u",
+        "ProducingOperation": "u",
+        "GenerationId": "u",
+        "WriterGrantId": "u",
+        "Held": "z",
+        "Cause": "t"
+      },
+      "mutable": true,
+      "unique": [],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId"
+          ],
+          "target": "Users",
+          "targetColumns": [
+            "Id"
+          ],
+          "schema": "public",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "AccountAuthorityHeads",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "Version": "n",
+        "Head": "u",
+        "ProducingOperation": "u",
+        "GenerationId": "u",
+        "WriterGrantId": "u",
+        "Held": "z",
+        "Cause": "t"
+      },
+      "mutable": true,
+      "unique": [],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "ReservationPools",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "PoolId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "PoolId": "u",
+        "DomainId": "u",
+        "Purpose": "i",
+        "BackingAuthorityId": "u",
+        "Version": "n",
+        "Head": "u",
+        "ProducingOperation": "u",
+        "GenerationId": "u",
+        "WriterGrantId": "u"
+      },
+      "mutable": true,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "DomainId",
+          "Purpose"
+        ],
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "PoolId",
+          "DomainId"
+        ]
+      ],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "DomainId"
+          ],
+          "target": "AccountingDomains",
+          "targetColumns": [
+            "DomainId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "AccountAuthorityHeads",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "PoolBalances",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "PoolId",
+        "DimensionCode"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "PoolId": "u",
+        "DomainId": "u",
+        "DimensionCode": "i",
+        "UnitId": "u",
+        "UnitVersion": "l",
+        "Available": "n",
+        "Encumbered": "n",
+        "Consumed": "n",
+        "Version": "n",
+        "Head": "u",
+        "ProducingOperation": "u",
+        "GenerationId": "u",
+        "WriterGrantId": "u"
+      },
+      "mutable": true,
+      "unique": [],
+      "checks": [
+        "\"Available\">=0 AND \"Encumbered\">=0 AND \"Consumed\">=0"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "PoolId",
+            "DomainId"
+          ],
+          "target": "ReservationPools",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "PoolId",
+            "DomainId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "DomainId",
+            "DimensionCode",
+            "UnitId",
+            "UnitVersion"
+          ],
+          "target": "DomainDimensions",
+          "targetColumns": [
+            "DomainId",
+            "DimensionCode",
+            "UnitId",
+            "UnitVersion"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "ParentTradeIntents",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ParentId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ParentId": "u",
+        "SourceId": "u",
+        "SignalId": "u",
+        "InstrumentId": "u",
+        "ConfigurationRevision": "u",
+        "DomainId": "u",
+        "Direction": "i",
+        "Mode": "i",
+        "LegId": "u?",
+        "InitialRisk": "n",
+        "LifetimeGrantedRisk": "n",
+        "Version": "n",
+        "Head": "u",
+        "ProducingOperation": "u",
+        "GenerationId": "u",
+        "WriterGrantId": "u"
+      },
+      "mutable": true,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "SourceId",
+          "SignalId"
+        ],
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "ParentId",
+          "DomainId"
+        ]
+      ],
+      "checks": [
+        "\"Mode\"=1 AND \"LegId\" IS NULL",
+        "\"Direction\" IN (1,2)",
+        "\"InitialRisk\">=0 AND \"LifetimeGrantedRisk\">=0 AND \"LifetimeGrantedRisk\"<=\"InitialRisk\""
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "DomainId"
+          ],
+          "target": "AccountingDomains",
+          "targetColumns": [
+            "DomainId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "EntryStages",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ParentId",
+        "StageId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ParentId": "u",
+        "StageId": "u",
+        "Ordinal": "i",
+        "AllocationRevision": "u",
+        "FilledQuantity": "n",
+        "PendingQuantity": "n",
+        "PlannedQuantity": "n",
+        "ValidatedReceipt": "b",
+        "ReceivedUtc": "d",
+        "DeadlineUtc": "d",
+        "Version": "n",
+        "Head": "u",
+        "ProducingOperation": "u",
+        "GenerationId": "u",
+        "WriterGrantId": "u"
+      },
+      "mutable": true,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "StageId"
+        ],
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "ParentId",
+          "Ordinal"
+        ]
+      ],
+      "checks": [
+        "\"Ordinal\">=0",
+        "\"FilledQuantity\">=0 AND \"PendingQuantity\">=0 AND \"PlannedQuantity\">=0",
+        "\"DeadlineUtc\">=\"ReceivedUtc\""
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ParentId"
+          ],
+          "target": "ParentTradeIntents",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ParentId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Reservations",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ReservationId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ReservationId": "u",
+        "ParentId": "u",
+        "StageId": "u",
+        "DomainId": "u",
+        "Purpose": "i",
+        "ActiveEpochId": "u",
+        "Version": "n",
+        "Head": "u",
+        "ProducingOperation": "u",
+        "GenerationId": "u",
+        "WriterGrantId": "u"
+      },
+      "mutable": true,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "StageId",
+          "Purpose"
+        ],
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "ReservationId",
+          "DomainId"
+        ]
+      ],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ParentId",
+            "StageId"
+          ],
+          "target": "EntryStages",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ParentId",
+            "StageId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "DomainId"
+          ],
+          "target": "AccountingDomains",
+          "targetColumns": [
+            "DomainId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "ActiveEpochId"
+          ],
+          "target": "ReservationEpochs",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ParentId",
+            "DomainId"
+          ],
+          "target": "ParentTradeIntents",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ParentId",
+            "DomainId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "ReservationEpochs",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ReservationId",
+        "EpochId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ReservationId": "u",
+        "EpochId": "u",
+        "DomainId": "u",
+        "ProfileId": "u",
+        "ProfileVersion": "l",
+        "ProfileHash": "b",
+        "AdmissionOperationId": "u",
+        "PredecessorEpochId": "u?",
+        "Certificate": "b",
+        "OriginalEnvelope": "b"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "ReservationId",
+          "EpochId",
+          "DomainId"
+        ]
+      ],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DomainId"
+          ],
+          "target": "Reservations",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DomainId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "DomainId",
+            "ProfileId",
+            "ProfileVersion",
+            "ProfileHash"
+          ],
+          "target": "AccountingDomains",
+          "targetColumns": [
+            "DomainId",
+            "ProfileId",
+            "ProfileVersion",
+            "ProfileHash"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "PredecessorEpochId"
+          ],
+          "target": "ReservationEpochs",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "AdmissionOperationId"
+          ],
+          "target": "FinancialOperationReceipts",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "ReservationBalances",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ReservationId",
+        "EpochId",
+        "DimensionCode"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ReservationId": "u",
+        "EpochId": "u",
+        "DomainId": "u",
+        "DimensionCode": "i",
+        "UnitId": "u",
+        "UnitVersion": "l",
+        "Granted": "n",
+        "Remaining": "n",
+        "Consumed": "n",
+        "Released": "n",
+        "Version": "n",
+        "Head": "u",
+        "ProducingOperation": "u",
+        "GenerationId": "u",
+        "WriterGrantId": "u"
+      },
+      "mutable": true,
+      "unique": [],
+      "checks": [
+        "\"Granted\">=0 AND \"Remaining\">=0 AND \"Consumed\">=0 AND \"Released\">=0",
+        "\"Granted\"=\"Remaining\"+\"Consumed\"+\"Released\""
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId",
+            "DomainId"
+          ],
+          "target": "ReservationEpochs",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId",
+            "DomainId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "DomainId",
+            "DimensionCode",
+            "UnitId",
+            "UnitVersion"
+          ],
+          "target": "DomainDimensions",
+          "targetColumns": [
+            "DomainId",
+            "DimensionCode",
+            "UnitId",
+            "UnitVersion"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "ProtectedCloseObligations",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ObligationId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ObligationId": "u",
+        "ReservationId": "u",
+        "EpochId": "u",
+        "ParentId": "u",
+        "StageId": "u",
+        "PositionId": "u?",
+        "ProtectionId": "u?",
+        "DependencyId": "t",
+        "Certificate": "b",
+        "Status": "i",
+        "RetainedVector": "b",
+        "Version": "n",
+        "Head": "u",
+        "ProducingOperation": "u",
+        "GenerationId": "u",
+        "WriterGrantId": "u"
+      },
+      "mutable": true,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "ReservationId",
+          "DependencyId"
+        ]
+      ],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId"
+          ],
+          "target": "ReservationEpochs",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ParentId",
+            "StageId"
+          ],
+          "target": "EntryStages",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ParentId",
+            "StageId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "PositionId"
+          ],
+          "target": "PaperPositions",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "Id"
+          ],
+          "schema": "public",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "ProtectionId"
+          ],
+          "target": "PaperProtections",
+          "targetColumns": [
+            "UserId",
+            "Id"
+          ],
+          "schema": "public",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "ReservationEvents",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ReservationId",
+        "EventVersion"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ReservationId": "u",
+        "EventVersion": "n",
+        "EventId": "u",
+        "EpochId": "u",
+        "OperationId": "u",
+        "EffectOrdinal": "i",
+        "PreviousVersion": "n",
+        "PreviousHead": "u",
+        "Head": "u",
+        "Grammar": "t",
+        "CanonicalEvidence": "b",
+        "DomainId": "u"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "EventId"
+        ],
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "OperationId",
+          "ReservationId",
+          "EffectOrdinal"
+        ],
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "ReservationId",
+          "EventVersion",
+          "DomainId"
+        ]
+      ],
+      "checks": [
+        "\"EventVersion\">0 AND \"PreviousVersion\"=\"EventVersion\"-1",
+        "\"EffectOrdinal\">=0"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId"
+          ],
+          "target": "ReservationEpochs",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "FinancialOperationReceipts",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId",
+            "DomainId"
+          ],
+          "target": "ReservationEpochs",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId",
+            "DomainId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "ReservationEventAmounts",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ReservationId",
+        "EventVersion",
+        "DimensionCode"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ReservationId": "u",
+        "EventVersion": "n",
+        "DomainId": "u",
+        "DimensionCode": "i",
+        "UnitId": "u",
+        "UnitVersion": "l",
+        "GrantedDelta": "n",
+        "RemainingDelta": "n",
+        "ConsumedDelta": "n",
+        "ReleasedDelta": "n"
+      },
+      "mutable": false,
+      "unique": [],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EventVersion"
+          ],
+          "target": "ReservationEvents",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EventVersion"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "DomainId",
+            "DimensionCode",
+            "UnitId",
+            "UnitVersion"
+          ],
+          "target": "DomainDimensions",
+          "targetColumns": [
+            "DomainId",
+            "DimensionCode",
+            "UnitId",
+            "UnitVersion"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EventVersion",
+            "DomainId"
+          ],
+          "target": "ReservationEvents",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EventVersion",
+            "DomainId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "FinancialOperationReceipts",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "OperationId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "OperationId": "u",
+        "Namespace": "t",
+        "OriginalKey": "t",
+        "Action": "i",
+        "CanonicalBytes": "b",
+        "Digest": "b",
+        "Grammar": "t",
+        "ResultBytes": "b",
+        "ProfileId": "u",
+        "ProfileVersion": "l",
+        "ProfileHash": "b",
+        "EffectCount": "i"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "Namespace",
+          "OriginalKey"
+        ]
+      ],
+      "checks": [
+        "\"Action\" IN (1,2)",
+        "octet_length(\"Digest\")=32",
+        "\"EffectCount\" BETWEEN 0 AND 128",
+        "substring(\"CanonicalBytes\" FROM 1 FOR 6)=decode('544357450001','hex')",
+        "\"Digest\"=pg_catalog.sha256(decode('5472616465436f72652e577269746572456e76656c6f70652e5348413235362e763100','hex')||\"CanonicalBytes\")"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "ProfileId",
+            "ProfileVersion",
+            "ProfileHash"
+          ],
+          "target": "CapacityProfileHistory",
+          "targetColumns": [
+            "ProfileId",
+            "ProfileVersion",
+            "ProfileHash"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "OperationSeals",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "OperationEffects",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "OperationId",
+        "EffectOrdinal"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "OperationId": "u",
+        "EffectOrdinal": "i",
+        "Kind": "i",
+        "ReservationId": "u",
+        "EventVersion": "n",
+        "BeforeHead": "u",
+        "AfterHead": "u"
+      },
+      "mutable": false,
+      "unique": [],
+      "checks": [
+        "\"EffectOrdinal\" BETWEEN 0 AND 127",
+        "\"Kind\"=1"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EventVersion"
+          ],
+          "target": "ReservationEvents",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EventVersion"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "FinancialOperationReceipts",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "OperationSeals",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "OperationId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "OperationId": "u",
+        "EffectCount": "i",
+        "CanonicalWriteSet": "b",
+        "Digest": "b",
+        "CreatingTransaction": "l"
+      },
+      "mutable": false,
+      "unique": [],
+      "checks": [
+        "\"EffectCount\" BETWEEN 0 AND 128",
+        "octet_length(\"Digest\")=32",
+        "\"CreatingTransaction\">0"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "FinancialOperationReceipts",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "WriterGrants",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "WriterGrantId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "WriterGrantId": "u",
+        "DeploymentId": "u",
+        "GenerationId": "u",
+        "Fence": "n",
+        "WriterId": "u",
+        "Cause": "t"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "GenerationId",
+          "Fence"
+        ]
+      ],
+      "checks": [
+        "\"Fence\">0"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "DeploymentId",
+            "GenerationId"
+          ],
+          "target": "RecoveryGenerations",
+          "targetColumns": [
+            "DeploymentId",
+            "GenerationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "WriterAuthorityHeads",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "WriterGrantId": "u",
+        "Version": "n"
+      },
+      "mutable": true,
+      "unique": [],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "WriterGrantId"
+          ],
+          "target": "WriterGrants",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "WriterGrantId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "RecoveryGenerations",
+      "key": [
+        "DeploymentId",
+        "GenerationId"
+      ],
+      "columns": {
+        "DeploymentId": "u",
+        "GenerationId": "u",
+        "PredecessorId": "u?",
+        "ExpectedReference": "b",
+        "IsolationEvidence": "b",
+        "AuthorizerId": "u"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "GenerationId"
+        ]
+      ],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "DeploymentId",
+            "PredecessorId"
+          ],
+          "target": "RecoveryGenerations",
+          "targetColumns": [
+            "DeploymentId",
+            "GenerationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "RecoveryAuthorityHead",
+      "key": [
+        "DeploymentId"
+      ],
+      "columns": {
+        "DeploymentId": "u",
+        "GenerationId": "u",
+        "Held": "z",
+        "Version": "n"
+      },
+      "mutable": true,
+      "unique": [],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "DeploymentId",
+            "GenerationId"
+          ],
+          "target": "RecoveryGenerations",
+          "targetColumns": [
+            "DeploymentId",
+            "GenerationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "ReservationCheckpoints",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ReservationId",
+        "Version"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ReservationId": "u",
+        "Version": "n",
+        "EpochId": "u",
+        "Head": "u",
+        "OperationId": "u",
+        "CanonicalProjection": "b",
+        "ProfileId": "u",
+        "ProfileVersion": "l",
+        "ProfileHash": "b"
+      },
+      "mutable": false,
+      "unique": [],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId"
+          ],
+          "target": "ReservationEpochs",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "ProfileId",
+            "ProfileVersion",
+            "ProfileHash"
+          ],
+          "target": "CapacityProfileHistory",
+          "targetColumns": [
+            "ProfileId",
+            "ProfileVersion",
+            "ProfileHash"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "FinancialOperationReceipts",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "RecoveryManifests",
+      "key": [
+        "DeploymentId",
+        "ManifestId"
+      ],
+      "columns": {
+        "DeploymentId": "u",
+        "ManifestId": "u",
+        "GenerationId": "u",
+        "PriorManifestId": "u?",
+        "CanonicalHeadVector": "b",
+        "Inventory": "b",
+        "ArchiveReferences": "b"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "ManifestId"
+        ]
+      ],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "DeploymentId",
+            "GenerationId"
+          ],
+          "target": "RecoveryGenerations",
+          "targetColumns": [
+            "DeploymentId",
+            "GenerationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "DeploymentId",
+            "PriorManifestId"
+          ],
+          "target": "RecoveryManifests",
+          "targetColumns": [
+            "DeploymentId",
+            "ManifestId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "RecoveryManifestMembers",
+      "key": [
+        "ManifestId",
+        "MemberOrdinal"
+      ],
+      "columns": {
+        "ManifestId": "u",
+        "MemberOrdinal": "i",
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ReservationId": "u",
+        "Version": "n",
+        "OperationId": "u",
+        "CanonicalMembership": "b"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "ManifestId",
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "ReservationId",
+          "Version"
+        ]
+      ],
+      "checks": [
+        "\"MemberOrdinal\">=0"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "ManifestId"
+          ],
+          "target": "RecoveryManifests",
+          "targetColumns": [
+            "ManifestId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "Version"
+          ],
+          "target": "ReservationCheckpoints",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "Version"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "FinancialOutbox",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "MessageId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "MessageId": "u",
+        "OperationId": "u",
+        "EventKind": "i",
+        "EventOrdinal": "i",
+        "Payload": "b"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "OperationId",
+          "EventKind",
+          "EventOrdinal"
+        ]
+      ],
+      "checks": [
+        "\"EventOrdinal\">=0"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "FinancialOperationReceipts",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "OutboxDeliveryState",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "MessageId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "MessageId": "u",
+        "Status": "i",
+        "Attempts": "i",
+        "LeaseUntilUtc": "d?",
+        "NextDueUtc": "d",
+        "Version": "n"
+      },
+      "mutable": true,
+      "unique": [],
+      "checks": [
+        "\"Attempts\">=0"
+      ],
+      "indexes": [
+        [
+          "Status",
+          "NextDueUtc",
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "MessageId"
+        ]
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "MessageId"
+          ],
+          "target": "FinancialOutbox",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "MessageId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "OperationControls",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "OperationId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "OperationId": "u",
+        "Namespace": "t",
+        "OriginalKey": "t",
+        "CanonicalBytes": "b",
+        "StartedUtc": "d",
+        "DeadlineUtc": "d",
+        "PolicyRevision": "t",
+        "ChargedAttempts": "i",
+        "Status": "i",
+        "CodecWork": "l"
+      },
+      "mutable": true,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "Namespace",
+          "OriginalKey"
+        ]
+      ],
+      "checks": [
+        "\"ChargedAttempts\"=1",
+        "\"Status\" IN (1,2,3,4)",
+        "\"DeadlineUtc\">=\"StartedUtc\"",
+        "\"CodecWork\">=0"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "OperationAttemptFacts",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "OperationId",
+        "AttemptNumber",
+        "FactOrdinal"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "OperationId": "u",
+        "AttemptNumber": "i",
+        "FactOrdinal": "i",
+        "AttemptToken": "u",
+        "Kind": "i",
+        "Evidence": "b",
+        "ObservedUtc": "d"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "AttemptToken",
+          "FactOrdinal"
+        ]
+      ],
+      "checks": [
+        "\"AttemptNumber\"=1",
+        "\"FactOrdinal\">=0"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "OperationControls",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "DependencySnapshots",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ReservationId",
+        "DependencyVersion"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ReservationId": "u",
+        "DependencyVersion": "l",
+        "EpochId": "u",
+        "LifecycleHead": "u",
+        "OperationId": "u",
+        "Complete": "z",
+        "BoundaryUtc": "d",
+        "CanonicalBytes": "b",
+        "Digest": "b",
+        "NodeCount": "i",
+        "EdgeCount": "i",
+        "RecordCount": "i",
+        "WorkBytes": "b",
+        "DomainId": "u"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "ReservationId",
+          "DependencyVersion",
+          "EpochId"
+        ],
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "ReservationId",
+          "DependencyVersion",
+          "DomainId"
+        ]
+      ],
+      "checks": [
+        "\"DependencyVersion\">0",
+        "\"NodeCount\" BETWEEN 0 AND 32",
+        "\"EdgeCount\" BETWEEN 0 AND 64",
+        "\"RecordCount\" BETWEEN 0 AND 128",
+        "octet_length(\"Digest\")=32",
+        "octet_length(\"CanonicalBytes\")<=65536"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId"
+          ],
+          "target": "ReservationEpochs",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "FinancialOperationReceipts",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId",
+            "DomainId"
+          ],
+          "target": "ReservationEpochs",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId",
+            "DomainId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "DependencyMembers",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ReservationId",
+        "DependencyVersion",
+        "MemberId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ReservationId": "u",
+        "DependencyVersion": "l",
+        "MemberId": "t",
+        "OrderId": "u",
+        "OrderGeneration": "u",
+        "PositionId": "u?",
+        "ProtectionId": "u?",
+        "ObligationId": "u?",
+        "State": "i",
+        "Purpose": "i",
+        "CanonicalContent": "b"
+      },
+      "mutable": false,
+      "unique": [],
+      "checks": [
+        "\"State\" BETWEEN 0 AND 4",
+        "\"Purpose\" BETWEEN 0 AND 4"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion"
+          ],
+          "target": "DependencySnapshots",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "PositionId"
+          ],
+          "target": "PaperPositions",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "Id"
+          ],
+          "schema": "public",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "ProtectionId"
+          ],
+          "target": "PaperProtections",
+          "targetColumns": [
+            "UserId",
+            "Id"
+          ],
+          "schema": "public",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "OrderId"
+          ],
+          "target": "PaperOrders",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "Id"
+          ],
+          "schema": "public",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ObligationId"
+          ],
+          "target": "ProtectedCloseObligations",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ObligationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "DependencyEdges",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ReservationId",
+        "DependencyVersion",
+        "EdgeOrdinal"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ReservationId": "u",
+        "DependencyVersion": "l",
+        "EdgeOrdinal": "i",
+        "FromMemberId": "t",
+        "ToMemberId": "t"
+      },
+      "mutable": false,
+      "unique": [],
+      "checks": [
+        "\"EdgeOrdinal\" BETWEEN 0 AND 63"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion",
+            "FromMemberId"
+          ],
+          "target": "DependencyMembers",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion",
+            "MemberId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion",
+            "ToMemberId"
+          ],
+          "target": "DependencyMembers",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion",
+            "MemberId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "DependencyBuckets",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ReservationId",
+        "DependencyVersion",
+        "BucketId",
+        "DimensionCode"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ReservationId": "u",
+        "DependencyVersion": "l",
+        "BucketId": "t",
+        "DimensionCode": "i",
+        "DomainId": "u",
+        "UnitId": "u",
+        "UnitVersion": "l",
+        "Amount": "n"
+      },
+      "mutable": false,
+      "unique": [],
+      "checks": [
+        "\"Amount\">=0"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion"
+          ],
+          "target": "DependencySnapshots",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "DomainId",
+            "DimensionCode",
+            "UnitId",
+            "UnitVersion"
+          ],
+          "target": "DomainDimensions",
+          "targetColumns": [
+            "DomainId",
+            "DimensionCode",
+            "UnitId",
+            "UnitVersion"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion",
+            "DomainId"
+          ],
+          "target": "DependencySnapshots",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion",
+            "DomainId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "DependencyObservations",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ReservationId",
+        "ObservationId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ReservationId": "u",
+        "ObservationId": "u",
+        "DependencyVersion": "l",
+        "OperationId": "u",
+        "PredecessorId": "u?",
+        "Status": "i",
+        "Reason": "t",
+        "OriginalBytes": "b"
+      },
+      "mutable": false,
+      "unique": [],
+      "checks": [],
+      "indexes": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "ReservationId",
+          "DependencyVersion"
+        ]
+      ],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion"
+          ],
+          "target": "DependencySnapshots",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "PredecessorId"
+          ],
+          "target": "DependencyObservations",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "ObservationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "FinancialOperationReceipts",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "AttributionRecords",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "AttributionId",
+        "Revision"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "AttributionId": "u",
+        "Revision": "n",
+        "ReservationId": "u",
+        "EpochId": "u",
+        "ObservationId": "u",
+        "OperationId": "u",
+        "SourceFillId": "u?",
+        "NonUseEvidenceId": "u?",
+        "Canonical": "z",
+        "Quantity": "n",
+        "Vector": "b",
+        "PredecessorRevision": "n?"
+      },
+      "mutable": false,
+      "unique": [],
+      "checks": [
+        "(\"SourceFillId\" IS NULL)<>(\"NonUseEvidenceId\" IS NULL)",
+        "\"Quantity\">=0 AND \"Revision\">0"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId"
+          ],
+          "target": "ReservationEpochs",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "EpochId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "ObservationId"
+          ],
+          "target": "DependencyObservations",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "ObservationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "AttributionId",
+            "PredecessorRevision"
+          ],
+          "target": "AttributionRecords",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "AttributionId",
+            "Revision"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "FinancialOperationReceipts",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "OperationSourceUses",
+      "key": [
+        "UserId",
+        "VenueAccountId",
+        "SourceNamespace",
+        "CanonicalSourceId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "SourceNamespace": "t",
+        "CanonicalSourceId": "t",
+        "OperationId": "u",
+        "OriginalRevision": "t",
+        "OriginalEvidence": "b"
+      },
+      "mutable": false,
+      "unique": [],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "FinancialOperationReceipts",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "AuthorityEvents",
+      "key": [
+        "AuthorityScope",
+        "AuthorityKey",
+        "EventVersion"
+      ],
+      "columns": {
+        "AuthorityScope": "i",
+        "AuthorityKey": "u",
+        "EventVersion": "n",
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "OperationId": "u?",
+        "ActorId": "u",
+        "Cause": "t",
+        "PreviousHead": "u",
+        "Head": "u",
+        "Evidence": "b"
+      },
+      "mutable": false,
+      "unique": [],
+      "checks": [
+        "\"AuthorityScope\" BETWEEN 1 AND 4",
+        "\"EventVersion\">0",
+        "\"AuthorityScope\"=3",
+        "\"AuthorityKey\"=\"AccountId\""
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "AccountAuthorityHeads",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "SecurityAuditEvents",
+      "key": [
+        "AuditEventId"
+      ],
+      "columns": {
+        "AuditEventId": "u",
+        "ActorKind": "i",
+        "ActorId": "u",
+        "UserId": "u?",
+        "AccountId": "u?",
+        "VenueAccountId": "u?",
+        "OperationId": "u?",
+        "AttemptToken": "u?",
+        "Kind": "i",
+        "Evidence": "b",
+        "ObservedUtc": "d"
+      },
+      "mutable": false,
+      "unique": [
+        [
+          "UserId",
+          "AccountId",
+          "VenueAccountId",
+          "OperationId",
+          "Kind"
+        ]
+      ],
+      "checks": [
+        "\"OperationId\" IS NULL OR (\"UserId\" IS NOT NULL AND \"AccountId\" IS NOT NULL AND \"VenueAccountId\" IS NOT NULL)"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "FinancialOperationReceipts",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "AuthorizationAuthorityHeads",
+      "key": [
+        "PrincipalKind",
+        "PrincipalId",
+        "ScopeKind",
+        "ScopeId"
+      ],
+      "columns": {
+        "PrincipalKind": "i",
+        "PrincipalId": "u",
+        "ScopeKind": "i",
+        "ScopeId": "u",
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "Status": "i",
+        "Version": "n",
+        "Head": "u",
+        "ExpiresUtc": "d",
+        "PermissionRevision": "u"
+      },
+      "mutable": true,
+      "unique": [],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "ServiceAccountBindings",
+      "key": [
+        "DatabaseLogin",
+        "UserId",
+        "AccountId",
+        "VenueAccountId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "DatabaseLogin": "p",
+        "PrincipalId": "u",
+        "DeploymentId": "u",
+        "WriterId": "u",
+        "Enabled": "z"
+      },
+      "mutable": true,
+      "unique": [
+        [
+          "PrincipalId",
+          "UserId",
+          "AccountId",
+          "VenueAccountId"
+        ]
+      ],
+      "checks": [],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "EntryLifecycleHeads",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "ReservationId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "ReservationId": "u",
+        "OrderId": "u",
+        "OrderGeneration": "u",
+        "Version": "n",
+        "Head": "u",
+        "GenerationId": "u",
+        "WriterGrantId": "u",
+        "CanonicalState": "b",
+        "DependencyVersion": "l",
+        "DependencyHead": "u"
+      },
+      "mutable": true,
+      "unique": [],
+      "checks": [
+        "\"Version\">=0",
+        "\"DependencyVersion\">0",
+        "substring(\"CanonicalState\" FROM 1 FOR 6)=decode('54434c533100','hex')"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId"
+          ],
+          "target": "Reservations",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion"
+          ],
+          "target": "DependencySnapshots",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "ReservationId",
+            "DependencyVersion"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "RetainOperationEvidence",
+      "key": [
+        "UserId",
+        "AccountId",
+        "VenueAccountId",
+        "OperationId"
+      ],
+      "columns": {
+        "UserId": "u",
+        "AccountId": "u",
+        "VenueAccountId": "u",
+        "OperationId": "u",
+        "OriginalCommand": "b",
+        "BeforeState": "b",
+        "AfterState": "b",
+        "FinalWork": "b"
+      },
+      "mutable": false,
+      "unique": [],
+      "checks": [
+        "octet_length(\"OriginalCommand\") BETWEEN 7 AND 65536 AND substring(\"OriginalCommand\" FROM 1 FOR 7)=decode('544c434d443100','hex')",
+        "substring(\"BeforeState\" FROM 1 FOR 6)=decode('54434c533100','hex')",
+        "substring(\"AfterState\" FROM 1 FOR 6)=decode('54434c533100','hex')",
+        "octet_length(\"FinalWork\")=86 AND substring(\"FinalWork\" FROM 1 FOR 6)=decode('5457524b3100','hex')"
+      ],
+      "indexes": [],
+      "foreignKeys": [
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "target": "OwnedVenueBindings",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId"
+          ],
+          "schema": "tc_finance",
+          "deferred": false
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "FinancialOperationReceipts",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        },
+        {
+          "columns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "target": "OperationSeals",
+          "targetColumns": [
+            "UserId",
+            "AccountId",
+            "VenueAccountId",
+            "OperationId"
+          ],
+          "schema": "tc_finance",
+          "deferred": true
+        }
+      ]
+    }
+  ],
+  "typeRules": {
+    "p": "PostgreSQL name for an exact existing database-login identifier, 1..63 UTF8 bytes",
+    "u": "nonempty UUID; nullable only if marked ?",
+    "n": "finite integral NUMERIC, abs < 2^65536; profile may impose a tighter bound; no typmod rounding",
+    "t": "canonical strict UTF8 bytes in bytea, 1..256 bytes; preserves NUL and normalization distinctions, unlike PostgreSQL text",
+    "b": "opaque exact bytes, 1..1048576; typed protocol validates inner bytes",
+    "l": "signed bigint; field-specific bounds",
+    "i": "signed integer; closed per-field bounds",
+    "z": "boolean",
+    "d": "UTC timestamptz; original 100ns timestamps retained in canonical bytes"
+  },
+  "mutationPolicy": "No runtime table DML. All future writes require reviewed operation-specific routines. No automatic retries or promotion."
+}

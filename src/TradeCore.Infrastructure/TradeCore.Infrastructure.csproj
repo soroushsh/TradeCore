@@ -1,6 +1,9 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
+    <EmbeddedResource Include="Persistence/G02/G02SchemaCatalog.json" />
+    <InternalsVisibleTo Include="TradeCore.IntegrationTests" />
+    <InternalsVisibleTo Include="TradeCore.UnitTests" />
     <ProjectReference Include="..\TradeCore.Domain\TradeCore.Domain.csproj" />
     <ProjectReference Include="..\TradeCore.Application\TradeCore.Application.csproj" />
     <ProjectReference Include="..\TradeCore.Messaging\TradeCore.Messaging.csproj" />

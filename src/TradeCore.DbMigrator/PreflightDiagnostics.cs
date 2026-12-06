@@ -8,7 +8,7 @@ public enum PreflightStage
     IdentityValidation, CatalogQuery, CatalogResult, HistoryQuery, HistoryResult, Readiness,
     SchemaInventoryQuery, HistoryVisibilityQuery, OwnerRolesQuery, RolePermissionsQuery,
     RuntimeSeparationQuery, MissingRolesQuery, RoleArchitectureQuery, MembershipArchitectureQuery,
-    LedgerPrivilegesQuery, ObjectPrivilegeInventoryQuery, ProvisioningAuthorityQuery
+    LedgerPrivilegesQuery, ObjectPrivilegeInventoryQuery, ProvisioningAuthorityQuery, MigrationExecution
 }
 
 public static class PreflightDiagnostics

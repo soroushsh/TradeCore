@@ -54,7 +54,7 @@ public static class Preflight
         objectCount == 0 && owner && canSetOwner && schemaSafe && ownerSchemaRights && runtimeSeparated;
 
     public static async Task<int> RunAsync(IConfiguration config, TextWriter output, CancellationToken cancellationToken = default,
-        Func<NpgsqlConnection, CancellationToken, Task>? open = null)
+        Func<NpgsqlConnection, CancellationToken, Task>? open = null, int expectedFinancialMigrations = 5)
     {
         string connection;
         try { connection = ConnectionFrom(config); }
@@ -126,12 +126,12 @@ public static class Preflight
             }
             await output.WriteLineAsync("Verified query: IdentityQuery.");
             await output.WriteLineAsync($"Database: {Database}; login: {Login}; effective role: {Login}; schema: public; read-only: yes.");
-            return await InspectAsync(db, output, value => stage = value, cancellationToken);
+            return await InspectAsync(db, output, value => stage = value, cancellationToken, expectedFinancialMigrations);
         }
         catch (Exception ex) { await output.WriteLineAsync(PreflightDiagnostics.Format(stage, ex)); return 1; }
     }
 
-    private static async Task<int> InspectAsync(NpgsqlConnection db, TextWriter output, Action<PreflightStage> stage, CancellationToken cancellationToken)
+    private static async Task<int> InspectAsync(NpgsqlConnection db, TextWriter output, Action<PreflightStage> stage, CancellationToken cancellationToken, int expectedFinancialMigrations)
     {
         async Task<T> ReadAsync<T>(PreflightStage queryStage, string sql, Func<NpgsqlDataReader, T> read)
         {
@@ -232,6 +232,14 @@ public static class Preflight
             }
         await output.WriteLineAsync("Migration history: " + (historyIds.Count == 0 ? "empty" : string.Join(", ", historyIds)));
         await output.WriteLineAsync("Verified query: HistoryQuery.");
+        string[] installed = [.. Prerequisites, "20261126093721_PaperLedger", "20261126104654_PaperDoubleEntryLedger", "20261126112351_PaperIntegrityConstraints"];
+        if (historyIds.SequenceEqual(installed) && roleReview.FinalReady)
+        {
+            var financial = await G02SchemaReadiness.InspectAsync(db, output, cancellationToken, expectedFinancialMigrations);
+            await output.WriteLineAsync(financial ? "Readiness: verified bounded local synthetic schema; no API/runtime execution enabled."
+                : "Readiness: legacy scaffold verified; exact financial schema is absent, incomplete or unsafe.");
+            return financial ? 0 : 2;
+        }
         await output.WriteLineAsync("Readiness: blocked; verify exact prerequisite history and ledger grants with the reviewed SQL preflight.");
         return 2;
     }

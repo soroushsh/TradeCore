@@ -72,6 +72,9 @@ public sealed class ProtectedDependencyFacts : IEquatable<ProtectedDependencyFac
     public DateTimeOffset BoundaryUtc { get; }
     public int IntegerBits { get; }
     public int EvidenceBytes => canonical.Length;
+    // Read-only assembly boundary for the additive persistence codec. The original
+    // PDR-S1 producer, bytes, capture work and evaluator remain unchanged.
+    internal ReadOnlySpan<byte> CanonicalSpan => canonical;
     public ProtectedDependencyWork CaptureWork { get; }
     public IReadOnlyList<ProtectedDependencyNode> Nodes => Array.AsReadOnly(nodes);
     public IReadOnlyList<ProtectedDependencyEdge> Edges => Array.AsReadOnly(edges);

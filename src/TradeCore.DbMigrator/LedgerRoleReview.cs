@@ -151,7 +151,8 @@ public static class LedgerRoleReview
                   OR EXISTS (SELECT 1 FROM pg_catalog.pg_attribute a WHERE a.attrelid=c.oid AND a.attnum>0 AND NOT a.attisdropped
                     AND pg_catalog.has_column_privilege(l.oid,c.oid,a.attnum,'REFERENCES')
                     AND NOT ((c.relname IN ('Users','AspNetUsers') AND a.attname='Id')
-                      OR (c.relname='RiskDecisionRecords' AND a.attname IN ('Id','UserId')))))), false, true
+                      OR (c.relname='RiskDecisionRecords' AND a.attname IN ('Id','UserId'))
+                      OR (c.relname='ExchangeAccounts' AND a.attname IN ('Id','UserId')))))), false, true
             UNION ALL SELECT 'ledger memberships restricted', NOT EXISTS (
               SELECT 1 FROM ledger l JOIN pg_catalog.pg_roles p ON p.oid<>l.oid AND pg_catalog.pg_has_role(p.oid,l.oid,'MEMBER')
               WHERE NOT p.rolsuper AND p.rolname<>'tradecore_paper_test_migrator'
@@ -179,7 +180,7 @@ public static class LedgerRoleReview
               AND NOT EXISTS (SELECT 1 FROM paper_functions p CROSS JOIN LATERAL pg_catalog.aclexplode(coalesce(p.proacl,
                 pg_catalog.acldefault('f',p.proowner))) a WHERE a.grantee=0)
               AND NOT EXISTS (SELECT 1 FROM paper_relations c JOIN pg_catalog.pg_attribute attr ON attr.attrelid=c.oid
-                CROSS JOIN LATERAL pg_catalog.aclexplode(coalesce(attr.attacl,ARRAY[]::aclitem[])) a WHERE a.grantee=0), false, true
+                CROSS JOIN LATERAL pg_catalog.aclexplode(attr.attacl) a WHERE a.grantee=0), false, true
             UNION ALL SELECT 'ledger default function PUBLIC EXECUTE revoked', EXISTS (
               SELECT 1 FROM ledger l JOIN pg_catalog.pg_default_acl d ON d.defaclrole=l.oid AND d.defaclnamespace=0 AND d.defaclobjtype='f'
               WHERE NOT EXISTS (SELECT 1 FROM pg_catalog.aclexplode(d.defaclacl) a WHERE a.grantee=0 AND a.privilege_type='EXECUTE')), false, false
