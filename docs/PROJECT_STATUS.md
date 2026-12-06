@@ -1,3 +1,18 @@
+# Project status - post-delivery reconciliation
+
+6 December 2026 (Asia/Dubai). This notice supersedes the pre-delivery Git status in the preserved snapshot below. Engineering implementation and acceptance dispositions are unchanged.
+
+The 37 approved audit files were delivered on `main` in commit `3dff4392c44c86f2005c446f492146c697ed2046`. Original audit file bytes were preserved during delivery, and the working tree was verified clean. Fresh fetch, `ls-remote` and GitHub REST API independently confirmed that delivery; this reconciliation's entry read-only check again found local HEAD and GitHub `main` at that SHA. The former Git metadata blocker is resolved. The original push client timed out; remote verification, rather than a claimed zero client exit, established delivery.
+
+The final permitted Release integration run `safe-integration-Release-delivery` records exit **0**, 311 passed, 0 failed and 5 existing skips. Earlier Release runs with exit 1 are genuine failed runs and remain unchanged. The contradictory historical matrix cell is superseded by the [dated reconciliation](audits/2026-12-06/DELIVERY_RECONCILIATION.md), which identifies each run separately.
+
+The unchanged validation archive is available and its SHA-256 has now been independently recomputed locally with Python and PowerShell, with exact equality to the delivered Git blob and original external archive: `d18345a0c53a36ae2e4bfd7d06fd1e23b74d02521bb8dcc87d8a309e0e57ddea`. See [archive provenance and limits](audits/2026-12-06/DELIVERY_RECONCILIATION.md).
+
+**M06 acceptance: INCOMPLETE. G02 acceptance: INCOMPLETE. Phase 5 independent acceptance: PENDING. OP-IR-01 R1: PENDING.** Withheld PostgreSQL suites remain WITHHELD. This documentation task runs no application, unit, integration or database tests and grants no release readiness or engineering acceptance.
+
+<details>
+<summary>Original delivered pre-reconciliation document - preserved verbatim; current corrections above</summary>
+
 # Project status - current engineering checkpoint
 
 Updated 6 December 2026, Asia/Dubai. This is the single authoritative current implementation/acceptance status. Older dated records below are historical evidence.
@@ -3087,5 +3102,7 @@ M06 author validation event,6December2026,sole root01a23e2cslot retained: data-D
 
 M06 author validation event,6December2026,sole root01a23e2cslot retained: data-Debug pass=op-r1-green1 exit=0; outcomes={"Outcome":"Passed","Count":20}. Exact arguments/UTC/exits/log/TRX E:\Development\TradeCore\bin\G02M06-01a23e2c-20261206\op-r1-green1. Implementation acceptance and database deployment are not inferred. M05 selectedscope independently accepted; M06/G02 incomplete, no M07/G03. Five existing applied migrations remain unchanged, no migration run by this check. 14:25PM Dec6 UTC+4 one-time continuation delivered/current execution; consumed06:32 and09:50 schedulesDELETED; old19:50PAUSED/other schedulesunchanged. Next inspect this result and continue current bounded M06 component; no automatic financial retry. Historical evidence preserved.
 
+
+</details>
 
 </details>

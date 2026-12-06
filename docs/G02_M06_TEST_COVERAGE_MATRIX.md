@@ -1,3 +1,20 @@
+# Test matrix reconciliation - final Release run attribution
+
+6 December 2026. This notice supersedes only the inconsistent Release exit in the preserved pre-delivery matrix below. It reconciles existing archived evidence; no tests were rerun.
+
+| Recorded run | Native exit | Passed / failed / existing skips | Disposition |
+|---|---|---|---|
+| `safe-integration-Release-final` | 1 | 310 / 1 / 5 | Genuine earlier citext qualification failure; retained |
+| `safe-integration-Release-citext` | 1 | 310 / 1 / 5 | Genuine intermediate qualified-name assertion failure; retained |
+| `safe-integration-Release-delivery` | 0 | 311 / 0 / 5 | Final permitted Release subset; log, command JSON and TRX agree |
+
+The final permitted integration row is therefore Debug **311/0/5, exit 0** and Release **311/0/5, exit 0**. The old Release cell combines final counts with an earlier failing exit; it is a summary inconsistency, not evidence that a failing run succeeded. Original failure records and all five existing skips are unchanged. See [exact archived paths, UTC times and analysis](audits/2026-12-06/DELIVERY_RECONCILIATION.md) and the unchanged [execution report](TEST_EXECUTION_REPORT.md).
+
+**M06 acceptance and G02 acceptance remain INCOMPLETE; Phase 5 independent acceptance and OP-IR-01 R1 remain PENDING.** Full/unfiltered and restricted PostgreSQL suites remain WITHHELD. These selected-suite results do not establish financial persistence, independent acceptance or release readiness.
+
+<details>
+<summary>Original delivered pre-reconciliation document - preserved verbatim; current corrections above</summary>
+
 # G02-M06 test coverage and execution matrix
 
 Audit date: 6 December 2026 (Asia/Dubai). Audited base: `main/40cdcbb3673a56aa4e7d7c0d3c0506133fe536b4`. Current checks are audit execution, not independent milestone acceptance. See [current project status](PROJECT_STATUS.md), [test evidence](TEST_EXECUTION_REPORT.md) and [approval scope](POSTGRESQL_TEST_APPROVAL_REPORT.md).
@@ -54,3 +71,5 @@ Exact argument arrays, UTC start/end, native exits, warnings, counts, errors, sk
 | TAOD1: actor UTF-16/strict UTF-8/63 bytes/NUL/surrogates/non-normalization | CreateData strict encoding; DecodeData | Existing actor tests plus new runtime-constructed surrogate/scalar byte tests | Current both-config 32 focused cases pass |
 | TAOD1: exact bytes/EOF/length/identities/detachment/decision behavior | CreateData/DecodeData; full TACT1 digest | Fixed-offset oracle and existing roundtrip/rebinding/truncation tests | Representation verified; no binary contract change or signature claim |
 | Allocation: preallocated/warm/direct sync/no closures in interval | CreateData proof/actor guards; new direct-call probe | DirectSynchronousOversizeRejectionAllocationDoesNotScaleWithInput | Both configs pass 64 KiB regression detector; not production capacity |
+
+</details>

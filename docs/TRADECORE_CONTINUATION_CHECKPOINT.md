@@ -1,3 +1,14 @@
+# Continuation checkpoint - delivery reconciled
+
+6 December 2026 (Asia/Dubai). The Git recovery and original audit delivery are complete: `main/3dff4392c44c86f2005c446f492146c697ed2046`, 37 approved files, original file bytes preserved, clean working tree at delivery, verified through fresh fetch, `ls-remote` and GitHub REST API. This reconciliation's entry read-only check confirmed that same local and remote SHA. The prior instructions to restore metadata access and deliver the audit are historical, not the next engineering action.
+
+Read [current status](PROJECT_STATUS.md) and the [dated delivery reconciliation](audits/2026-12-06/DELIVERY_RECONCILIATION.md) for the corrected Release run attribution and independently recomputed original archive hash. Only additive documentation notices are authorized here; the archive, raw logs/TRX and original delivered document bodies are preserved unchanged.
+
+The next engineering gate remains the eligible designated nonauthor OP-IR-01 R1 review, after actual ownership/activity reconciliation and acquisition of the sole slot. **OP-IR-01 R1 remains PENDING; M06 and G02 acceptance remain INCOMPLETE; Phase 5 independent acceptance remains PENDING.** All withheld suites stay WITHHELD. No reviewer dispatch, database operation, migration, test execution, financial activation or acceptance is performed by this documentation reconciliation.
+
+<details>
+<summary>Original delivered pre-reconciliation document - preserved verbatim; current corrections above</summary>
+
 # TradeCore continuation checkpoint
 
 Audit date: 6 December 2026 (Asia/Dubai). Audited base: `main/40cdcbb3673a56aa4e7d7c0d3c0506133fe536b4`. Current checks are audit execution, not independent milestone acceptance. See [current project status](PROJECT_STATUS.md), [test evidence](TEST_EXECUTION_REPORT.md) and [approval scope](POSTGRESQL_TEST_APPROVAL_REPORT.md).
@@ -1746,5 +1757,7 @@ M06 author validation event,6December2026,sole root01a23e2cslot retained: data-D
 
 M06 author validation event,6December2026,sole root01a23e2cslot retained: data-Debug pass=op-r1-green1 exit=0; outcomes={"Outcome":"Passed","Count":20}. Exact arguments/UTC/exits/log/TRX E:\Development\TradeCore\bin\G02M06-01a23e2c-20261206\op-r1-green1. Implementation acceptance and database deployment are not inferred. M05 selectedscope independently accepted; M06/G02 incomplete, no M07/G03. Five existing applied migrations remain unchanged, no migration run by this check. 14:25PM Dec6 UTC+4 one-time continuation delivered/current execution; consumed06:32 and09:50 schedulesDELETED; old19:50PAUSED/other schedulesunchanged. Next inspect this result and continue current bounded M06 component; no automatic financial retry. Historical evidence preserved.
 
+
+</details>
 
 </details>
