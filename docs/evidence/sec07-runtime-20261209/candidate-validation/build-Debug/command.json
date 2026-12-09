@@ -1,0 +1,20 @@
+{
+  "args": [
+    "C:/Program Files/dotnet/dotnet.exe",
+    "build",
+    "TradeCore.sln",
+    "-c",
+    "Debug",
+    "--no-restore",
+    "--disable-build-servers",
+    "-m:1",
+    "-nr:false",
+    "-p:UseSharedCompilation=false"
+  ],
+  "cwd": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-sec07-publish-01a25b6e\\candidate",
+  "utc_start": "2026-12-09T15:38:51.631368+00:00",
+  "utc_end": "2026-12-09T15:39:40.217044+00:00",
+  "native_exit": 0,
+  "source_drift": false,
+  "attribution": "AUTHOR clean HEAD plus exactly four SEC07 files"
+}

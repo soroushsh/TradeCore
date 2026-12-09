@@ -1,0 +1,17 @@
+  TradeCore.Domain -> E:\Development\TradeCore\src\TradeCore.Domain\bin\Release\net10.0\TradeCore.Domain.dll
+  TradeCore.Exchange.Abstractions -> E:\Development\TradeCore\src\TradeCore.Exchange.Abstractions\bin\Release\net10.0\TradeCore.Exchange.Abstractions.dll
+  TradeCore.Application -> E:\Development\TradeCore\src\TradeCore.Application\bin\Release\net10.0\TradeCore.Application.dll
+  TradeCore.Messaging -> E:\Development\TradeCore\src\TradeCore.Messaging\bin\Release\net10.0\TradeCore.Messaging.dll
+  TradeCore.Infrastructure -> E:\Development\TradeCore\src\TradeCore.Infrastructure\bin\Release\net10.0\TradeCore.Infrastructure.dll
+  TradeCore.Exchange.Paper -> E:\Development\TradeCore\src\TradeCore.Exchange.Paper\bin\Release\net10.0\TradeCore.Exchange.Paper.dll
+  TradeCore.Api -> E:\Development\TradeCore\src\TradeCore.Api\bin\Release\net10.0\TradeCore.Api.dll
+  TradeCore.CapacityHarness -> E:\Development\TradeCore\tests\TradeCore.CapacityHarness\bin\Release\net10.0\TradeCore.CapacityHarness.dll
+  TradeCore.DbMigrator -> E:\Development\TradeCore\src\TradeCore.DbMigrator\bin\Release\net10.0\TradeCore.DbMigrator.dll
+  TradeCore.UnitTests -> E:\Development\TradeCore\tests\TradeCore.UnitTests\bin\Release\net10.0\TradeCore.UnitTests.dll
+  TradeCore.IntegrationTests -> E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Release\net10.0\TradeCore.IntegrationTests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:10.61

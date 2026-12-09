@@ -1,0 +1,5 @@
+Test run for E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+Results File: C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\runtime-guard-validation\publish-privileges-Debug\results\author.trx
+
+Passed!  - Failed:     0, Passed:    28, Skipped:     0, Total:    28, Duration: 26 s - TradeCore.IntegrationTests.dll (net10.0)

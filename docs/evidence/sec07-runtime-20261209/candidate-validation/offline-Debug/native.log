@@ -1,0 +1,5 @@
+Test run for C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\tests\TradeCore.UnitTests\bin\Debug\net10.0\TradeCore.UnitTests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+Results File: C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate-validation\offline-Debug\results\candidate.trx
+
+Passed!  - Failed:     0, Passed:    18, Skipped:     0, Total:    18, Duration: 334 ms - TradeCore.UnitTests.dll (net10.0)

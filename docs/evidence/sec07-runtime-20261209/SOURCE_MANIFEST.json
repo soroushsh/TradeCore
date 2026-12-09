@@ -1,0 +1,22 @@
+[
+  {
+    "path": "src/TradeCore.Api/Program.cs",
+    "sha256": "21758fc449adff108c0aed3b7f97dde38327f21d2334a537665656f0d252a357",
+    "bytes": 6525
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ApiRuntimeConnectionGuard.cs",
+    "sha256": "5bf7d8a5c914bfbc092f974df496d0925fd6a2863b8cd93256a00c8c05df2cea",
+    "bytes": 7361
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ApiRuntimeConnectionGuardTests.cs",
+    "sha256": "cb230b12edb2cd3d23da621e9c28b6eb5e5a61589c34dc0b1ec4146d914a9892",
+    "bytes": 3920
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/ApiRuntimeSchemaPrivilegePostgresTests.cs",
+    "sha256": "f91372bf78278ec1fe01c2c452841f51dc95480edbdf54ca25e04a1a4c143116",
+    "bytes": 17279
+  }
+]

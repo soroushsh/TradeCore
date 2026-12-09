@@ -1,0 +1,83 @@
+Test run for E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:02.60]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_catalog", asynchronous: False) [FAIL]
+[xUnit.net 00:00:02.87]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_catalog", asynchronous: True) [FAIL]
+  Failed TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_catalog", asynchronous: False) [1 s]
+  Error Message:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.InvalidOperationException)
+  Stack Trace:
+     at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 45
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 47
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 48
+--- End of stack trace from previous location ---
+  Failed TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_catalog", asynchronous: True) [266 ms]
+  Error Message:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.InvalidOperationException)
+  Stack Trace:
+     at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 45
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 47
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 48
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:03.20]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "information_schema", asynchronous: False) [FAIL]
+[xUnit.net 00:00:03.56]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_toast", asynchronous: False) [FAIL]
+[xUnit.net 00:00:03.95]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_toast", asynchronous: True) [FAIL]
+[xUnit.net 00:00:04.19]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "information_schema", asynchronous: True) [FAIL]
+  Failed TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "information_schema", asynchronous: False) [333 ms]
+  Error Message:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.InvalidOperationException)
+  Stack Trace:
+     at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 45
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 47
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 48
+--- End of stack trace from previous location ---
+  Failed TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_toast", asynchronous: False) [358 ms]
+  Error Message:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.InvalidOperationException)
+  Stack Trace:
+     at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 45
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 47
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 48
+--- End of stack trace from previous location ---
+  Failed TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_toast", asynchronous: True) [384 ms]
+  Error Message:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.InvalidOperationException)
+  Stack Trace:
+     at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 45
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 47
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 48
+--- End of stack trace from previous location ---
+  Failed TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "information_schema", asynchronous: True) [243 ms]
+  Error Message:
+   Assert.Throws() Failure: No exception was thrown
+Expected: typeof(System.InvalidOperationException)
+  Stack Trace:
+     at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 45
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 47
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 48
+--- End of stack trace from previous location ---
+Results File: C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-r2\runtime-guard-validation\red-direct-r2-Debug\results\author.trx
+
+Failed!  - Failed:     6, Passed:     0, Skipped:     0, Total:     6, Duration: 3 s - TradeCore.IntegrationTests.dll (net10.0)

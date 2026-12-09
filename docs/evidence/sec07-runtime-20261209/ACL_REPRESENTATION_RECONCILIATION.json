@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-09T15:38:07.200338+00:00",
+  "args": [
+    "C:/Program Files/PostgreSQL/18/bin/psql.exe",
+    "-X",
+    "-A",
+    "-t",
+    "-v",
+    "ON_ERROR_STOP=1"
+  ],
+  "native_exit": 0,
+  "sql": "BEGIN ISOLATION LEVEL SERIALIZABLE READ ONLY;\nSELECT (SELECT system_identifier::text FROM pg_catalog.pg_control_system())='7717328244798917380'\n AND current_setting('data_directory')='C:/Users/Tarahan/Documents/Codex/private-tc-sec07-publish-01a25b6e/data' AND current_database()='tc_sec07_r2'\n AND pg_catalog.inet_server_port()=55436 AND session_user='tradecore_m06_bootstrap'\n AND (SELECT ssl FROM pg_catalog.pg_stat_ssl WHERE pid=pg_catalog.pg_backend_pid());\nSELECT json_agg(json_build_object('name',nspname,'default_acl',pg_catalog.acldefault('n',nspowner),'stored_equals_default',nspacl=pg_catalog.acldefault('n',nspowner)) ORDER BY oid) FROM pg_catalog.pg_namespace;\nCOMMIT;",
+  "stdout": "BEGIN\nt\n[{\"name\" : \"pg_catalog\", \"default_acl\" : [\"tradecore_m06_bootstrap=UC/tradecore_m06_bootstrap\"], \"stored_equals_default\" : false}, {\"name\" : \"pg_toast\", \"default_acl\" : [\"tradecore_m06_bootstrap=UC/tradecore_m06_bootstrap\"], \"stored_equals_default\" : true}, {\"name\" : \"public\", \"default_acl\" : [\"pg_database_owner=UC/pg_database_owner\"], \"stored_equals_default\" : false}, {\"name\" : \"information_schema\", \"default_acl\" : [\"tradecore_m06_bootstrap=UC/tradecore_m06_bootstrap\"], \"stored_equals_default\" : false}]\nCOMMIT\n",
+  "stderr": "",
+  "raw_catalog_exact": false,
+  "effective_catalog_exact": true,
+  "only_raw_differences": [
+    {
+      "schema": "pg_toast",
+      "before": null,
+      "after": [
+        "tradecore_m06_bootstrap=UC/tradecore_m06_bootstrap"
+      ],
+      "meaning": "PostgreSQL materialized default owner ACL after GRANT/REVOKE; no effective privilege change"
+    }
+  ],
+  "prior_audit_failure_preserved": true,
+  "no_direct_catalog_update": true,
+  "no_test_rerun": true
+}

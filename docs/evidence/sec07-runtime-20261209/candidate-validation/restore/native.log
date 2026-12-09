@@ -1,0 +1,12 @@
+  Determining projects to restore...
+  Restored C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Api\TradeCore.Api.csproj (in 1.99 sec).
+  Restored C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\tests\TradeCore.UnitTests\TradeCore.UnitTests.csproj (in 183 ms).
+  Restored C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Exchange.Paper\TradeCore.Exchange.Paper.csproj (in 7 ms).
+  Restored C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\tests\TradeCore.IntegrationTests\TradeCore.IntegrationTests.csproj (in 145 ms).
+  Restored C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Exchange.Abstractions\TradeCore.Exchange.Abstractions.csproj (in 1 ms).
+  Restored C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\tests\TradeCore.CapacityHarness\TradeCore.CapacityHarness.csproj (in 3 ms).
+  Restored C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Domain\TradeCore.Domain.csproj (in 1 ms).
+  Restored C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Messaging\TradeCore.Messaging.csproj (in 2 ms).
+  Restored C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.DbMigrator\TradeCore.DbMigrator.csproj (in 4 ms).
+  Restored C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Infrastructure\TradeCore.Infrastructure.csproj (in 186 ms).
+  Restored C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Application\TradeCore.Application.csproj (in 3 ms).

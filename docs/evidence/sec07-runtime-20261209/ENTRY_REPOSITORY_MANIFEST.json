@@ -1,0 +1,2907 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256": "987631d7dbf566ad6195de9feeb49254a62c92da7a6ca8d1c6812dcfaadb1906",
+    "bytes": 84
+  },
+  {
+    "path": "AGENTS.md",
+    "sha256": "31fd85e91fc1207712de86283b28f478cb740ebd32d58d47899ba99bbc126e67",
+    "bytes": 431609
+  },
+  {
+    "path": "MEE_PROJECT_HANDOVER.md",
+    "sha256": "15a9f779902b6f3ede49d132367f09d690e120295d1ce253849874a4a2135899",
+    "bytes": 90505
+  },
+  {
+    "path": "TRADECORE_HANDOVER_CODEX_02.md",
+    "sha256": "43526baa688ed4f74d76cfcd3f798c3692929df26cf2668103be9b9284e30eaf",
+    "bytes": 177128
+  },
+  {
+    "path": "TradeCore.sln",
+    "sha256": "69df8581033d9f36b0b286e964c0097f7a3ec381d3c4ae7aa512f9591d035061",
+    "bytes": 14562
+  },
+  {
+    "path": "docs/ARCHITECTURE.md",
+    "sha256": "f95cf319a4664f56bbd235eb8b9ba5a180e04505f03e4675508149b87ce2eefd",
+    "bytes": 13100
+  },
+  {
+    "path": "docs/CANONICAL_WRITER_ENVELOPE_CONTRACT.md",
+    "sha256": "b44f3d59e26467bf166c184555be43833b51a1b255508c4007e86c3fc0426dfb",
+    "bytes": 9956
+  },
+  {
+    "path": "docs/CANONICAL_WRITER_ENVELOPE_IMPLEMENTATION.md",
+    "sha256": "87f2e97898fb1c29db68efc1e15ad7df87876bc54f7e5965707459dff5f103cd",
+    "bytes": 14186
+  },
+  {
+    "path": "docs/CANONICAL_WRITER_ENVELOPE_INDEPENDENT_REVIEW.md",
+    "sha256": "eda0b20cf0fe182cf68b1f10b6d2b5be53d42b9c6cd5592fc86b6705aa878838",
+    "bytes": 5249
+  },
+  {
+    "path": "docs/CITEXT_QUALIFICATION_REMEDIATION.md",
+    "sha256": "a966303b79ca8f70d501bc5253299603031cac6cba9c971fb871e6ac395bd885",
+    "bytes": 2908
+  },
+  {
+    "path": "docs/CODE_CHANGES.md",
+    "sha256": "b5e11cfef20fad2305226308322b2b78aba01c8119bedb6a7d2f9aec9cf09c6c",
+    "bytes": 4645
+  },
+  {
+    "path": "docs/DECISIONS.md",
+    "sha256": "9c66b7be808e5da2ec8e18b54d9283f6825b7bcaddaeb84ffe8e41a1695b8b20",
+    "bytes": 789538
+  },
+  {
+    "path": "docs/DEVELOPER_HANDOFF.md",
+    "sha256": "02e7ad38c94d91cdd8811456ad2f0ad0985f885fc84d3b97a7183c09eac8b631",
+    "bytes": 756894
+  },
+  {
+    "path": "docs/DOCUMENTATION_SYNCHRONIZATION_20261129.md",
+    "sha256": "960461c70b0a0baa9538ffa6b9b0e9e5eeea252502e5443ff2521166e0044596",
+    "bytes": 17352
+  },
+  {
+    "path": "docs/G02_DATABASE_REMEDIATION_R1.md",
+    "sha256": "6ba8af7e45d74c39169ffcc945d66185fef7ae280e6ef17ae6d5e29703950b29",
+    "bytes": 11738
+  },
+  {
+    "path": "docs/G02_DATABASE_REMEDIATION_R2.md",
+    "sha256": "bd36b810ad6a75405642f96c23b8d2df532f3ee7183366158a20331c23e63085",
+    "bytes": 4209
+  },
+  {
+    "path": "docs/G02_DURABLE_RETENTION_IMPLEMENTATION.md",
+    "sha256": "fe69e50367ba73547492b32594b2b987c90c459b77b992b75ac2bd4de99263c6",
+    "bytes": 72762
+  },
+  {
+    "path": "docs/G02_FINANCIAL_FOUNDATION.sql",
+    "sha256": "beaf1253e8c5de65877b4d816f5ff54ce441c20cd5aa634ebb7edba301477beb",
+    "bytes": 109894
+  },
+  {
+    "path": "docs/G02_M05_DEFERRED_FLUSH_CORRECTION.md",
+    "sha256": "a3749dd7f6e664c6e3b1c7153085babbd41b3f1e6a1bb17ddf5e715263ca9594",
+    "bytes": 13150
+  },
+  {
+    "path": "docs/G02_M05_DURABILITY_IMPLEMENTATION.md",
+    "sha256": "70e98ae50eb25bd8cc952c67d3320f16a21761db92a04d9168c6b122584183a6",
+    "bytes": 40820
+  },
+  {
+    "path": "docs/G02_M05_DURABLE_WRITER_IMPLEMENTATION.md",
+    "sha256": "a0671729fed203b0861a50733f63731774ec5aa7ed58488e4863b23795305e58",
+    "bytes": 103290
+  },
+  {
+    "path": "docs/G02_M05_FULL_REVIEW_01A2419F.md",
+    "sha256": "dbcc6f30d049bc12dde1e6247de110901b55e57671256d169f164a7d3def8936",
+    "bytes": 22546
+  },
+  {
+    "path": "docs/G02_M05_INTERMEDIATE_INDEPENDENT_REVIEW.md",
+    "sha256": "fc2b0104eedc6d55602cb4bbe71c8569217021b5c18fa9f140b0009d2a448ede",
+    "bytes": 43339
+  },
+  {
+    "path": "docs/G02_M05_PROVENANCE_COMPANIONS.md",
+    "sha256": "ce06dc8ad1f58da55f7a049e07516dc2c789f4b3506850557bb0b6919d3f93ff",
+    "bytes": 8861
+  },
+  {
+    "path": "docs/G02_M05_PROVENANCE_STATIC_REVIEW.md",
+    "sha256": "0d7bb640150e9b7e2cbe6e56acacb30f627eda22945c38d0187816269c617ac0",
+    "bytes": 3064
+  },
+  {
+    "path": "docs/G02_M05_REVIEW_REMEDIATION_R1.md",
+    "sha256": "bc2cd8ed8b13cc087a10cd8fd5d78efd5fe58700ac1a75f4624a8e0246a610b8",
+    "bytes": 8404
+  },
+  {
+    "path": "docs/G02_M05_RUNTIME_IDENTITY_AND_SEAL_ENCODING.md",
+    "sha256": "66f70c23a46dc50b395b7e7ce8e0031f1f678b445732704f0aa20176edae51f3",
+    "bytes": 104962
+  },
+  {
+    "path": "docs/G02_M05_WRITER_MIGRATION_REVIEW.md",
+    "sha256": "9f9a0d3732e2a3d1d33f93da5e0b0ceed1a9fa6bd73430cb50dfb695dea00966",
+    "bytes": 15568
+  },
+  {
+    "path": "docs/G02_M06_A0_R1_INDEPENDENT_ACCEPTANCE.md",
+    "sha256": "5c367c1f980e99848fa0068dfe16816d297e5ad49ed683a0b4b06e2ee461623c",
+    "bytes": 18053
+  },
+  {
+    "path": "docs/G02_M06_A0_R1_REMEDIATION_REPORT.md",
+    "sha256": "66fbe48d6e29159cc5ce1f35a64fd59d9be9ede8e5f44f8bd0958d8393981a3d",
+    "bytes": 10388
+  },
+  {
+    "path": "docs/G02_M06_A1_DATA_ASSIGNMENT.md",
+    "sha256": "69097c0aad001bd5e002b019924b86254d6c3a82ed2542fbef1dff6321b47d5e",
+    "bytes": 4542
+  },
+  {
+    "path": "docs/G02_M06_A1_DATA_IMPLEMENTATION.md",
+    "sha256": "23c4611895350bec8a81b7e226e2bd95bcdd381a6277a01bc054702a004aa3d8",
+    "bytes": 31959
+  },
+  {
+    "path": "docs/G02_M06_A1_DATA_INDEPENDENT_ACCEPTANCE.md",
+    "sha256": "2859425bafe737f57aa509431312846a2aee302bf88893fe7e3a585d19b1a209",
+    "bytes": 13737
+  },
+  {
+    "path": "docs/G02_M06_A2_RULES_ASSIGNMENT.md",
+    "sha256": "daa5452e0fd4461efcbac6f800066d82852f0cc16d855811d920aae975c641f9",
+    "bytes": 5195
+  },
+  {
+    "path": "docs/G02_M06_A2_RULES_IMPLEMENTATION.md",
+    "sha256": "35f1e6e19b7e4874af096aa3ec1b48c51fecae5ccade4cd1d5307ddae935ddba",
+    "bytes": 25855
+  },
+  {
+    "path": "docs/G02_M06_A2_RULES_INDEPENDENT_ACCEPTANCE.md",
+    "sha256": "c981ffe37ebdf85fab4f1d55b606fc4f43afc30388c06b8abf54c7061c179f0a",
+    "bytes": 16926
+  },
+  {
+    "path": "docs/G02_M06_A3_APP_EVIDENCE_ASSIGNMENT.md",
+    "sha256": "caa7e9fbabdfa3fbae22de1559f7e263ba6e30b4f38671b4e489b03cf6eb1d15",
+    "bytes": 5867
+  },
+  {
+    "path": "docs/G02_M06_A3_APP_EVIDENCE_IMPLEMENTATION.md",
+    "sha256": "5f97b1ae4536007703b722aaf006395b493219aa3eac48a008aa51be9508c07a",
+    "bytes": 19340
+  },
+  {
+    "path": "docs/G02_M06_A3_APP_EVIDENCE_INDEPENDENT_ACCEPTANCE.md",
+    "sha256": "55f31e3ec0db5c977cf8e0694601608fc02db167f5d7135473f8e04ee55bf6e4",
+    "bytes": 17643
+  },
+  {
+    "path": "docs/G02_M06_A4_DEFERRED_GUARDS_ASSIGNMENT.md",
+    "sha256": "41f2a087725fac06af18e559b54247a74217993573a46ab3846eeaefede4745b",
+    "bytes": 4436
+  },
+  {
+    "path": "docs/G02_M06_A4_DEFERRED_GUARDS_IMPLEMENTATION.md",
+    "sha256": "29d0d28da44f24bc503a2ca9c0e82abbee3d2b253ec6292c25bcc202503944ce",
+    "bytes": 2241
+  },
+  {
+    "path": "docs/G02_M06_A4_R1_ABORT_D1_INDEPENDENT_ACCEPTANCE.md",
+    "sha256": "2d5561b4c2557da71c9e8b1d002177769e8487695fc1509140ea48fc32e875a9",
+    "bytes": 19674
+  },
+  {
+    "path": "docs/G02_M06_A4_R1_ASSIGNMENT.md",
+    "sha256": "6908decab2e3080d5661115a0b76b1ceacc65e951d591cd61e5904f6b7a3255c",
+    "bytes": 4282
+  },
+  {
+    "path": "docs/G02_M06_A4_R1_SELF_REVIEW_AND_PROOF.md",
+    "sha256": "5e3ee2b76e1fd1669faef27489e5ef1e2ba0765381e93207a9cbe2fe526543f2",
+    "bytes": 8649
+  },
+  {
+    "path": "docs/G02_M06_A4_R2_RUNTIME_SYNTAX_REMEDIATION.md",
+    "sha256": "e7459329850bb7ff349ca302dd0b1e4f643bc20175ab614ddd290630193c82d4",
+    "bytes": 3878
+  },
+  {
+    "path": "docs/G02_M06_A4_T1_INDEPENDENT_REVIEW_STOP.md",
+    "sha256": "8b574b4609e4839c3dc68f2c81d106d399aba46c6ccd963f2fb6c4e35ffecc6f",
+    "bytes": 7463
+  },
+  {
+    "path": "docs/G02_M06_A4_T1_R1_INDEPENDENT_REVIEW.md",
+    "sha256": "2aff045e4459995c410dbe3f57aa8a6ca682f574c218f314b0c99388d2467518",
+    "bytes": 18909
+  },
+  {
+    "path": "docs/G02_M06_A4_T1_SELF_REVIEW.md",
+    "sha256": "52a49a9cd28753a4545025fd7cfc9eb516d7fc6571daf4d518eaa14dcf7cacd3",
+    "bytes": 6439
+  },
+  {
+    "path": "docs/G02_M06_A5_COMPOSED_APPLICATION_ASSIGNMENT.md",
+    "sha256": "6014473ff6a33bf81c9522bf3c52e85881a267ac77c2aa88c70c05da4e1440ce",
+    "bytes": 5353
+  },
+  {
+    "path": "docs/G02_M06_A5_REMEDIATION_R1.md",
+    "sha256": "790524bd78948684755f5744889d84acf8878ac5072a72db1c65ccc20cbaac9f",
+    "bytes": 1251
+  },
+  {
+    "path": "docs/G02_M06_A6_OBSERVER_DISPATCH_ASSIGNMENT.md",
+    "sha256": "78bd6625c573daceda18a74a1cc9bfe39fc375bcfec4bba39b45dec80b25f476",
+    "bytes": 4200
+  },
+  {
+    "path": "docs/G02_M06_A6_REMEDIATION_R1.md",
+    "sha256": "98ee129a824a39464632ba0c4b72a6b756710a3bb71343f9e61d2b91dc5b280f",
+    "bytes": 1325
+  },
+  {
+    "path": "docs/G02_M06_A7_ONE_USE_DURABILITY_ASSIGNMENT.md",
+    "sha256": "8db17235e974f72c0ec2a535b4c6d38d896428ad4e633f97aa5ba38b5256e11b",
+    "bytes": 7645
+  },
+  {
+    "path": "docs/G02_M06_A7_TRANSPORT_ACK_LOSS_PROOF.md",
+    "sha256": "89b30416e88b8f755070aaea1664e6c485bc1ff5b3ffdce631cc0b097ecea4b4",
+    "bytes": 2888
+  },
+  {
+    "path": "docs/G02_M06_A8_COLD_RESTORE_EXECUTION.md",
+    "sha256": "0a39e3479b6ee59dd62500123a621c93968486870532843e808d30de29c6091e",
+    "bytes": 2281
+  },
+  {
+    "path": "docs/G02_M06_A8_CONTROLLED_MIGRATION_ASSIGNMENT.md",
+    "sha256": "d71257ae297bced21ee416f6b7f0a6d3372941dc296f0d7f79c2c62853934f1f",
+    "bytes": 5684
+  },
+  {
+    "path": "docs/G02_M06_A8_FRESH_BRANCH_EXECUTION.md",
+    "sha256": "9b90bc3a8730a3a091a558712385d25f47086b190c797d239ca7c02a75c5866d",
+    "bytes": 2690
+  },
+  {
+    "path": "docs/G02_M06_A8_NEGATIVE_BRANCH_EXECUTION.md",
+    "sha256": "5b06add0c1886298163cf3b7e376f7f7d69dea70af07041e23581f47a2fb044c",
+    "bytes": 1729
+  },
+  {
+    "path": "docs/G02_M06_A8_REMEDIATION_R1.md",
+    "sha256": "4da5b25357442516e8f4090c54a5efe0b672ed90ab2044fe3baaaaad47b37971",
+    "bytes": 1487
+  },
+  {
+    "path": "docs/G02_M06_ABORT_DISPOSITION_D1.md",
+    "sha256": "2c5c100b0c89a0abf3b2511e5585a40614fc2ace5f30dab391c1e8e517902595",
+    "bytes": 4539
+  },
+  {
+    "path": "docs/G02_M06_ABORT_OWNER_DISPOSITION_REQUEST.md",
+    "sha256": "1898a5f1534d44f1494b0dc432b403c16f085a277e886f04d3ca5b9f0c85abd0",
+    "bytes": 3665
+  },
+  {
+    "path": "docs/G02_M06_ADMIN_DECISION_BOUNDARY_CONTRACT.md",
+    "sha256": "33185f410541a206023854b0d2b9c674713455e29b66ff1d060d7ac9c2c73967",
+    "bytes": 15994
+  },
+  {
+    "path": "docs/G02_M06_ADMIN_DECISION_BOUNDARY_CONTRACT_R1.md",
+    "sha256": "a688413b5ffd10186929179a1014a6b42cccd7c12a4a20c1ba67bfc3287e21c9",
+    "bytes": 38465
+  },
+  {
+    "path": "docs/G02_M06_ATTEMPT_CONTRACT.md",
+    "sha256": "4a3f89d659c55ae0e0d515c9cb9615f03be3a6153bcf025df816bcad480f6bd8",
+    "bytes": 97057
+  },
+  {
+    "path": "docs/G02_M06_ATTEMPT_IMPLEMENTATION.md",
+    "sha256": "3369e78d9bc62edd41bc318aac5d22d39db552523b4c87dd7a579709f3af6caf",
+    "bytes": 107560
+  },
+  {
+    "path": "docs/G02_M06_CONNECTED_REMEDIATION_R1.md",
+    "sha256": "087d7528fbad880003635865478b04dd7fe7d7ed37e53df060a465edfcc49890",
+    "bytes": 3023
+  },
+  {
+    "path": "docs/G02_M06_CONNECTED_REMEDIATION_R1_SELF_REVIEW.md",
+    "sha256": "074c04f66b97f8ab3154e855a9d4fbb6e3abc51e84919f73dbf20f0e0378d4e5",
+    "bytes": 13748
+  },
+  {
+    "path": "docs/G02_M06_CONNECTED_SELF_REVIEW_20261208.md",
+    "sha256": "1852cbb846fa569c8b2b156bb4833aa510f57e1d3d6a981c088be00770bebfe6",
+    "bytes": 9033
+  },
+  {
+    "path": "docs/G02_M06_DATABASE_PRESERVATION_REPORT.md",
+    "sha256": "61058535a648e135b63357819d9fbeedd2c38fa982c19981679395e2a0ea9bc0",
+    "bytes": 3772
+  },
+  {
+    "path": "docs/G02_M06_E1_ISOLATED_SCHEMA_ASSIGNMENT.md",
+    "sha256": "fc2df0a4d68a1ed1a74eb7ac7a3f8bdedc44c956aa18bc688f284be7d0a5ee93",
+    "bytes": 5355
+  },
+  {
+    "path": "docs/G02_M06_GAP_ANALYSIS.md",
+    "sha256": "95f422b984b11762299b3816edb31732537a763831887192b6b51e7e0f7b606f",
+    "bytes": 103532
+  },
+  {
+    "path": "docs/G02_M06_INTERMEDIATE_INDEPENDENT_REVIEW.md",
+    "sha256": "630f3ac5448580718b7147962b1a6f4c609f58bc413b47c1a08ab1f1eba9e856",
+    "bytes": 26626
+  },
+  {
+    "path": "docs/G02_M06_ISOLATED_EXECUTION_PLAN_20261208.md",
+    "sha256": "02cf802b008c03d910aa518156271bc7aec71ce1b982ccea04fea8dbec5fd351",
+    "bytes": 6148
+  },
+  {
+    "path": "docs/G02_M06_OPERATIONAL_ACK_EXECUTION.md",
+    "sha256": "a9c09fdfe44029b7574b29676606acd4e2ee9c710e8cfcc58636c0aa49e189f1",
+    "bytes": 3249
+  },
+  {
+    "path": "docs/G02_M06_OPERATOR_INSPECTION_IMPLEMENTATION.md",
+    "sha256": "41069d5e10b38951f69339f8b9ce72298df5d5dfa424ebc72a3c32b110d53755",
+    "bytes": 36501
+  },
+  {
+    "path": "docs/G02_M06_OPERATOR_INSPECTION_INDEPENDENT_REVIEW.md",
+    "sha256": "091376d810f19924d9745b55cda2603ce18b131fa66b3cc9ae107a9eea01c549",
+    "bytes": 14559
+  },
+  {
+    "path": "docs/G02_M06_OPERATOR_REVIEW_INDEPENDENT_R1.md",
+    "sha256": "adc9cc6adc4ffc29ee86eda6b087e33f5c4677083391ca70b514fc4118079def",
+    "bytes": 14449
+  },
+  {
+    "path": "docs/G02_M06_OPERATOR_REVIEW_REMEDIATION_R1.md",
+    "sha256": "b75eab45120d7700de7faf6463b952da0ac76b7a2f1fe523ff1bccce70fe135c",
+    "bytes": 18776
+  },
+  {
+    "path": "docs/G02_M06_REMEDIATION_REPORT.md",
+    "sha256": "afbcca3388eafed7eb0a43baabe8ffc8d76ad141e085623f370d512a9755ad7e",
+    "bytes": 4355
+  },
+  {
+    "path": "docs/G02_M06_REVIEW_REMEDIATION_R1.md",
+    "sha256": "1de7a344668c4ff731ec6b6a46f9f556ce086fd0ce929164807e06741e187102",
+    "bytes": 63552
+  },
+  {
+    "path": "docs/G02_M06_T1_ISOLATED_TARGET_ASSIGNMENT.md",
+    "sha256": "cadde332ef3a88a2d0b947c0027f2b42782654741828941487ebf07f5eb0ad6c",
+    "bytes": 3910
+  },
+  {
+    "path": "docs/G02_M06_T1_ISOLATED_TARGET_IMPLEMENTATION.md",
+    "sha256": "f1d927fb92c3c1a5d71e75f591b39e193634584fa92310016873ace36725f0db",
+    "bytes": 8542
+  },
+  {
+    "path": "docs/G02_M06_T1_R1_AUTH_POLICY_ASSIGNMENT.md",
+    "sha256": "46e882553328de751bb38148654e1766c66b9832663043354997da500a32c9b5",
+    "bytes": 4319
+  },
+  {
+    "path": "docs/G02_M06_T1_R1_SELF_REVIEW_AND_IMPLEMENTATION.md",
+    "sha256": "f293216195f2c618d2db4733fdd95bef2eb96f153dbfcc642c6c26634c08d7d5",
+    "bytes": 11539
+  },
+  {
+    "path": "docs/G02_M06_T1_R1_TLS_SECURITY_PROPOSAL.md",
+    "sha256": "944f00c27eb419b665a00bc72f499db19abd5b057a1d9aafab1388be76a14f3e",
+    "bytes": 4460
+  },
+  {
+    "path": "docs/G02_M06_TEST_COVERAGE_MATRIX.md",
+    "sha256": "cad9af612394b0909e54854bb78f7ffd5ab40901f3960d4647b52a467a060d43",
+    "bytes": 107463
+  },
+  {
+    "path": "docs/G02_ORIGINAL_MEMBER_TRANSACTION.sql",
+    "sha256": "81f574ea8d3608002f96f537f2bddaf7c707616a0ce322bf98f3009ad9dc84d9",
+    "bytes": 5662
+  },
+  {
+    "path": "docs/G02_OWNER_DECISION_PACKAGE.md",
+    "sha256": "634e5dca3122f8d515e547e5c8dcf7db983aff0b74b756e8619ffceaa300611a",
+    "bytes": 3908
+  },
+  {
+    "path": "docs/G02_PHASE_EXECUTION_REPORT.md",
+    "sha256": "b2d73b3c642b0d7dd7f8e53f4d7b24bde3ebc30aac1f581db41d195aac0cd4e8",
+    "bytes": 359438
+  },
+  {
+    "path": "docs/G02_RESTRICTED_WRITER_CONTRACT.md",
+    "sha256": "4f53b2ad0c3401a76843a1eb5c1bba2429c50c1f1bdb7f9a951b2a14736394de",
+    "bytes": 33139
+  },
+  {
+    "path": "docs/G02_RETENTION_COMPANIONS.sql",
+    "sha256": "685809c8fb8a1dc163f61f233f6cf2063a55b7587055c71e8fcae012d8678e6d",
+    "bytes": 11012
+  },
+  {
+    "path": "docs/G02_RETENTION_WRITER.sql",
+    "sha256": "01b897c913de2bd366d848072daab6bbe6693c4118ea9ce29cb43b7ba4cdd178",
+    "bytes": 87710
+  },
+  {
+    "path": "docs/G02_SCHEMA_AND_DATABASE_IMPLEMENTATION.md",
+    "sha256": "91967675ac5a88ac549565e81fcb3f339181398f688695c748c1997eab91ee5e",
+    "bytes": 87604
+  },
+  {
+    "path": "docs/G02_SCHEMA_DATABASE_INDEPENDENT_REVIEW.md",
+    "sha256": "63a66f674fd583a8c9109599871e9c096d6989ffc90e8ad2e832a87b4ae88b83",
+    "bytes": 46213
+  },
+  {
+    "path": "docs/G02_SEALED_MEMBERSHIP_CLOSURE.sql",
+    "sha256": "1653705fb7504705c7939aefebbab1f22c83da8df17e5cfbc7450eb391ca3b3b",
+    "bytes": 8673
+  },
+  {
+    "path": "docs/G02_SEC07_API_RUNTIME_GUARD_ASSIGNMENT.md",
+    "sha256": "74056cbdb2ea7866ad9c0ad04de3c1e424b7f060eadef83e499b9bb4aa0c9c8b",
+    "bytes": 3635
+  },
+  {
+    "path": "docs/G02_SEC07_API_RUNTIME_GUARD_SELF_REVIEW.md",
+    "sha256": "13df0b8cf45cefee0cc03295843e1ac5127349045711d0c686ee9d1699bb2585",
+    "bytes": 7782
+  },
+  {
+    "path": "docs/G02_SEC07_RUNTIME_R2_REMEDIATION.md",
+    "sha256": "854bac5e5d3b0a6e3f43c534fd2529cdb9bb9b90431a0feb2e1aa5640d8fc6aa",
+    "bytes": 10525
+  },
+  {
+    "path": "docs/G02_TEAM_COORDINATION.md",
+    "sha256": "23dc6998a6056179cb04237317bb58b254f95086d4e3032d1e6be09b6d13c761",
+    "bytes": 516004
+  },
+  {
+    "path": "docs/OWNED_RESERVATION_RECOVERY_CONTRACT.md",
+    "sha256": "3661be5df9c233171dc4ca26d9bfdde7c172cadc4b85e06994fa60d914b60244",
+    "bytes": 53762
+  },
+  {
+    "path": "docs/OWNED_RESERVATION_RECOVERY_CONTRACT_REVIEW.md",
+    "sha256": "da1441a24d1c3676ac6d7da24dc7e30a09d0ff5333be0f0e2c612220e5b10e1e",
+    "bytes": 24902
+  },
+  {
+    "path": "docs/OWNED_RESERVATION_RECOVERY_IMPLEMENTATION.md",
+    "sha256": "26a8d03cc6f50309b2116ac64fad8a68e031e5d9213686a3a1e5cb97a1add06b",
+    "bytes": 41691
+  },
+  {
+    "path": "docs/OWNED_RESERVATION_RECOVERY_INDEPENDENT_REVIEW.md",
+    "sha256": "b91f4d91408583cfa09d6ff089b70a950967b75495338e1071e46c8ed6565bc9",
+    "bytes": 40291
+  },
+  {
+    "path": "docs/PHASE2_HTTPS_VERIFICATION.md",
+    "sha256": "95be1c3d5dfd6b4d2b235e75a488ee76f48edecc6772616b991a914d7df6bba6",
+    "bytes": 3895
+  },
+  {
+    "path": "docs/PHASE5_ARITHMETIC_INDEPENDENT_VERIFICATION.md",
+    "sha256": "68ec42af3ede0c829990d681646cd29d1a21814bef78478d12cdfdf77a94cfe2",
+    "bytes": 56715
+  },
+  {
+    "path": "docs/PHASE5_COMPLETION_ASSIGNMENT_20261207.md",
+    "sha256": "3a0573e8db71f1f2a51812a77947698c6c03b948107b951414d0434e7a3919e5",
+    "bytes": 17147
+  },
+  {
+    "path": "docs/PHASE5_COMPLETION_EXECUTION_CHECKPOINT.md",
+    "sha256": "e5b2fab736999ab2ac3876afcde4e2c9d8adf607e24cb436d48d3e7e5ef1c75d",
+    "bytes": 167562
+  },
+  {
+    "path": "docs/PHASE5_CURRENT_DEPENDENCY_BLOCKERS_20261208.md",
+    "sha256": "f1936b47ea645c7fcce95e65dcf15efaeefb9453c89d71356c32d3088b09b13f",
+    "bytes": 25093
+  },
+  {
+    "path": "docs/PHASE5_EXACT_SETTLEMENT_CONTRACT.md",
+    "sha256": "a68c0753cdab7e2d821fd119b1938f2c791a4dfa1cd7ed397b5fe21c4487af6f",
+    "bytes": 25522
+  },
+  {
+    "path": "docs/PHASE5_EXACT_SETTLEMENT_REPLAY_REMEDIATION.md",
+    "sha256": "9974f7621e8a9835a54ec0eeba55d601cc3a89e20df2c3c327e6c82b523cf901",
+    "bytes": 26625
+  },
+  {
+    "path": "docs/PHASE5_FINAL_MASTER_AUTHORIZATION_20261208.md",
+    "sha256": "31ae218f7008406a28f261c97e31a2cfe0c3c57b2f8f3ba4a4eed6709dfc4299",
+    "bytes": 17048
+  },
+  {
+    "path": "docs/PHASE5_FINANCIAL_PRECISION_AUDIT.md",
+    "sha256": "03cc8cf8dd28041ba6a303770ff645826bf15343c35f8bea1fbd76d56322c4e6",
+    "bytes": 94358
+  },
+  {
+    "path": "docs/PHASE5_INDEPENDENT_TASK_AUDIT_20261207.md",
+    "sha256": "54072b52f0974df8a8e81446cc2ae8e855ac8ba59d6d268f6caa86f3c982a5b6",
+    "bytes": 18897
+  },
+  {
+    "path": "docs/PHASE5_LEDGER_ROLE_PROVISIONING.sql",
+    "sha256": "680a771fc96d6c596bbae05e8625b31db45513011de30a1ae4bc4ea9f4e58dc6",
+    "bytes": 17522
+  },
+  {
+    "path": "docs/PHASE5_M01_B_CONFORMANCE_GAP_AUDIT.md",
+    "sha256": "991503efd59154af67dbc9fb6da767f7dbd36dc5b68845ff798bfc649c9d93da",
+    "bytes": 9944
+  },
+  {
+    "path": "docs/PHASE5_M06_FULL_ACCEPTANCE_RECONCILIATION_20261209.md",
+    "sha256": "a2462b0e6ffe797a4a41ae16ef830bacad563f2fcadfd774745cc11a473c24c1",
+    "bytes": 17833
+  },
+  {
+    "path": "docs/PHASE5_MASTER_EXECUTION_A2_PASS_20261207.md",
+    "sha256": "f3c7a14048622b4faae7698c261c5612efab5357daae6661705eff837258147e",
+    "bytes": 29173
+  },
+  {
+    "path": "docs/PHASE5_MASTER_EXECUTION_A4_R1_20261208.md",
+    "sha256": "59b5333a42dfabcb16db63b97b17da8e93c52866770d59b6b58b860c870f3bef",
+    "bytes": 29763
+  },
+  {
+    "path": "docs/PHASE5_MASTER_EXECUTION_ASSIGNMENT_20261207.md",
+    "sha256": "78e6f7bff04de814c95c9835953ce310969fd7dfa8fe7032f1cc783aa206ea56",
+    "bytes": 32273
+  },
+  {
+    "path": "docs/PHASE5_NATIVE_RESUMPTION_20261207.md",
+    "sha256": "94e2038970d99ba8f5e921ad815092e69cc87d1b23d5c3db5430e56bca386141",
+    "bytes": 1894
+  },
+  {
+    "path": "docs/PHASE5_PAPER_LEDGER_MIGRATION.sql",
+    "sha256": "8804147a980b2ae8fb6d32e8b7006086cb08f96fca6511329acad5b4fbc6a3fa",
+    "bytes": 41151
+  },
+  {
+    "path": "docs/PHASE5_PAPER_LEDGER_SCHEMA_REVIEW.md",
+    "sha256": "132d738989ac4f84a9ed4fef3e1078ffd840a48a2c621b4c029ef5ff078e1898",
+    "bytes": 23922
+  },
+  {
+    "path": "docs/PHASE5_REMAINING_DEPENDENCY_GRAPH.json",
+    "sha256": "1e02eb36d195728430958c6b86dd052ec501c22b1f7b6793e8e34e1f6ceba670",
+    "bytes": 856893
+  },
+  {
+    "path": "docs/PHASE5_REMAINING_DEPENDENCY_GRAPH.md",
+    "sha256": "a444ba9db0b80f24fffbe3e292b7d84baa1187ba6bfc1ab5721bbda71fd71ed4",
+    "bytes": 47311
+  },
+  {
+    "path": "docs/PHASE5_REMAINING_WORK_ASSESSMENT.md",
+    "sha256": "903430cb6821ac191f9b2965d0184825491336d9d9c5af4986f88a1cae49093f",
+    "bytes": 49328
+  },
+  {
+    "path": "docs/PHASE5_REQUIREMENT_TRACEABILITY.json",
+    "sha256": "a8cf29bb19abde432303364f5e86c7f9781b73fa16efbd271c4045e800940f7a",
+    "bytes": 2812461
+  },
+  {
+    "path": "docs/PHASE5_REQUIREMENT_TRACEABILITY.md",
+    "sha256": "6f5de871eeb60e72d7dc2f2508e74a167566aeaaa6346909956d51f8366ad27d",
+    "bytes": 2559233
+  },
+  {
+    "path": "docs/PHASE5_SCOPE_RECONCILIATION.md",
+    "sha256": "9476b0115036655d0f45f615bfd877d7fafdddbc90778660c68c7981eb86952f",
+    "bytes": 48240
+  },
+  {
+    "path": "docs/PHASE5_STAGE1_EXACT_ARITHMETIC.md",
+    "sha256": "3eb361877dbd9ede2c52e7b76a9033ad2c4838b498089578f021942b9a78c7c6",
+    "bytes": 10775
+  },
+  {
+    "path": "docs/PHASE5_STAGE21_BENCHMARKS.csv",
+    "sha256": "e1093a73456a75245eaa3ab32db168212b19e9b32ac952177be3b38165ecf241",
+    "bytes": 1160
+  },
+  {
+    "path": "docs/PHASE5_STAGE21_BENCHMARK_SAMPLES.csv",
+    "sha256": "50dab3c7fd3b01a9b9cd7571b36ee62559a286ee650969ff382989864e27d4c7",
+    "bytes": 2511
+  },
+  {
+    "path": "docs/PHASE5_STAGE21_CAPACITY_REMEDIATION.md",
+    "sha256": "dfde9ae9e88343f384c8e208eeec336c0d5590613fbf2c265bcb2eea86fbe831",
+    "bytes": 17329
+  },
+  {
+    "path": "docs/PHASE5_STAGE21_FINAL_BENCHMARKS.csv",
+    "sha256": "b1f8d30beeb19050568da509c69cb7b707bfd1c52aeb7d5432f989ff0a7ff8fe",
+    "bytes": 1173
+  },
+  {
+    "path": "docs/PHASE5_STAGE21_FINAL_BENCHMARK_SAMPLES.csv",
+    "sha256": "da074d840856122f5257fe923f964117250697f25e4c7e59232f8d975b3cb7e6",
+    "bytes": 2537
+  },
+  {
+    "path": "docs/PHASE5_STAGE21_FINAL_INDEPENDENT_AUDIT.md",
+    "sha256": "37467bbc125f71a8738d77edbd06ec09dd390f4cc7feb4e4eb2b139b403ec760",
+    "bytes": 21115
+  },
+  {
+    "path": "docs/PHASE5_STAGE21_FINAL_ISOLATED_BENCHMARKS.csv",
+    "sha256": "180e680cec852e24c034dc1b00c499b8485dc53cb98ff6b9c3064e733f1a53cf",
+    "bytes": 1679
+  },
+  {
+    "path": "docs/PHASE5_STAGE21_FINAL_REMEDIATION.md",
+    "sha256": "46f1db345718e3e5217ecc9c2fb36480ecef1d712123223468a3a396eece03a2",
+    "bytes": 12267
+  },
+  {
+    "path": "docs/PHASE5_STAGE21_INDEPENDENT_AUDIT.md",
+    "sha256": "f9705b9d06a3bb1760c6e7e4511009c438fc3c90c006c27c22db1a836835a26d",
+    "bytes": 21740
+  },
+  {
+    "path": "docs/PHASE5_STAGE21_ISOLATED_BENCHMARKS.csv",
+    "sha256": "5f970fdd749af8102d3c079d0cf6ec179dbfebbb4fcd474ebee5f2c0acc30aa2",
+    "bytes": 1665
+  },
+  {
+    "path": "docs/PHASE5_STAGE2_BENCHMARKS.csv",
+    "sha256": "797d1923478a06071b0770b6f686804ce42047ce16ce9c4461a047ecd7b97238",
+    "bytes": 2758
+  },
+  {
+    "path": "docs/PHASE5_STAGE2_CAPACITY_SAFETY.md",
+    "sha256": "87fcda48c3a1ca66b2c96f2f74a83c45bf63c5bfaa50dbaffc4a32c7135a7f7b",
+    "bytes": 18619
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A1_INDEPENDENT_AUDIT.md",
+    "sha256": "26d074c79e636c92e2c49a265208bd88b5336558f1fdffcff53d23ec576b0b73",
+    "bytes": 28201
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A1_PROVIDER_REMEDIATION.md",
+    "sha256": "7c24a21dfb07afc3e26760aeefca119a0b535107cb6ad18fe501c0f3fc90d38b",
+    "bytes": 23248
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A21_ACCEPTANCE_REVIEW.md",
+    "sha256": "12b85a4ffcce7f6865525979c87fffde27d4c68737430eca7f34b21129a80307",
+    "bytes": 15227
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A21_AUD01_PARAMETER_REMEDIATION.md",
+    "sha256": "9994174b92725d21ec272618a88a50756b7ffae9bbcd26b6db1cb64c4271d411",
+    "bytes": 17190
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A21_CONCURRENCY_VALIDATION.md",
+    "sha256": "64390a44bb02f4776071c9993192f9944ce2528ff85d3f8e7420150e65d67f8b",
+    "bytes": 11795
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A21_FINAL_NATIVE_REVALIDATION.md",
+    "sha256": "29c1986ad832b1174215bc2ef9ed8aa85d773d7aa051c8fe9c97f46a53eb72df",
+    "bytes": 16913
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A21_FINAL_PROVIDER_ACCEPTANCE_PLAN.md",
+    "sha256": "77ee94c662cfd681a97815a4f91088365bbcad36f16f5730d982d3714ef82a44",
+    "bytes": 43247
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A21_FOLLOWUP_REMEDIATION.md",
+    "sha256": "05a936e279857a96fe2328ed1271d033158d9c87abc3cdbc11454c2c8d958b70",
+    "bytes": 14022
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A21_P3_LIFECYCLE_REMEDIATION.md",
+    "sha256": "52e758cf7f658e601dfcd88bf0c89db1694ce330ca6aa6d401838d5c73ae7224",
+    "bytes": 12079
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A21_POSTGRESQL_VALIDATION.md",
+    "sha256": "e09329888b4627a36d7f29ad08308b5689a1bcfe17d456dc772b795720c7cb25",
+    "bytes": 18245
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A21_POST_AUD01_NATIVE_REVALIDATION.md",
+    "sha256": "5a6161276e1b1e9f574c28a0cb4c73381b1f9d527d4af7e4bf0f971b79d734fe",
+    "bytes": 9431
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A21_PROVIDER_REMEDIATION.md",
+    "sha256": "d5e1260530e730f41aa078dd8d824bb0986518bf52c7f71a08e185d8d09e5fa0",
+    "bytes": 20504
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A21_TYPMOD_REMEDIATION.md",
+    "sha256": "d0ea4e8b54cb08f5f175f422074694e64d191f7a5cf8515240db45c7519f78da",
+    "bytes": 21754
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A2_INDEPENDENT_AUDIT.md",
+    "sha256": "d10951ae94fa9c9ba1f3171ed3ca151dae3b82809c18029cfd3810a10971a94f",
+    "bytes": 24644
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A2_PROVIDER_REMEDIATION.md",
+    "sha256": "5bb316f375f2fdfea359065eec7f06eeb646ba13d270273b16b5aa1632aa14f9",
+    "bytes": 20682
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A_EXACT_PROVIDER.md",
+    "sha256": "73f5d1c9031be7b893b698f6fbfa252615e91133f42fad3c05e8d8bd72408c47",
+    "bytes": 14028
+  },
+  {
+    "path": "docs/PHASE5_STAGE3A_INDEPENDENT_AUDIT.md",
+    "sha256": "5e5de8a9b87d53ccda2eb54156f5a6b148124e2f0c1c33a319f5cb6432fea20c",
+    "bytes": 26768
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_B1_ACCEPTANCE_REVIEW.md",
+    "sha256": "b21069c3d6732915b56150584e272a0d7a04408acc47a87cd08b94d036c2ebfb",
+    "bytes": 24727
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_B1_INDEPENDENT_REVIEW_HANDOFF.md",
+    "sha256": "11d84856effdf0fe47fe15cc30d0ed3bb0facb829356cb00515997bb777119f3",
+    "bytes": 26173
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_B1_REMEDIATION.md",
+    "sha256": "126f4c5273244b231da60ce6a31a1af348da9cccc3f3a47b86192e64a5256e1c",
+    "bytes": 19987
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_FIRST_SLICE_ASSIGNMENT.md",
+    "sha256": "859eeaf45440c1ebd1b436eef381144f700d5bf61258b0f4ba4e939f917870bf",
+    "bytes": 33665
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_FIRST_SLICE_IMPLEMENTATION.md",
+    "sha256": "23820990ff7a7c178b933cd6b265b605a85c09d1f5d2283682fd3d280175dc9c",
+    "bytes": 24274
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_FIRST_SLICE_INDEPENDENT_REVIEW.md",
+    "sha256": "6fcbd9680df16135641ec915750dfdc57c9280e0c4ee422165f1d0504c8db5ff",
+    "bytes": 14711
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_PROTECTED_DEPENDENCY_INDEPENDENT_REVIEW.md",
+    "sha256": "14475dba286f27c4cf3dbe8c7d0515099ce7fe2a21d03b88b1b8b34b3f99f2c2",
+    "bytes": 23058
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_PROTECTED_DEPENDENCY_RESOURCE_CONTRACT.md",
+    "sha256": "47d445b867e0f4bf2c85555183c79755ac3b8a0afbe32b89b7ca89d7b007cfff",
+    "bytes": 129416
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_PROTECTED_DEPENDENCY_RETENTION_IMPLEMENTATION.md",
+    "sha256": "d69e7e98a28aca833d27b72c07a72cdbce188bd998a9feaad2a8d950b49b4973",
+    "bytes": 54137
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_PROTECTED_DEPENDENCY_SELF_AUDIT.md",
+    "sha256": "997f532bb62b19297a1028573d017a0c3b38b425cc1ae5dd64c32df74e110c63",
+    "bytes": 71894
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_SUCCESSOR_PROFILE_IMPLEMENTATION.md",
+    "sha256": "5336b9e5fb7454bee3a70bfb1f281e9d651803b1eb2d5a7a68974f259225bc8d",
+    "bytes": 26173
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_SUCCESSOR_PROFILE_INDEPENDENT_REVIEW.md",
+    "sha256": "6203c5c01877d58e7184898b8044e8f52df2a529cacbee3746b82dc67774265d",
+    "bytes": 24896
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_WORK_BUDGET_BYPASS_REMEDIATION.md",
+    "sha256": "b73dc7663962dddb0fab487ad19f01d383fae8d99b07b85b1d78153615816485",
+    "bytes": 21681
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B1_WORK_BUDGET_INDEPENDENT_REVIEW.md",
+    "sha256": "5484230fefc14eeeb95f7f8e73426cf96157193f5620e64caab5e2cda52b19cd",
+    "bytes": 21623
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B2_ARCHITECTURE_DATABASE_SECURITY_HANDOFF.md",
+    "sha256": "7df62c33439551c6252bd808344c0afcaa206ca1300ca07c08b459724fca4965",
+    "bytes": 13365
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B2_ARCHITECTURE_DESIGN.md",
+    "sha256": "67e38b416be77afb4e1aab6213f183dd9c570548ce5cccf522455154ee87e434",
+    "bytes": 27326
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B2_DATABASE_DESIGN.md",
+    "sha256": "afa0e8a819b6c5344ee5714afed0187c8f53deebeb8e769b26f30437315f25dc",
+    "bytes": 76661
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B2_IMPLEMENTATION_HANDOFF.md",
+    "sha256": "a8a0b62266eb482e18b28790797c7f46f0ac3bb5c8af3e81e6f069bf6f855160",
+    "bytes": 59392
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B2_OPEN_DECISIONS_REGISTER.md",
+    "sha256": "61ec356a46d4513e4ed020dfa7c728c915c1ff8d90228bb9c72782aac84530af",
+    "bytes": 51227
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B2_REQUIREMENT_ACCEPTANCE_MATRIX.md",
+    "sha256": "fa5d3ae71225bdd53a6d09fc0af86c62d7156820ffcf9dc999ff0bb66b355c2b",
+    "bytes": 70278
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B2_SECURITY_DESIGN.md",
+    "sha256": "c82379f41e9a9865d50cad9bf2ac9c9767093900823ef47eb065b57060a276a9",
+    "bytes": 57063
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B_ARCHITECTURE_DRAFT.md",
+    "sha256": "b858c38b0d32ac4a90828bdf1d0e300e54bf0dce4e0fdfcd34a75550bb6414fd",
+    "bytes": 39239
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B_ARCHITECTURE_PROPOSAL.md",
+    "sha256": "561feaf89d94a84c61d1e0d6d37af486ffa614b3d0f56cca0dff455e85dfc3af",
+    "bytes": 125932
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B_DECISION_PACKAGE.md",
+    "sha256": "14c118e0e3847fe15ba80ac902cc1c8625d726ed3584a50c01d4e5929f072b9f",
+    "bytes": 74785
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B_DESIGN_PREPARATION.md",
+    "sha256": "26ada2e5ff1ea765c8b30f5dfb5a602f7b1cf3b6aedfb58fea6aad1cc876127e",
+    "bytes": 64460
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B_F1F2_INDEPENDENT_REVIEW.md",
+    "sha256": "068459d2f41472d484ff5b7eb18cef65a424f5b146ac41a5a0a8699109d7acd1",
+    "bytes": 13123
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B_F1F2_REMEDIATION.md",
+    "sha256": "099d1dded31765879dda5dda7d125c90760c9064e6484962ec432d1d8e4a32a1",
+    "bytes": 17685
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B_OFFLINE_CONTRACTS.md",
+    "sha256": "9736e8083dbde514da5994de5977d7d3a120fbadb36f88c7d88d8e2bee81202d",
+    "bytes": 16678
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B_OFFLINE_FINAL_ACCEPTANCE.md",
+    "sha256": "e39eaa65601813f4d65cd354c6a15994582ffc4dc9a36e502d8690062d3f76f0",
+    "bytes": 12478
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B_P2_INDEPENDENT_REVIEW.md",
+    "sha256": "90bde7dbb13797a620e2f1c97218b136b8b23cf4c3bcf31c9528771006caae61",
+    "bytes": 10018
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B_P2_REMEDIATION.md",
+    "sha256": "c2df4f69b730c2614a03576879e0931c5bf46404ae1ddeee0fb581266c68d4a6",
+    "bytes": 19005
+  },
+  {
+    "path": "docs/PHASE5_STAGE3B_PENDING_DECISIONS.md",
+    "sha256": "0329be335a7366db873b8ff4d8e10f879c71b2ddcebadae5ed487e8cc9ea89d8",
+    "bytes": 15586
+  },
+  {
+    "path": "docs/PHASE5_TEST_DATABASE_BOOTSTRAP.md",
+    "sha256": "5c48342ef1308574db36219202150810ed7e8a39325a2411f24f83b96e409b24",
+    "bytes": 32325
+  },
+  {
+    "path": "docs/PHASE5_TEST_DATABASE_PREFLIGHT.sql",
+    "sha256": "73846bf36f23bfd2b5c1d604f84c7fb4789a98d0b1b1272df3218e2f0a53e303",
+    "bytes": 8212
+  },
+  {
+    "path": "docs/PHASE5_TEST_PREREQUISITES.sql",
+    "sha256": "d1d4b83b9923a088b4681627db32069b875b1353375c3c7dfe2b57be94fec3cf",
+    "bytes": 24665
+  },
+  {
+    "path": "docs/PHASE5_TRANSACTION_ARCHITECTURE.md",
+    "sha256": "0317e4175b4b0f95671f3700c6ffd8dc5b4aa3b92c9a632d03d2fd333f2ec0a2",
+    "bytes": 56921
+  },
+  {
+    "path": "docs/POSTGRESQL_TEST_APPROVAL_REPORT.md",
+    "sha256": "6ec71d043f52529ffa1c5612038be3f4e984b086d425840fcb641c2578252967",
+    "bytes": 44627
+  },
+  {
+    "path": "docs/PRODUCT_REQUIREMENTS_ADDENDUM.md",
+    "sha256": "a1575ba97bbba25b43dc837ce3962e338dba04e64131d7ea907f365c04ecb6e4",
+    "bytes": 26319
+  },
+  {
+    "path": "docs/PROJECT_STATUS.md",
+    "sha256": "60eb5b5cbf33cb56b35891f1658cbf84b8f02c589ec55768fedc36f9a3f23168",
+    "bytes": 860269
+  },
+  {
+    "path": "docs/README.md",
+    "sha256": "7613d86959dc412a9c1586e1557241a2ce29cb2d715419ac44cbd4b7472806cd",
+    "bytes": 3426
+  },
+  {
+    "path": "docs/READ_ONLY_ACCOUNT_FOUNDATION_01.md",
+    "sha256": "bd3782a9578b413ee9c429cf91530469b4fd74a346af796f1e748d6b9be7ad27",
+    "bytes": 18911
+  },
+  {
+    "path": "docs/READ_ONLY_ACCOUNT_FOUNDATION_01_INDEPENDENT_REVIEW.md",
+    "sha256": "fc8cf8a170437707e315796fe2e493544f5c3362c20cc80369db40923de9d2e4",
+    "bytes": 29765
+  },
+  {
+    "path": "docs/READ_ONLY_ACCOUNT_FOUNDATION_01_REVIEW_PROVENANCE.md",
+    "sha256": "8e673afde1d90b2d0c6afcf9ba84152778bc90974afc789131a0864409a04232",
+    "bytes": 35416
+  },
+  {
+    "path": "docs/REPOSITORY_RECOVERY.md",
+    "sha256": "c2f1b5b4ca398bb3e20de34903d6c155b4f94888f47a2c206a3d5617db7d481f",
+    "bytes": 20281
+  },
+  {
+    "path": "docs/REPOSITORY_RECOVERY_INVENTORY.json",
+    "sha256": "e289e5a2ebece6858f731ff9beaf846a1d6b6b886ab544f053fd3310696a6ba9",
+    "bytes": 56792
+  },
+  {
+    "path": "docs/ROADMAP.md",
+    "sha256": "eb2940c8f9b28a738cae006a3ca479293cf9a378b05715a4c46f25f03de3883c",
+    "bytes": 765324
+  },
+  {
+    "path": "docs/SHARED_DEVELOPMENT_AGREEMENT_ARCHIVE.md",
+    "sha256": "b1fc4b2d04c1a498e05f6c653aeaa027d203b000a35b488a285491e255451163",
+    "bytes": 6027
+  },
+  {
+    "path": "docs/TEST_EXECUTION_REPORT.md",
+    "sha256": "344d7a0b93d41ffff6572f724fbcd53ce05f1a245fd538dad74f6d6f429c6814",
+    "bytes": 49172
+  },
+  {
+    "path": "docs/TRADECORE_ARCHITECTURE_REVIEW.md",
+    "sha256": "0f32a0d4a9fecb75ef30aa593c1b3e54a11390b61d57603c0a713dda5735069a",
+    "bytes": 11431
+  },
+  {
+    "path": "docs/TRADECORE_BASELINE_AUDIT.md",
+    "sha256": "57bab47f2ac72609adc1a4d7d47a55384023bc854fe3456f649fdce72a4b780a",
+    "bytes": 4013
+  },
+  {
+    "path": "docs/TRADECORE_CODE_GUIDE_EN.md",
+    "sha256": "b80d1c7790e833055a54131a4c330ad6373ad65828374683968ac9bd80ff974e",
+    "bytes": 103444
+  },
+  {
+    "path": "docs/TRADECORE_CONTINUATION_CHECKPOINT.md",
+    "sha256": "b8e848639251b5209c3fa3f7518c41cc5b27a1cad2eee1898a34779f48a5035b",
+    "bytes": 522382
+  },
+  {
+    "path": "docs/TRADECORE_DOCUMENTATION_AUDIT.md",
+    "sha256": "63c2a1426a8e0868709916ac8f9d6c503e7cf98c05d5619444e64c307c2fac37",
+    "bytes": 3470
+  },
+  {
+    "path": "docs/TRADECORE_DOCUMENTATION_COMPLETION_REPORT.md",
+    "sha256": "dc880d3b4ef6aecf27c3adef9be89a5b2095417da52896c16cb8d88db4557151",
+    "bytes": 2249
+  },
+  {
+    "path": "docs/TRADECORE_DOCUMENTATION_REVIEW_EN.md",
+    "sha256": "1ab7720b5020774086ecabf043a620ca55150d24e436536f0f5850d0e467ad39",
+    "bytes": 98829
+  },
+  {
+    "path": "docs/TRADECORE_EXECUTION_PHASES.md",
+    "sha256": "d68feb871404f6c4a5ffea02702fa3f6d991483d0e2891df512418fd67dd6ad6",
+    "bytes": 678777
+  },
+  {
+    "path": "docs/TRADECORE_MASTER_REQUIREMENTS.md",
+    "sha256": "0103152e5543c8c52e2a10a6021acfac7797964e6fae20d9238141b50d0f4045",
+    "bytes": 302489
+  },
+  {
+    "path": "docs/TRADECORE_MASTER_REQUIREMENTS_RECONCILIATION_REPORT.md",
+    "sha256": "35fa03f75a5892b00c1690e92015a70a89e778bc538b3c69a7bb49f52266a110",
+    "bytes": 26281
+  },
+  {
+    "path": "docs/TRADECORE_MASTER_SPECIFICATION_ARCHIVE.md",
+    "sha256": "3d122026a3ce1a9212f03b5e5c70ba0de87de48186aeddab1a80baa7c69485da",
+    "bytes": 20806
+  },
+  {
+    "path": "docs/TRADECORE_PROJECT_BRIEF_FOR_CHATGPT_EN.md",
+    "sha256": "2a39a4f655876156e65820e37a012f7c9952e7312572326c378afb97c24ba23f",
+    "bytes": 117559
+  },
+  {
+    "path": "docs/TRADECORE_PROJECT_BRIEF_FOR_CHATGPT_FA.md",
+    "sha256": "5a15f8e5873fe8f809adfdea62b1d8159ff41d3343af339ffc510a6a201c68f7",
+    "bytes": 64111
+  },
+  {
+    "path": "docs/TRADECORE_SECURITY_REVIEW.md",
+    "sha256": "f3c099c6282ebd0ff01cecc2d42168217246f81d207cc488e6a14c1c7190780d",
+    "bytes": 3550
+  },
+  {
+    "path": "docs/audits/2026-12-06/DELIVERY_RECONCILIATION.md",
+    "sha256": "c5973548059db18950a4aa5dc734bdc168e3247dd10004d3f89bcaa6b39e36f6",
+    "bytes": 7855
+  },
+  {
+    "path": "docs/audits/2026-12-06/README.md",
+    "sha256": "8e0ace2db58cfec9e5b1660dbbbb37bf46ddd1e15da20d5121ee53f1c487dfea",
+    "bytes": 3185
+  },
+  {
+    "path": "docs/audits/2026-12-06/validation-evidence.zip",
+    "sha256": "d18345a0c53a36ae2e4bfd7d06fd1e23b74d02521bb8dcc87d8a309e0e57ddea",
+    "bytes": 6664925
+  },
+  {
+    "path": "dotnet-tools.json",
+    "sha256": "9bde58e6dcbcdc1c6e69b8718e2f443c1fc94bd05e8dc78cd4f987ba0d69f6e4",
+    "bytes": 195
+  },
+  {
+    "path": "frontend/tradecore-web/.gitignore",
+    "sha256": "cfdbd5a321f3ba279e434c025fc9a44bf2d3bd3a1af5affb8429d79bd18af054",
+    "bytes": 521
+  },
+  {
+    "path": "frontend/tradecore-web/AGENTS.md",
+    "sha256": "d273860cb120cdc0c127d565b196d6846274ad3933d5848932659c2a0b193898",
+    "bytes": 688
+  },
+  {
+    "path": "frontend/tradecore-web/README.md",
+    "sha256": "3b3ed71ebf50e973209bc634f6849e8ecf235a6c0686c285e1f36af5caa1c2cc",
+    "bytes": 1486
+  },
+  {
+    "path": "frontend/tradecore-web/eslint.config.mjs",
+    "sha256": "275a07c13fc7c83a652efcfa9fb6a207c451a2f5088e6793415ce44281285720",
+    "bytes": 483
+  },
+  {
+    "path": "frontend/tradecore-web/messages/en-US.json",
+    "sha256": "26bc9922e1404d3b6358d38c5d2c90f45585d339e29d839bca259f8a654cb292",
+    "bytes": 480
+  },
+  {
+    "path": "frontend/tradecore-web/messages/fa-IR.json",
+    "sha256": "975a9f71e18b06b0db1bcad359896112d249405c530cd2db1e04d6b62c051496",
+    "bytes": 603
+  },
+  {
+    "path": "frontend/tradecore-web/next.config.ts",
+    "sha256": "8cce85dc7b6780b2de2fd8f278a9c5eb3a02dcaf8c42ef527c520df33e221581",
+    "bytes": 341
+  },
+  {
+    "path": "frontend/tradecore-web/package-lock.json",
+    "sha256": "8611656d32635281bc330665dfc903d26cf5fc8d0d6b6b2fc0d0de7c7be91223",
+    "bytes": 315346
+  },
+  {
+    "path": "frontend/tradecore-web/package.json",
+    "sha256": "5cb250a914d63ecf86b540392f10dc813710291ba496f6dcf0b01e308cefb6c5",
+    "bytes": 1089
+  },
+  {
+    "path": "frontend/tradecore-web/public/file.svg",
+    "sha256": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4",
+    "bytes": 391
+  },
+  {
+    "path": "frontend/tradecore-web/public/globe.svg",
+    "sha256": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf",
+    "bytes": 1035
+  },
+  {
+    "path": "frontend/tradecore-web/public/next.svg",
+    "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+    "bytes": 1375
+  },
+  {
+    "path": "frontend/tradecore-web/public/vercel.svg",
+    "sha256": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4",
+    "bytes": 128
+  },
+  {
+    "path": "frontend/tradecore-web/public/window.svg",
+    "sha256": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1",
+    "bytes": 385
+  },
+  {
+    "path": "frontend/tradecore-web/src/app/actions.ts",
+    "sha256": "dbf99eddb3303467429665fc1a08a3c372f27c25ee34367390294c463c023dba",
+    "bytes": 4630
+  },
+  {
+    "path": "frontend/tradecore-web/src/app/favicon.ico",
+    "sha256": "c28fdd2a4f31e2dc64f653962286da5c82a4cdfc518b242d32812c624e9a19a4",
+    "bytes": 15086
+  },
+  {
+    "path": "frontend/tradecore-web/src/app/globals.css",
+    "sha256": "94d307fb925a3264dd331975b5e17170b1d887f361669cf839bdf37cc7a40db8",
+    "bytes": 514
+  },
+  {
+    "path": "frontend/tradecore-web/src/app/layout.tsx",
+    "sha256": "3613eaf055f492545f9f17244065dbcd5093b980b82c6ef927e8bb8123b4d8bb",
+    "bytes": 497
+  },
+  {
+    "path": "frontend/tradecore-web/src/app/page.tsx",
+    "sha256": "e8f5f77d9a4d49aacf125c5dddfcd8ab82036ff90372aaa1d4c254744e492ef1",
+    "bytes": 2252
+  },
+  {
+    "path": "frontend/tradecore-web/src/i18n/request.ts",
+    "sha256": "5c5b5964b6175a797be14d77f61dbdaee79f6ad47ecfe93151601518c63c3ae1",
+    "bytes": 373
+  },
+  {
+    "path": "frontend/tradecore-web/tests/localization.test.mjs",
+    "sha256": "57186d33fa56c05e297400ea66222c7e814225c6774447c6a0c020dbf5458ee6",
+    "bytes": 684
+  },
+  {
+    "path": "frontend/tradecore-web/tsconfig.json",
+    "sha256": "dbacf04aa5f38c1ce4b0f030fbb84e5adff19306fb785b2e4aafef9c58705658",
+    "bytes": 704
+  },
+  {
+    "path": "global.json",
+    "sha256": "a6e0a63135252d027bd7e8b668e34a8d6f70546a0f9badd0e6d1bad6dca0cc7d",
+    "bytes": 101
+  },
+  {
+    "path": "scripts/Generate-G02Schema.py",
+    "sha256": "a5cc531d44668d6fa101ecc3bb23e4969a726e560560a3f8c9fff49a6ea0078c",
+    "bytes": 22437
+  },
+  {
+    "path": "scripts/Generate-PaperMigrationScripts.ps1",
+    "sha256": "4bef920652bbd40f685619b4a80d2ce6e87eefdbf18fe381396c3396be080644",
+    "bytes": 6823
+  },
+  {
+    "path": "scripts/Generate-RetentionCompanions.py",
+    "sha256": "4b1946407c05562a76c5a0048f0231c826cd02bc878efde354482d18c1c06d17",
+    "bytes": 5060
+  },
+  {
+    "path": "scripts/Invoke-PaperTestPreflight.ps1",
+    "sha256": "a896eb774e83d6b03dff6afb3cca21cf4b097c7042ce0e258406d64fe1eb35d6",
+    "bytes": 2269
+  },
+  {
+    "path": "src/TradeCore.Api/DatabaseHealthCheck.cs",
+    "sha256": "07042fdc2f7aab9f67a7249f858a3a48483445d5971844ae399c8a3c83ae588a",
+    "bytes": 868
+  },
+  {
+    "path": "src/TradeCore.Api/DecimalStringConverter.cs",
+    "sha256": "db694e3e1008c1e0051620136d39cc6ae617e00323cc83623930682b8960d66d",
+    "bytes": 1027
+  },
+  {
+    "path": "src/TradeCore.Api/IdentityEndpoints.cs",
+    "sha256": "bc0fa0f3bb7ce676007818299b495ba8328c05c5e797ea2467b52f507205b4c7",
+    "bytes": 9420
+  },
+  {
+    "path": "src/TradeCore.Api/Messages.cs",
+    "sha256": "20c62480496c1161147a5f91d4f517ba6ae6e075cf2136c510a7add84b3cbdc2",
+    "bytes": 60
+  },
+  {
+    "path": "src/TradeCore.Api/Messages.fa-IR.resx",
+    "sha256": "85294e1ba363df934dffba4551c0fc9aa6680c0916d8ff3264fb042a67f5a196",
+    "bytes": 8501
+  },
+  {
+    "path": "src/TradeCore.Api/Messages.resx",
+    "sha256": "88a7ee46fcb5dc47e13a513cef7b4eb9a3b715d451e0c1d5b6bcaba6ed599fb9",
+    "bytes": 7161
+  },
+  {
+    "path": "src/TradeCore.Api/MessagingRegistration.cs",
+    "sha256": "4bbf8b3762328fbb28d5b33161fdfde0eca515eebd8449309a9a7f6ae694b7ac",
+    "bytes": 1021
+  },
+  {
+    "path": "src/TradeCore.Api/NotificationEndpoints.cs",
+    "sha256": "7e499779669d39439a016ea994f7764d3292600ae3e50e7adbbc0b66ddf7bf06",
+    "bytes": 4027
+  },
+  {
+    "path": "src/TradeCore.Api/NotificationWorker.cs",
+    "sha256": "e6ea9287679d7da2757e39185feb5765127a97b1889bef4c1692ab4cec1a2443",
+    "bytes": 948
+  },
+  {
+    "path": "src/TradeCore.Api/Program.cs",
+    "sha256": "21758fc449adff108c0aed3b7f97dde38327f21d2334a537665656f0d252a357",
+    "bytes": 6525
+  },
+  {
+    "path": "src/TradeCore.Api/Properties/launchSettings.json",
+    "sha256": "dff9365601db6744a46618698ba0e46d08d1e7b202f7673bcebe63bda8f43319",
+    "bytes": 969
+  },
+  {
+    "path": "src/TradeCore.Api/RiskEndpoints.cs",
+    "sha256": "e4ce1219e2322836271ef6217244d34065aaeb4a13e3fa49290337188c71544a",
+    "bytes": 16084
+  },
+  {
+    "path": "src/TradeCore.Api/TradeCore.Api.csproj",
+    "sha256": "63065702052a22434a72d96d68d12c3bd293230f4bebbcb50f98bc4f7e2f8254",
+    "bytes": 876
+  },
+  {
+    "path": "src/TradeCore.Api/TradeCore.Api.csproj.user",
+    "sha256": "2a91ccdc378831f0eb0b3834687cd16bdad07b9d07f7818f67b5f752ef519713",
+    "bytes": 396
+  },
+  {
+    "path": "src/TradeCore.Api/TradeCore.Api.http",
+    "sha256": "19efe43b21c9aec15d0828051af4f9ac8e13248b1baa448f4eb0ea0d53c559ae",
+    "bytes": 139
+  },
+  {
+    "path": "src/TradeCore.Api/appsettings.Development.json",
+    "sha256": "73f95f9e0ceb205fc1c4dc50c07697fcfa29d7087868c2aef1d504cb38c771ec",
+    "bytes": 127
+  },
+  {
+    "path": "src/TradeCore.Api/appsettings.Example.json",
+    "sha256": "4bd47254e0fb68d814383e5174c109c6201e1b42c10c4548b622ce637b3473dd",
+    "bytes": 599
+  },
+  {
+    "path": "src/TradeCore.Api/appsettings.json",
+    "sha256": "200332b434757a0054a3d356c91cde01f2c48712be8aa2bcb0f3e973619f06e3",
+    "bytes": 151
+  },
+  {
+    "path": "src/TradeCore.Application/Accounts/AccountReconciliation.cs",
+    "sha256": "f9aed7d96d16527997f4ebecfae1b2bc05579924cbb2782ab4e5b244fa41acec",
+    "bytes": 5802
+  },
+  {
+    "path": "src/TradeCore.Application/Accounts/AccountSnapshotValidator.cs",
+    "sha256": "ed7b076da8d5a2e8aedd09637d62cd6e8bacbb0b6d28bf48be7bbe2710988201",
+    "bytes": 7960
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/CanonicalNumbers.cs",
+    "sha256": "262857d96c0a0c2e6a18abf90b97e584fe781a0f3691b99cc236369b28a78305",
+    "bytes": 7561
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Capacity/BoundedArithmetic.cs",
+    "sha256": "f5545d55791b138c6d1c27e98ad332cfea65e82d8e0b37e746e6e0772cd3e84e",
+    "bytes": 11620
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Capacity/BoundedCanonical.cs",
+    "sha256": "32d0e9ef5ddaa67fe27983bd9ec893725ce8768884fd0cd281855d05083a471f",
+    "bytes": 6730
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Capacity/CapacityCertificate.cs",
+    "sha256": "793b13a0b10b042f1db449c5b1500596851828a5a10bec529fe41d11468e1d16",
+    "bytes": 13863
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Capacity/CapacityOperationBudget.cs",
+    "sha256": "b1cd6f79afc0e057ce9049ce95a9dd8d9c63fb45e07ef80f962325685d209b00",
+    "bytes": 3685
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Capacity/CapacityProfile.cs",
+    "sha256": "2b9981a14e30475ad7d0f99c5f8aa9a1a04792259d8e16ef818eb4964a4fe705",
+    "bytes": 7648
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Capacity/CloseReservation.cs",
+    "sha256": "7380876c7fa76efd73f7a2c27bdc0c55145662989ba35756f6d28857dcb988b9",
+    "bytes": 11172
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Capacity/ReservationJournal.cs",
+    "sha256": "2d8c0b134f72e0cc1c2be989e8622ba1be11c1021440ffe5bac7fe7952e62c94",
+    "bytes": 21117
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Capacity/ResourceProof.cs",
+    "sha256": "3c3ece8965d10afc69230396cba4024c75569e359d087968906d5b366fe7c876",
+    "bytes": 4595
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Encoding/WriterEnvelope.cs",
+    "sha256": "087644b77f64d435daa5afa35963811d27dde2af03a9ba53c24a302cf43c72b8",
+    "bytes": 2972
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Encoding/WriterEnvelopeCodec.cs",
+    "sha256": "514a60bece4230e981959bad08508626682f5dcced036b32a60c6739fa2914ff",
+    "bytes": 16502
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/ExactInteger.cs",
+    "sha256": "c65c5949f7b0f96002c662906257aa103b7e3c2389f74fe97c93d1de2183a941",
+    "bytes": 3149
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/ExactJson.cs",
+    "sha256": "b497414a696904b256762832a765540bbcb862a1c360e3bfb4811845adbcdc4c",
+    "bytes": 4722
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/FinancialPrimitives.cs",
+    "sha256": "bdfbb77c885383f2ab640262bf0416c3ea7fee2c43fa6597699265f5c8b61697",
+    "bytes": 7533
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Rational.cs",
+    "sha256": "801105ab42803a66b64b5ea4a53babd1c5af2b680c5c2330fff69eaa05024dc7",
+    "bytes": 5325
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Reservations/BoundedOwnedRecoveryOracle.cs",
+    "sha256": "6ebcfc8d5d5e83b770ae208da26a76fdf24d9eceeac1d700327c0eea8199cb84",
+    "bytes": 6035
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Reservations/EntryCancellationConformance.cs",
+    "sha256": "ab7cd30012fb3a4b678413ecb58aa63afaaeac2f826ed78681d94d515181bbd5",
+    "bytes": 21845
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Reservations/EntryEligibility.cs",
+    "sha256": "e207e0c57bb7df2057b5c7d08d8139e982da12d6b8cf11c5c2857acade0096e5",
+    "bytes": 4410
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Reservations/EntryProfileHistoryConformance.cs",
+    "sha256": "c4ad07786c92185417fdca4e4fc72c428413ff2991decc97cdc979976c2c9513",
+    "bytes": 2262
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Reservations/OwnedRecoveryBudget.cs",
+    "sha256": "9484b9e03d1700798cd20c1540308f0e6d73c76f0afb8c0415bf348c964de3f2",
+    "bytes": 5459
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Reservations/OwnedRecoveryFields.cs",
+    "sha256": "6dd52791e83f48b96135966837743f251edc643c317f66c6254b97f77b1fe9d7",
+    "bytes": 7994
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Reservations/OwnedReservationRecovery.cs",
+    "sha256": "4d54d5effc560739c3ca3411d8d46ca1c19fb5cca8d5c35aa21c4c4abe1cdfef",
+    "bytes": 12892
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Reservations/ProtectedDependencyPersistenceCodec.cs",
+    "sha256": "cb5f191c5b997e94fda9cc05e88fb220cc70cfa4d37529ee8476ee40a21d3c8a",
+    "bytes": 5717
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Reservations/ProtectedDependencyRetention.cs",
+    "sha256": "34a84ad8035392d619d78a7ecece4342851611d004526751609a112a5824f04e",
+    "bytes": 35743
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Reservations/ReservationParticipation.cs",
+    "sha256": "222a20d4b6261ddd4d1e8e70b632a25ca364235b286393f5671279025684ec70",
+    "bytes": 15628
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Settlement/ExactSettlementContracts.cs",
+    "sha256": "8bbe17c928df0659ac93c0222f0753471006e555eb4ab0ed7237a8eb2c189bb1",
+    "bytes": 5595
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Settlement/ExactSettlementPlanner.cs",
+    "sha256": "3be28108c709121e4ed7a14f01342f71d9e8260ccfe7245d26e92d41558f394c",
+    "bytes": 16590
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Settlement/SettlementReplay.cs",
+    "sha256": "e7ba716afefb42684958d8d0fae3a6a76c65d8b44b2ee4cd5342b1fce4fb6ad1",
+    "bytes": 8158
+  },
+  {
+    "path": "src/TradeCore.Application/FinancialArithmetic/Units.cs",
+    "sha256": "f51cd5f4e6bfb4c0a3dfc2911483411ba4f3e3804f66ccc63fcf916d81512425",
+    "bytes": 3533
+  },
+  {
+    "path": "src/TradeCore.Application/Paper/PaperDecimal.cs",
+    "sha256": "82e6c5d64922b0f8da710ce3c2346633b5fd74edf2317a0b193576b46d70d66a",
+    "bytes": 544
+  },
+  {
+    "path": "src/TradeCore.Application/Paper/PaperTransaction.cs",
+    "sha256": "9efb74181eedfbaf6a7ee2142a36c9fd07b713a8f17adfd760ff8eae613ab4fc",
+    "bytes": 10268
+  },
+  {
+    "path": "src/TradeCore.Application/Precision/DecimalPrecision.cs",
+    "sha256": "3ff8ec69fa9b0fa29395ebe00423511c2cae008d37a0d3b50fd0f2f06dc82ead",
+    "bytes": 4249
+  },
+  {
+    "path": "src/TradeCore.Application/Risk/PositionActionCoordinator.cs",
+    "sha256": "5dd83d898e355689f1ab310ad8a217ad177b980e3b3003256a0a8028954a10d5",
+    "bytes": 2950
+  },
+  {
+    "path": "src/TradeCore.Application/Risk/PositionActions.cs",
+    "sha256": "6e8c6661da0d85ec5273eea33824744b68aa74cabc773916ef9497d1145bb6d4",
+    "bytes": 9668
+  },
+  {
+    "path": "src/TradeCore.Application/Risk/RiskCalculator.cs",
+    "sha256": "383b52014444a2a3cd082da5b1c459423398b0adde384e64c7fba02fefdc4b52",
+    "bytes": 11583
+  },
+  {
+    "path": "src/TradeCore.Application/Risk/RiskModels.cs",
+    "sha256": "7de66b5216a7ebc4f9dd84926400f5a34cb61475be6acb1623960bab22c81a36",
+    "bytes": 3450
+  },
+  {
+    "path": "src/TradeCore.Application/TradeCore.Application.csproj",
+    "sha256": "253b099ee2685a3bf812a35d4ff8b9d7d3f03217247218ddf913f4b2c323350d",
+    "bytes": 442
+  },
+  {
+    "path": "src/TradeCore.DbMigrator/DevelopmentAdministration.cs",
+    "sha256": "6c9c62d3cd26543b74f8e0d2da663726f4bd2bea40784a96488f25ec2ce34131",
+    "bytes": 11248
+  },
+  {
+    "path": "src/TradeCore.DbMigrator/FinancialServiceProvisioning.cs",
+    "sha256": "0cf57ff113372b8c3116c31d2da00f2866a355986ff7c67d4fa21cdce27b65d0",
+    "bytes": 12223
+  },
+  {
+    "path": "src/TradeCore.DbMigrator/G02MigrationExecution.cs",
+    "sha256": "9866c8dd82bee0455cd0beb3cb7a380bd87b86b25ca865238605830c563691ef",
+    "bytes": 5771
+  },
+  {
+    "path": "src/TradeCore.DbMigrator/G02SchemaReadiness.cs",
+    "sha256": "f2b938e3d209793879907591a95634fef7075621bc3990bb29233c9f2bcb3043",
+    "bytes": 4006
+  },
+  {
+    "path": "src/TradeCore.DbMigrator/G02TransactionalMigration.cs",
+    "sha256": "57edbec5f78db4c2912cd9bf6b92febb08b9d1d98165b9bba0199029fd8a8f07",
+    "bytes": 11858
+  },
+  {
+    "path": "src/TradeCore.DbMigrator/LedgerRoleReview.cs",
+    "sha256": "63e15ccb13560cd9058e535d54171a6a7749fd5f0cb2c2eb74b60c388e16093a",
+    "bytes": 19499
+  },
+  {
+    "path": "src/TradeCore.DbMigrator/Preflight.cs",
+    "sha256": "4625a62219dc6184c09d74530bb95d2d14d76cf8d73a4354d5754001dcfe165a",
+    "bytes": 19763
+  },
+  {
+    "path": "src/TradeCore.DbMigrator/PreflightDiagnostics.cs",
+    "sha256": "5faa1bd1ef047fb4070d962b3c881e53b470eecad2f0260614835d687955417c",
+    "bytes": 3451
+  },
+  {
+    "path": "src/TradeCore.DbMigrator/PrerequisiteMigration.cs",
+    "sha256": "23163d2a618136def7297839e1d637fef026a8985d9e3fea7879a819a200a56f",
+    "bytes": 7192
+  },
+  {
+    "path": "src/TradeCore.DbMigrator/Program.cs",
+    "sha256": "77ee8f30fcdb4a872f6c9aa3147c56778cd5c7118f87ae4f3ba069903cc4693a",
+    "bytes": 3902
+  },
+  {
+    "path": "src/TradeCore.DbMigrator/TradeCore.DbMigrator.csproj",
+    "sha256": "d8ec004b3b059ef4962c52a69de51b3e4f27849ac4d9686187c4234371142a29",
+    "bytes": 495
+  },
+  {
+    "path": "src/TradeCore.Domain/Entities.cs",
+    "sha256": "38ccb4323bd7331d456166f3f0214211a942e2dec179f827023cf439435d5412",
+    "bytes": 6293
+  },
+  {
+    "path": "src/TradeCore.Domain/NotificationDelivery.cs",
+    "sha256": "a17c5734be80cdc721ffbd7bed7ef82c09142e8ea22ed46df56beec8f3d9c1fc",
+    "bytes": 950
+  },
+  {
+    "path": "src/TradeCore.Domain/PaperLedger.cs",
+    "sha256": "9e027d8c72b9b98c9c14964ca74c442a54865b75adcf55b3a9502780954eb023",
+    "bytes": 5109
+  },
+  {
+    "path": "src/TradeCore.Domain/RiskDecisionRecord.cs",
+    "sha256": "849a2d989141a07386524bae300ef808785a67d9c1589a13b6005524e48bf64e",
+    "bytes": 310
+  },
+  {
+    "path": "src/TradeCore.Domain/TradeCore.Domain.csproj",
+    "sha256": "61e3f2d043e37f0db4be1d8083dd31bebbfbb8fde2cf027327db2556c16bc385",
+    "bytes": 219
+  },
+  {
+    "path": "src/TradeCore.Exchange.Abstractions/AccountSnapshot.cs",
+    "sha256": "cf06008abe6f7c4cf830bafcf438482a15fa11a0da057ebbcab8ee96d89f4cb4",
+    "bytes": 3630
+  },
+  {
+    "path": "src/TradeCore.Exchange.Abstractions/ExchangeContracts.cs",
+    "sha256": "ba943859428b59479853c3d0ab35fba353720b7953357e86cccaff1806392af7",
+    "bytes": 4725
+  },
+  {
+    "path": "src/TradeCore.Exchange.Abstractions/TradeCore.Exchange.Abstractions.csproj",
+    "sha256": "61e3f2d043e37f0db4be1d8083dd31bebbfbb8fde2cf027327db2556c16bc385",
+    "bytes": 219
+  },
+  {
+    "path": "src/TradeCore.Exchange.Paper/PaperExactDecimal.cs",
+    "sha256": "1dd51bb587a25f2572e612038d015b53128d2b8cfb328359ca93bde388aa025a",
+    "bytes": 1540
+  },
+  {
+    "path": "src/TradeCore.Exchange.Paper/PaperInstrumentPrecision.cs",
+    "sha256": "0b66de981adb37a90bbce315c88bca5b63d8c3e03781730adc3545e3bcc1641e",
+    "bytes": 2669
+  },
+  {
+    "path": "src/TradeCore.Exchange.Paper/PaperMarketSimulator.cs",
+    "sha256": "8201826423c3f48d79ecbc1cb1d2294c2f0505ac5551fc2d741d6026c0705ed9",
+    "bytes": 2635
+  },
+  {
+    "path": "src/TradeCore.Exchange.Paper/PaperOrderStateMachine.cs",
+    "sha256": "4d62282d2e00d03b4e34c792496f6dca6282979cb63ccc4b35735da3bbf340fc",
+    "bytes": 707
+  },
+  {
+    "path": "src/TradeCore.Exchange.Paper/TradeCore.Exchange.Paper.csproj",
+    "sha256": "22bad69d30dd817b2f762c190217863a9bf3d6587654549a11f65df1af4efd81",
+    "bytes": 458
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Messaging/Notifications.cs",
+    "sha256": "e4211a634aa20149126833e67e1323f5f8c6693a5672e5ff4703f9012471e727",
+    "bytes": 7505
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ApiRuntimeConnectionGuard.cs",
+    "sha256": "5bf7d8a5c914bfbc092f974df496d0925fd6a2863b8cd93256a00c8c05df2cea",
+    "bytes": 7361
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ExactNumerics/ExactFinancialDbContext.cs",
+    "sha256": "8308d2d2b44f3116b45b0e6ee8cde4ed81debb3bffdc9c8edbfbf5c31687f699",
+    "bytes": 2618
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ExactNumerics/ExactFinancialMappings.cs",
+    "sha256": "42b514da238b3ade30e7f8bc9703ced3a28cb81809dd2b2b75ab8b736e5092cf",
+    "bytes": 5266
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ExactNumerics/ExactNumericArrays.cs",
+    "sha256": "ef2322da28a9e2098681e5daac08004211e0b9c2fb52460ffbe5f800915ef9ec",
+    "bytes": 6810
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ExactNumerics/ExactNumericPolicy.cs",
+    "sha256": "53f16d9bda1e4118088e7d2d2311aa52205356771745d19fea4bbdb8212738ae",
+    "bytes": 7955
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ExactNumerics/ExactProviderCommandInterceptor.cs",
+    "sha256": "79e2f644062f3bde1a23e641ef571321171f4635bfe61a3df77a378a7f7faa2a",
+    "bytes": 10645
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ExactNumerics/ExactProviderCosts.cs",
+    "sha256": "488c54baf4d0ccef36ef3424e35e52cc3b8febc7771746e64d34cc85338f350c",
+    "bytes": 2221
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ExactNumerics/ExactProviderDataReader.cs",
+    "sha256": "638bbac7cd6dd978bf5fff75b97af9c3e6eee1fa61b694ae7e4cbf0e834bbb77",
+    "bytes": 7514
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ExactNumerics/ExactProviderEncoding.cs",
+    "sha256": "42c5e9c10ea273a26334126693bc045caafa6a51b185ca451c058faee4c860a7",
+    "bytes": 5188
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ExactNumerics/ExactProviderJson.cs",
+    "sha256": "b0b9647bf8c0321455173b5056b93490db0f1164fbbd544b2ec1f1d6d6bbab89",
+    "bytes": 6143
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ExactNumerics/ExactProviderOperation.cs",
+    "sha256": "c1c8a925aff91e13cc42109f8ff88a2c4ec16937d726d52a062757fc52b9785e",
+    "bytes": 4859
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ExactNumerics/ExactQuerySqlGeneratorFactory.cs",
+    "sha256": "7232cde6e36b21cc2ace8d7926b36c0e8f104c6880ee506d595c34e1ea20e595",
+    "bytes": 2380
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ExactNumerics/ExactSqlVisitorFactory.cs",
+    "sha256": "f22fec692754eed79570682452fff990a8175945894f5445021a69a19cce4983",
+    "bytes": 4274
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ExactNumerics/ExactTypeMappingSource.cs",
+    "sha256": "05518afb9f6831bad89dc597248251691c26e21a7e1466baac39aa8122ef7534",
+    "bytes": 9341
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/FinancialPrecisionGuard.cs",
+    "sha256": "7edb74880cd73403ea441ca81a0730ea19994716abb2ffd18044d45188a1a591",
+    "bytes": 1668
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02CurrentOriginalProofMigrationSql.cs",
+    "sha256": "49924b71c7867265e8df257fe4d0df11c210e26a0bb6bd56e24c19f4bc09cadf",
+    "bytes": 7997
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02FinancialDbContext.cs",
+    "sha256": "fbd96327db95429a86ded01485bce5d7665435f80aaeffe0dc47a5dd71a677ac",
+    "bytes": 7076
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02FoundationSql.cs",
+    "sha256": "fd542e56d62382b55e2c3ee76258a3c3237360d165f7592272dfc23ca76be991",
+    "bytes": 10855
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02IsolatedRetentionDispatchSql.cs",
+    "sha256": "76e64d87f2ded86cb1b232e1f3d9a8ad0d9da77fcb233e1ae68f9a2b6d9a58d1",
+    "bytes": 3013
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02MemberTransactionSql.cs",
+    "sha256": "3952b511dd2e75284ef16e7833af71117ae11eb189753bcd05994c74a2b7fbae",
+    "bytes": 5291
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdminApplicationAuthoritySql.cs",
+    "sha256": "76dad2ece9ede08ee68fc1b47cd89fee5d21e5bbca1630ede7680519630ddb18",
+    "bytes": 5689
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdminApplicationSql.cs",
+    "sha256": "874cbe8d3d914c56684d60f74ee4f709d3c070bf5d9fd458f3ec61d70fdfcec3",
+    "bytes": 13874
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdminDeferredGuardSql.cs",
+    "sha256": "fa46c2239ea510ebda9e1e94474d8b0894639d390748c938bcae7c9e902bf9e6",
+    "bytes": 23006
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdminObserverSql.cs",
+    "sha256": "c71195c954ef83e002cac7acf961e45566ff3e0c564fd4ce9c7de0c3d01946cf",
+    "bytes": 9466
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdminSqlSyntaxRemediation.cs",
+    "sha256": "0b075e30289e286c11cd3074ea6100a330b8cdc5cbe51372b5faa12bdc2a1de0",
+    "bytes": 1306
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdministrationSql.cs",
+    "sha256": "0fc855ee62248fcb1fdb45507de00f5734d048a13beddc9ed7c1d5c301fea123",
+    "bytes": 16655
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionAttemptGuardSql.cs",
+    "sha256": "e79eacaf3b3def24d8c0c7392abf9f898721411c6d44b236c7a3bef1f5a2440d",
+    "bytes": 12943
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionAttemptSql.cs",
+    "sha256": "e2f8df8fcc3894f0501db1e996e17d0cf866a9d0fac83828ae300970f04cd292",
+    "bytes": 7903
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionBinarySql.cs",
+    "sha256": "ada9c8fbef0b23ac18f79df9e12b07ad7ae2403325c5b4871c5872c6cef50f7b",
+    "bytes": 19547
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionCompanionSql.cs",
+    "sha256": "edc757532936d413ccc30cffcc106185e931157f922685d809ba3e0903397523",
+    "bytes": 3462
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionEnvelopeSql.cs",
+    "sha256": "a0d42d9fc78e01ab1dd3def1f30bd8e46ced2e9725a1db82ae988daca7321789",
+    "bytes": 8129
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionOperatorAuthoritySql.cs",
+    "sha256": "32146803cd87325cb1a3cc7a0663f71fb017cb939105cfd9e121b6e467cad8e4",
+    "bytes": 3146
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionOriginalProofSql.cs",
+    "sha256": "3a227fd3dc7090dc72c703e9bcb8f8ad9d655eb9bb2d0c2d2a666ecc83c54221",
+    "bytes": 3327
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionOutcomeSql.cs",
+    "sha256": "0735e34dc61a5f678ba9ba015cffea01fb4b37ab71e90e5849b6a23e739e3c5f",
+    "bytes": 13841
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionStageSql.cs",
+    "sha256": "71369531c70dc60c60cc5e17b3bfe6a5940285a0e9022fc7f830472020071b19",
+    "bytes": 21487
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02RetentionWriterSql.cs",
+    "sha256": "b756852dcb355ad2d3ec15b75aa065d800e1c5f4ef67e3de2bc132ea35f9dad1",
+    "bytes": 45604
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02SchemaCatalog.json",
+    "sha256": "ae8f16a39fac443f92acb47b39486027b136845da4ea0dca00275596521af289",
+    "bytes": 82578
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/G02SealedMembershipSql.cs",
+    "sha256": "b290e34121d65b9dbebb508bdb7ac0e092aeaeb604eb60cc543f41f064ff04b0",
+    "bytes": 7983
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs",
+    "sha256": "c2acba36b6c534d7ec5c0a92d6469953d71e1cca95032dfa84647b5b0fc60e6b",
+    "bytes": 7119
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestTargetData.cs",
+    "sha256": "510188647b1527557fc2edd384446098cd6c4ebe254fe5a870e14f7e9810921d",
+    "bytes": 8126
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAdminApplication.cs",
+    "sha256": "b2222475bd19d6bd92165fc2a43f8052248d1f19e9c69699830dcb8cb26b1a53",
+    "bytes": 10420
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+    "sha256": "c6b4632050eb5c9621b5edde3b96e0a800641bc35aaeb0f1d5c4e62bf3a1aa4a",
+    "bytes": 14575
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOriginalProof.cs",
+    "sha256": "8cf46aa28c660c88ca99c541f726c0f1ddcd6863a363061dc11a26e2e778cde1",
+    "bytes": 7885
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+    "sha256": "d8938025035a33554d78eba3557f46e20b2640923fc8455c90308431e64210cf",
+    "bytes": 10090
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261203233133_G02FinancialFoundation.Designer.cs",
+    "sha256": "84f0da6eee3058b9a8f9a4bab6bafe6839bc505d53954f95fbe97621cab4b708",
+    "bytes": 177363
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261203233133_G02FinancialFoundation.cs",
+    "sha256": "5190da1e364d410b6d1a20bf853ec3695810db7fb5d355de9cf57c1996ca58a0",
+    "bytes": 179250
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261203235806_G02SealedMembershipClosure.Designer.cs",
+    "sha256": "a248e0e000e656234386d87cd9e65c83be3ff40eedcc83cb16a3d6ebc22e8a45",
+    "bytes": 178196
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261203235806_G02SealedMembershipClosure.cs",
+    "sha256": "d926f775d266ec6e81db87deec171ced71cf24434cabc5e92dc1246b47c0ce51",
+    "bytes": 2173
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261204004832_G02OriginalMemberTransaction.Designer.cs",
+    "sha256": "1fb3107f42d73bfd37d12b26651a5ac8d99258b7d04967ca508c6c4ef6034029",
+    "bytes": 178200
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261204004832_G02OriginalMemberTransaction.cs",
+    "sha256": "65ced60c31aa07c0b99951d0a91178069023d14589230b28a1ca98967bd5f0f3",
+    "bytes": 665
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261204015950_G02RetentionCompanions.Designer.cs",
+    "sha256": "7cb643173a53c22f3bd195ac902935358177aed76ef66e6d9c3aa184586864df",
+    "bytes": 190345
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261204015950_G02RetentionCompanions.cs",
+    "sha256": "2db9dc355d9263a09aab0f40074ff1d50958404be63f19473f86b0bcdf2a4ccb",
+    "bytes": 12834
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261204195500_G02RetentionWriter.Designer.cs",
+    "sha256": "be6dcdb07c6a3d132c6b485f877a9eb32343667a8d8510edc759830a8d8856c7",
+    "bytes": 190334
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261204195500_G02RetentionWriter.cs",
+    "sha256": "e06610a74072e0dc5d49629e869a6d962f6ae584041fa2cef0eb39e3d38df013",
+    "bytes": 3512
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261208030000_G02RetentionAdministration.Designer.cs",
+    "sha256": "eeea961162e08902818f6d5f3f8abba96a2f86ebdb740064a8e8e1707881d73f",
+    "bytes": 194566
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261208030000_G02RetentionAdministration.cs",
+    "sha256": "6f1a3d51f2a64728d104c1ece48b8144e7281d3b727ac85c9bebc1259d01c2ed",
+    "bytes": 675
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261208190000_G02CurrentOriginalProof.Designer.cs",
+    "sha256": "252f464017e16bdb1405ad6a270a99c9c3478fce34cdf5bcacf550bc3240a6dd",
+    "bytes": 194560
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261208190000_G02CurrentOriginalProof.cs",
+    "sha256": "3d883102e2970b5314993b55506fa77df844426d08568b598608363eb7190998",
+    "bytes": 501
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/Migrations/G02FinancialDbContextModelSnapshot.cs",
+    "sha256": "a795f0ae912332e933ece27ea9a32db9fc3db18fa8d2d4e68417dda6c84b63f4",
+    "bytes": 190232
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionAdminApplicationEvidence.cs",
+    "sha256": "197a5e5101d645cb53901f27343a172a7ba41426983866b0a92fcd17f130b528",
+    "bytes": 8867
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionAdminApplicationRules.cs",
+    "sha256": "2edfeb8e11140bfe578063b854b009990ca999700960a757d6f6a8ded29efd8a",
+    "bytes": 9376
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionAdminCommittedAuditAssessment.cs",
+    "sha256": "fdcb070e4ddb21a1d8516696352b2e92558d489057d6cf0e6e55207ad0a7cdf1",
+    "bytes": 1726
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionAdminCommittedIntentData.cs",
+    "sha256": "9c333d4fbcbd56e483c3634dca8d9685dddee4c7c3276ef604b9f212b819d75c",
+    "bytes": 1636
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionAdminHistoryData.cs",
+    "sha256": "63a637151de6585cc21103a066c2822e42b410f45076e543193b4fb274b73d8b",
+    "bytes": 5451
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionAttemptProtocol.cs",
+    "sha256": "be06adaf8485deca94865ca46bd4c405429c42b239a512cebad8df169a38b7b6",
+    "bytes": 9577
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionAttemptReceiptReader.cs",
+    "sha256": "a923656f188d5c4dd762acf5892c0e821b4d6c2f71c45b18b1f8ce4aeb49b064",
+    "bytes": 5448
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionAttemptRepository.cs",
+    "sha256": "fbea562ee6baa31f4b0049d90965f0268f6692c193f279366dd26a56ee93913f",
+    "bytes": 8483
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionBootstrapCodec.cs",
+    "sha256": "2d5ed57a2b7537eb48512d368ebab244cd47dd6610b44bf6d7bb6c8e19d68c14",
+    "bytes": 6936
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionBootstrapSealCodec.cs",
+    "sha256": "07a931aa001daa45c92c27772b06ce0d382a7c8cdc98a8694ba2bcf4c20750f3",
+    "bytes": 5347
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionCallerBoundary.cs",
+    "sha256": "eb587bfc7d8ba004cfd761b5b8be9964f8cee834bc164fec8272a40c7167971f",
+    "bytes": 2188
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionHistoryCodec.cs",
+    "sha256": "e1ddabbc93c51575abb3be29f2443ea5faffac3428c0e9876fe784ce181d7f70",
+    "bytes": 6427
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionOperatorDecisionRecord.cs",
+    "sha256": "62dcdd16ec81391b4ec1580b674f8aead1ac19c0f9d3f22ab07be6b24cc5c7d1",
+    "bytes": 5548
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionOriginalReceiptVerifier.cs",
+    "sha256": "d6b3fd4a1555ece5419ba430c9cf60435c407246275f1e40bc14bdeca9c7fd42",
+    "bytes": 4170
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionOutcomeEvidence.cs",
+    "sha256": "be8ca9ec13b90d9b6f1c7e2a4393ecba619c4590844e1f94ad6f6741cb08292b",
+    "bytes": 7876
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionOutcomeRepository.cs",
+    "sha256": "ab7704740f09a59c9eb21e9b6c5f6effc747e015ec11011808c6317db57b3679",
+    "bytes": 3714
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionRecordCodec.cs",
+    "sha256": "669edcd4cb4ef521c39dbb69229e5195b3c92d0a9fa3991b8b455c9a96aee71d",
+    "bytes": 25935
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionSnapshotMaterializer.cs",
+    "sha256": "018a4a1d80c9b1156178eee761eb7d62b0dfb9b805d0ce72f2ba2c69abb8dcc6",
+    "bytes": 25567
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/G02/RetentionTransactionParticipant.cs",
+    "sha256": "539b90e4daae43231bab86dfa778aca544df63605556027a1c5fe4184dc29b84",
+    "bytes": 10032
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/IdentityModels.cs",
+    "sha256": "325b6265f742d6a8e5d13ffea334190b89bb470feb824e40c7da386fe9c839be",
+    "bytes": 502
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126002458_InitialFoundation.Designer.cs",
+    "sha256": "4bed29f922f8bf722021a0e68a370ae7fcd8e83ebf1a80639cbe6dc212f9f855",
+    "bytes": 30135
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126002458_InitialFoundation.cs",
+    "sha256": "9532d1f2e83645f114f9e89d0131ae5b2ad750221470725e1c8d6ed2c78374da",
+    "bytes": 31388
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126003804_IdentityAndPreferences.Designer.cs",
+    "sha256": "32e6356fc96476c1bd1db0cb21c238da8694046fdae9c6be48788c08f3c7ba5f",
+    "bytes": 43647
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126003804_IdentityAndPreferences.cs",
+    "sha256": "0693ad63fa52c4188e102f89e36bb09d12f7f78a2867636e5114e242d4e8b658",
+    "bytes": 13877
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126010906_RiskProfilesAndPolicies.Designer.cs",
+    "sha256": "f637962db0b23b6c99054d4fe43381970cf3b0d9f7a80c8fcb47874d9eb0c9f0",
+    "bytes": 46448
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126010906_RiskProfilesAndPolicies.cs",
+    "sha256": "87288cc1234a0537a104593e9baee4a0df21b0868ba9f09c1ef87e1d0ffc2777",
+    "bytes": 7258
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126011030_RiskDecisions.Designer.cs",
+    "sha256": "127e2c8b6167c26e4804b7d21f4ba787e79018bc5353c43418a9853a6b00ce30",
+    "bytes": 48131
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126011030_RiskDecisions.cs",
+    "sha256": "880531707e7be4f043c61430aeea1f34d3e6a05042c5f349c8c881a27b69eaf4",
+    "bytes": 2636
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126011711_RiskProfileConcurrency.Designer.cs",
+    "sha256": "7e4c3230b1f9867e08ceb6d689e1fce7f1269615277282db3d434fa3388b8601",
+    "bytes": 48296
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126011711_RiskProfileConcurrency.cs",
+    "sha256": "aab87315410e1c3547b4f78c2adfc607b8807385fd574b4d72c3ddac5b25305b",
+    "bytes": 885
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126012057_SignalPolicyConcurrency.Designer.cs",
+    "sha256": "06ae04c139ea8459e0f047caefe5e35bb76a2655c784ecf94e020752a3652bac",
+    "bytes": 48445
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126012057_SignalPolicyConcurrency.cs",
+    "sha256": "67c324eac99344bac529a7c036e54ecb321a8014ac6efd0d1f79a80099ed6767",
+    "bytes": 908
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126012548_RiskProfileAccountScope.Designer.cs",
+    "sha256": "a15ca2b67cddc8229d506174135647025d728fcea7f4305ea2557101e22f7ce7",
+    "bytes": 48865
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126012548_RiskProfileAccountScope.cs",
+    "sha256": "8958a3e6496a7b922c644ea07496d93fcecbf7c100e473509ec0d21f029948a6",
+    "bytes": 1776
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126013707_MessagingOutbox.Designer.cs",
+    "sha256": "e7dffc9ab6451202bd82cf2fa5ee1abdbda71c4a53979cd8804db45e6f671f97",
+    "bytes": 53444
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126013707_MessagingOutbox.cs",
+    "sha256": "2738b0b5121d30d05af507303396f08a5c772b2fa68ac89108efdee6edfea75f",
+    "bytes": 5558
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126093721_PaperLedger.Designer.cs",
+    "sha256": "4d65a3dd03b3f9d87b0d9455a683add28293793707098ffbbaa3ccae0dd1b1cd",
+    "bytes": 74218
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126093721_PaperLedger.cs",
+    "sha256": "3499a8563642c7d7e4dc0f24da717fa2708a0817fb59bb0aa960333f261a5ef4",
+    "bytes": 22676
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126104654_PaperDoubleEntryLedger.Designer.cs",
+    "sha256": "458346c2faa18e87301589a75b01e314daba7042b5af03d1eb0bf4a56c9a8cef",
+    "bytes": 84708
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126104654_PaperDoubleEntryLedger.cs",
+    "sha256": "458806f236b5fec31cb555111ea164f26905605ac5f5894be7ebbd92ff05f0f6",
+    "bytes": 13731
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126112351_PaperIntegrityConstraints.Designer.cs",
+    "sha256": "f00891bcc0e538efcf21af5b453e4eb475bece7527b779498e844e5f6c0a99f9",
+    "bytes": 85675
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/20261126112351_PaperIntegrityConstraints.cs",
+    "sha256": "3154abab06874ce2917e80285e6df2dfcef43bd95f66a904e16c0c7834e135e6",
+    "bytes": 2468
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/Migrations/TradeCoreDbContextModelSnapshot.cs",
+    "sha256": "c5d252da72d4a74248dd994773ec6451743637a7a1e3556ca8ebbaebf15f2a3d",
+    "bytes": 85553
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/PaperLedgerSql.cs",
+    "sha256": "3de8b182c8a5549b8ba50b5655c0af2d2ac8244ce6186382c33e5b1819725233",
+    "bytes": 19855
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/TradeCoreDbContext.cs",
+    "sha256": "92c0eb780b5c1d4f8b38c8344aaf60584a2c679851d98bcbf71d594d1f6c0086",
+    "bytes": 18411
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/TradeCoreDesignTimeFactory.cs",
+    "sha256": "5b2e68f19c36e43b9c9664922061548ff4ca2b8527c5150f1be4cbe89a34afb8",
+    "bytes": 684
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/TradeCore.Infrastructure.csproj",
+    "sha256": "efd7714e7a542cd51af05127c8e63170dc142ad5bbc3d86c6e0a976cad163d8b",
+    "bytes": 1187
+  },
+  {
+    "path": "src/TradeCore.Messaging/MessageBuilder.cs",
+    "sha256": "7f5a12f8d698840f418088c37700c62473a4eea94c489e3a078ca64941fce823",
+    "bytes": 3554
+  },
+  {
+    "path": "src/TradeCore.Messaging/MessageModels.cs",
+    "sha256": "2a116824bd7f949f8ddd3f73acf86e7204446e9d91ac8b3898addb497b5a8624",
+    "bytes": 2036
+  },
+  {
+    "path": "src/TradeCore.Messaging/Templates.fa-IR.resx",
+    "sha256": "ced1dd9553ce47411d9e1e7a06c02b7226ecdfb4759faf88fa2c0a57d193d10d",
+    "bytes": 2162
+  },
+  {
+    "path": "src/TradeCore.Messaging/Templates.resx",
+    "sha256": "6f3607faf7dd6c26f6c29757c61e8a385d7683d6098b0fa39a2bc02299c6dcfb",
+    "bytes": 1995
+  },
+  {
+    "path": "src/TradeCore.Messaging/TradeCore.Messaging.csproj",
+    "sha256": "61e3f2d043e37f0db4be1d8083dd31bebbfbb8fde2cf027327db2556c16bc385",
+    "bytes": 219
+  },
+  {
+    "path": "tests/Shared/ExactProviderFixture.cs",
+    "sha256": "b90cfc71a37ab7a259a541896cfda6fda7300cf9bfd00111b92e0d2568bcc008",
+    "bytes": 2347
+  },
+  {
+    "path": "tests/Shared/ExactProviderRegressionVectors.cs",
+    "sha256": "aac919dad7d18f698e7482d49d0d98d38842a96585c9dd31ae924845da63cbf5",
+    "bytes": 1585
+  },
+  {
+    "path": "tests/Shared/ExactTextObservationReader.cs",
+    "sha256": "76bea8b26532de25696afa343ffd550dc1459baedceb56d4b0918dad2d2d1531",
+    "bytes": 6086
+  },
+  {
+    "path": "tests/TradeCore.CapacityHarness/Measure-Release.ps1",
+    "sha256": "9321cfe61693fd001c2da7d1127431e3d11478ae0878c61da3da5df0dfc10ea6",
+    "bytes": 3280
+  },
+  {
+    "path": "tests/TradeCore.CapacityHarness/Program.cs",
+    "sha256": "257efd071d94e94d58a84535f0000aa610aaf7dfc0294a01f6c457b7f6797ad2",
+    "bytes": 4951
+  },
+  {
+    "path": "tests/TradeCore.CapacityHarness/TradeCore.CapacityHarness.csproj",
+    "sha256": "fc0a59c0c7faeab78e0e2fad3e60ee005205855bae2d2e1365cfa0ba2a0fbf11",
+    "bytes": 606
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/ApiRuntimeSchemaPrivilegePostgresTests.cs",
+    "sha256": "a116b68d803bdefd8b3e13ccc03ed3a69cbed8925c5b27ea5eb599f509435ca5",
+    "bytes": 13883
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/ExactNumericPostgresTests.cs",
+    "sha256": "813bed82c1fcb054ae33a5a7b33be80693851afe7eb8e09ade136ae8d20883d1",
+    "bytes": 13517
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/ExactProviderAcceptanceSupport.cs",
+    "sha256": "66f2d8583e4147d668752d6d794f64f75a5eacb84919f8efade0a9bba413aedb",
+    "bytes": 7182
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/ExactProviderAdditionalAcceptanceTests.cs",
+    "sha256": "7d5787521c5b6183adf19d663832e79b0a63f8556e38fd004b73e4f35307747a",
+    "bytes": 8223
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/ExactProviderArrayCodecPostgresTests.cs",
+    "sha256": "0f34d0ce7f73b41328e9ca75122eba871fe9a401707c4ce47201806c31e93b3a",
+    "bytes": 10172
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/ExactProviderAud01NativeTests.cs",
+    "sha256": "97eb4132016e54be6e9899882ec7f1a29bcd84edb9728b7b21167cf0baec02dd",
+    "bytes": 17034
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/ExactProviderNativeTextAcceptanceTests.cs",
+    "sha256": "8359748e98ed82eec5a7e16cbabc1e82c470071a13df8c8df71460825597f084",
+    "bytes": 9378
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/ExactProviderReaderLifecycleAcceptanceTests.cs",
+    "sha256": "bf2cb87cc6a407b0a5fd6b34d550333e9e9284536d54a026151aa88a0c1c285c",
+    "bytes": 12884
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/ExactProviderRemediationPostgresTests.cs",
+    "sha256": "f4c98534440354fe8d310b8363f2823e71ced9ea21b72f9411723f9d37884ef7",
+    "bytes": 12025
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/ExactProviderTextNullPostgresTests.cs",
+    "sha256": "c8d812eaf680bfa9d55d1359df42613feb646e7c6b78f2588d3a2ad7c225b21f",
+    "bytes": 7323
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/ExactProviderTypmodPostgresTests.cs",
+    "sha256": "ff7f0ff667173590b7368743dce2e65e2380b6811dafc22197b444d6a0e4b40c",
+    "bytes": 5288
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/FinancialPrecisionBoundaryTests.cs",
+    "sha256": "32acdcd489257fe2e439f40939be70a3225d4a7ac121c144a492cf84f9375548",
+    "bytes": 5498
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02ConcurrentSealPostgresTests.cs",
+    "sha256": "08b2a65280e1e5c0c8458c4c974b86e34663b8c417d79dde21c092bdf4e85cdc",
+    "bytes": 9677
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02DatabaseBootstrapTests.cs",
+    "sha256": "81639dc2eb9cfb81eb0ecd5ba62549dcd0f01bdd0a72a90e27baf85ba3d79b19",
+    "bytes": 1401
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02DependencySchemaFixture.cs",
+    "sha256": "ffdb41e0f25f2f1e935a29a5222a36808e902d71d34d0276656190adb7fb3788",
+    "bytes": 4018
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02FinancialBootstrapFixture.cs",
+    "sha256": "b19dffec95bd72a7496e487cd2762ae0d8ec21ef75da81c1454d881cdd02ab47",
+    "bytes": 24945
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02FinancialBootstrapPostgresTests.cs",
+    "sha256": "4878b1796c040c59ac6a851ec05632c7e00eedba122b4a12ec508e4933e6de38",
+    "bytes": 48819
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02FinancialServicePostgresTests.cs",
+    "sha256": "3845f10799daec75746f262b19935f67216fcbca50d251ec29912f468d3a809b",
+    "bytes": 8934
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02RetentionAttemptPostgresTests.cs",
+    "sha256": "9d89faed0c7aa161021bf947e6c2eb58942f2722867ad0619f8c48c1c2a89eef",
+    "bytes": 45535
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02RetentionCompanionPostgresTests.cs",
+    "sha256": "5ceaa1120f50504edb311b22fdb6fc4f9777ffced57c273c6c474487b4ec8f0a",
+    "bytes": 6324
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02RetentionDurabilityPostgresTests.cs",
+    "sha256": "2762b708f45c6f36ad5d43ea9b14e3b0c4ee71b6b89bc8ad61b10ea6023b816d",
+    "bytes": 25374
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02RetentionOperatorAuthorityPostgresTests.cs",
+    "sha256": "328c805a9e76c4e418edfba8ae81b96d8722174f65fc784545f584e685f8ed27",
+    "bytes": 15270
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02RetentionReadBoundaryPostgresTests.cs",
+    "sha256": "a9dad90efc24cfe8493554f281bfae7180a3bcb8ce44999e9543ed897e30d917",
+    "bytes": 14492
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02SchemaFixture.cs",
+    "sha256": "a498356dcdfe632f2b44493900ca7ea59ca959beffe066a352a5a79b3dd17192",
+    "bytes": 6417
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02SchemaPostgresTests.cs",
+    "sha256": "c06265231f865138c98d93594ac9f6b1abbdb0863215406822b485714ed620db",
+    "bytes": 8512
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/G02SealedMembershipPostgresTests.cs",
+    "sha256": "fa3b864cc0c8bdb1a35e470b5f6f24f12a505fe3214cd3fbd769f9c1a08d9c39",
+    "bytes": 5914
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/HealthCheckTests.cs",
+    "sha256": "51aa84c90a9e9fb72de3f485c1c0b17f00db76c6ec88363b1f50b53cbd2cf5af",
+    "bytes": 525
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/IdentityFlowTests.cs",
+    "sha256": "91e2de61c20a36fda8bd430bb0fc591e19913ffc84745c40f460250b2639c798",
+    "bytes": 19301
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/IntegrationTestScheduling.cs",
+    "sha256": "1dcf673eb03c856a31cdaed0bf20ea0fd9a4c24ae43379570d3dad61b983a9f2",
+    "bytes": 329
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/IsolatedApiRuntimeGuardPostgresTests.cs",
+    "sha256": "aabfcf1af8efd9d09dd58d68cc551846f2be62511ca33bdf0e3b355ee19d334a",
+    "bytes": 3833
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/IsolatedM06AcceptancePrerequisitePostgresTests.cs",
+    "sha256": "8896ebd1cf203b07820466acce99618dcb459d1544113c7cd2f9897f7aefe32e",
+    "bytes": 4980
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/IsolatedM06Fixture.cs",
+    "sha256": "36bf593e25b4531fb2662ab778725622cd3a4c2f9cc95bf33d3c0ffe1bc5b441",
+    "bytes": 19651
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/IsolatedPaperTestConnectionPostgresTests.cs",
+    "sha256": "2d56896b888eb9b50ef5742f52ea022d6fa1cc801d945b5c0a9a4e343f660e7d",
+    "bytes": 12822
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionAdminApplicationPostgresTests.cs",
+    "sha256": "2eedc8b9aa5da67e82751c384101294f82f71a8c4691e54fe78490ef619ed5dd",
+    "bytes": 14810
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionAttemptPostgresTests.cs",
+    "sha256": "fd95b85da9a0c18c2c3d60a869c961f03c65b0b2bcb406a1e1d0b2598077dd7d",
+    "bytes": 24192
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionAuthorProbeRecoveryTests.cs",
+    "sha256": "b5c61c07ff10d01c1f714789a205eca56f117a81677d82c8d3ce6e5750813124",
+    "bytes": 4581
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionDurabilityPostgresTests.cs",
+    "sha256": "19816d5925f80a892ba4ea3a23b35e8094c10c6cdc44c759565e61e00015d0a4",
+    "bytes": 10449
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAckFaultPostgresTests.cs",
+    "sha256": "99aca86d57da398f808e600d181b6684767b334424ad0c3b8dd7fa391271e749",
+    "bytes": 8862
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOutcomePostgresTests.cs",
+    "sha256": "21a35985674217b76958dc75060e8e3ce2e047bd0b2f3887ab309c2606c91b6c",
+    "bytes": 11709
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/NotificationDeliveryTests.cs",
+    "sha256": "dd02aa10326ce8c273bbfc94357936437335ef5e24a53f40c0f69aacea8ed20f",
+    "bytes": 7454
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/PaperLedgerMigrationSqlTests.cs",
+    "sha256": "bdfa8015084ebe6e24a54a3cf40af007cc960add7ceb1c3d5ee8149ff151eda2",
+    "bytes": 5178
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/PaperTestConfigurationTests.cs",
+    "sha256": "33fea8ae9198e3f81b6c9b92a65b0f5b6d2d4b4c7a75f03c788db71024381ed6",
+    "bytes": 4554
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/PaperTestConnection.cs",
+    "sha256": "27180f89f619775aee84074ddd7629b48885078301bf317d8630afed4639462a",
+    "bytes": 8224
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/PostgresPaperLedgerPrivilegeTests.cs",
+    "sha256": "270561cb6277de41a0cc722d372be05610dced5cbe77eec406d1d9cabc32fb02",
+    "bytes": 6813
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/PostgresPaperLedgerSchemaTests.cs",
+    "sha256": "5b7191a8d4ad1e5ab447555c44e2ad666d336b430668e8bc9edc912bb58e8e9f",
+    "bytes": 4001
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/TradeCore.IntegrationTests.csproj",
+    "sha256": "589c2f39c00cc1b7794af9511840a4e87815a210ba3728788a44d21fe2093561",
+    "bytes": 1618
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/AccountObservationFixture.cs",
+    "sha256": "f92a0c73bcf50706c4c90e5f5221789ad0095e801270c0f6e4af5494f487ed29",
+    "bytes": 4488
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/AccountProviderContractTests.cs",
+    "sha256": "a83256869f8516e7fb09145e1332724378f41b0488cb079d60b401b52f6e12af",
+    "bytes": 5013
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/AccountReconciliationTests.cs",
+    "sha256": "1a4d971dca1da60655b7d25af69f5a8e351d6f6144f63f3e16a367f6e8726067",
+    "bytes": 8818
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/AccountSnapshotValidationTests.cs",
+    "sha256": "8295d8c0689e6f204e9a534a4dabc22d89d9dd374c0cf8f752cfe6827f18aa70",
+    "bytes": 9887
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ApiRuntimeConnectionGuardTests.cs",
+    "sha256": "cb230b12edb2cd3d23da621e9c28b6eb5e5a61589c34dc0b1ec4146d914a9892",
+    "bytes": 3920
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/BoundedArithmeticConstructionTests.cs",
+    "sha256": "a96c80fb388a4c5d62df90fddf27aad806c458338846369d56903c04a23e4371",
+    "bytes": 8157
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/BoundedArithmeticTests.cs",
+    "sha256": "2918ad4aff6928f8a65d30281a124f9419e918518e98326cbbd6fcee0d41d629",
+    "bytes": 5286
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/CapacityBenchmarkTests.cs",
+    "sha256": "7fb63b2a16027832b1e9bee8cb4dd43c63df27c733c672ab0036868d28beda86",
+    "bytes": 4453
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/CapacityPathBenchmarkTests.cs",
+    "sha256": "f09f6e7e5b72de147ec748eff37b557f163e416ed44d27052261b398d3cf5543",
+    "bytes": 2708
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/CapacityPathWorkload.cs",
+    "sha256": "3a749b1993c203114477bf498a94b79dd1207af1aea12a04ff75aa50c141d8e3",
+    "bytes": 6604
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/CapacityProcessRecoveryTests.cs",
+    "sha256": "563ec2d01531c0b8959a81e94fceb485bc9f3cc117605faaae36e4cc08d8c00d",
+    "bytes": 2432
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/CapacityProfileTests.cs",
+    "sha256": "4f8cdfe7e97c8c3ab599995732e967da1b9e547e887087416cb5e367aec348e9",
+    "bytes": 8336
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/CapacityRemediationTests.cs",
+    "sha256": "03a5981f1d8112bbbdcc487b624b952e900346f1dabb419365cfab2d59c87b5f",
+    "bytes": 9110
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/CapacityTestData.cs",
+    "sha256": "f3fa43dda540b42c43a24f183badbdae7d52d1976eb38ad54a04a2d2e51eac6b",
+    "bytes": 1682
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/CloseReservationTests.cs",
+    "sha256": "420e94e86b72e16ed59e8e68f131b6371e4564d39f83c842a9a4b2ef21e6c621",
+    "bytes": 9538
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/DbMigratorTests.cs",
+    "sha256": "4a778ffd8a27500d5af3d27495f527d90258373be1ccbf2d20d9924e2a44bb37",
+    "bytes": 11696
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/DeterministicReservationJournal.cs",
+    "sha256": "96af5bb21e08c5043c8aad84e24036faf7f45ae513a9ff14f790a68c70eaebcd",
+    "bytes": 6458
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/EntryAttributionPinRemediationTests.cs",
+    "sha256": "854f6c8ad3f6ec40ddee64e343f4e413db688f26eda3f6ac3c1bb81ddc60a6f0",
+    "bytes": 19620
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/EntryCancellationConformanceTests.cs",
+    "sha256": "ad211f9c4c4c3e44dcb8f3cc7edce9b7d34c6e01c374a54cd6aa04372346bd89",
+    "bytes": 36318
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/EntryEligibilityTests.cs",
+    "sha256": "7d04e33dab9b7a949c7fe38124c3bd5b130632932cf21c4ff9e8198925adbafe",
+    "bytes": 5574
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/EntryProfileSuccessorTests.cs",
+    "sha256": "d8da2e08c02448e2b8a8693f4d0e5124d6884ce48efae11edc70b3b73b6efbb3",
+    "bytes": 24664
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactArithmeticAllocationTests.cs",
+    "sha256": "988c123a8e30e247f3f6352d70eef4dbcd7efa674f95a41caf91bb4cea64fd9f",
+    "bytes": 12606
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactArithmeticParsingTests.cs",
+    "sha256": "52ecefe7c2ca5acf8d6c3cd55b8f03fad57be37dc4c5fac07568154f479cc76e",
+    "bytes": 9983
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactArithmeticPrimitiveTests.cs",
+    "sha256": "d0e96f8eab6672b40a1b5095d49f9b694c7034b1b4d7aad5ba08d94bc90fe728",
+    "bytes": 11472
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactNumericProviderTests.cs",
+    "sha256": "8ddbcd464a2ddb919bed8f22bebdbf4c70cb968f8513fa8d5a23936b658657bf",
+    "bytes": 11397
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactProviderAllowlistAcceptanceTests.cs",
+    "sha256": "66b6744cf80949b6e3dd6f4b1fa5d068c3c8cae7c4492f2674b16ea5d3852418",
+    "bytes": 2536
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactProviderArrayCodecTests.cs",
+    "sha256": "5ddaa58967f6ea86b45132606619a2b81039c6e89c8734743d752780a8d8353b",
+    "bytes": 19633
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactProviderBeginLiteralTests.cs",
+    "sha256": "de3eb53fe21d1f19afffc4130e19d5e6d412c28bf5f91bb5bf543263b8aba226",
+    "bytes": 15312
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactProviderConcurrencyValidationTests.cs",
+    "sha256": "d52c8c895e55aa100b08e41a663c1ece46894940d1320b5ef3cadfadb301a221",
+    "bytes": 20089
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactProviderLifecycleTests.cs",
+    "sha256": "60a05fef34d58b47b80e747564040f8dc5453a615ce4560bf4612a971308c806",
+    "bytes": 15855
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactProviderParameterTests.cs",
+    "sha256": "55fa35fae41e02aaca98e23a50166d60ac11b901f8849009bfad1ab894405991",
+    "bytes": 24859
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactProviderResourceTests.cs",
+    "sha256": "1f46c9abb9260b437059a2b331e0f9fc06f1ce62c7e7d28f0151441956e51080",
+    "bytes": 19625
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactProviderTextNullTests.cs",
+    "sha256": "e4ae1a6123b3faabdb925793f0fad45dc2ae2dabab2627db61f37e717f5968f9",
+    "bytes": 21480
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactProviderTypmodTests.cs",
+    "sha256": "625f9b0f0a6983e040f7a341372fbff49a2e6cb1d176829d5965636bdabfd047",
+    "bytes": 10435
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ExactSettlementTests.cs",
+    "sha256": "5483495d3fdeba0c69ac34bb5acd39111eddb84d82b6d1bda9c626185e0cb379",
+    "bytes": 69381
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/FinancialPrecisionTests.cs",
+    "sha256": "9a1ec75eeaef038638748cf13165311ca464eb92293a08de8445bfdb8f9db833",
+    "bytes": 7782
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/Fixtures/generate_writer_envelope_vectors.py",
+    "sha256": "e627051f295f5ae680a295fdadb3e0176b443c74121aec38298b77aefdee1a7a",
+    "bytes": 6032
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/Fixtures/retention-companions-v1.json",
+    "sha256": "82beb6c38f8a4f3d46a7f04db2c652e8d500c7fbc7adb064772f263908ba542b",
+    "bytes": 12749
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/Fixtures/writer-envelope-v1.json",
+    "sha256": "b5010afb6c576bbc13b3ed0a7f0ddfabf80a971e0b73738b84fd9f6f28f6b0cb",
+    "bytes": 26351
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/G02CurrentOriginalProofMigrationTests.cs",
+    "sha256": "ff53d13d40c005533a75381a831e35f4d0e4157dc7567b9e8553e23c5622268a",
+    "bytes": 2931
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/G02RetentionAdministrationMigrationTests.cs",
+    "sha256": "e1d2627553c4dec6a93ac92e90e632db6051731aaa86398f2a21da75525b8a02",
+    "bytes": 2809
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/G02RetentionWriterMigrationTests.cs",
+    "sha256": "d7ca206db8efe6e1f5c70c4682133f7ee627234602c5d5b99f69894bd41c0430",
+    "bytes": 1833
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/G02SchemaTests.cs",
+    "sha256": "053b726a905214dd500a69c2f6ad02b56877eb7b5055b7674b49b4859fb2e610",
+    "bytes": 2926
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/IsolatedPaperTestAuthenticationPolicyTests.cs",
+    "sha256": "691920c1da0100ea8d076fb37c49c784e9be579cab6a96c24d2c0bfa31d5353b",
+    "bytes": 4495
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
+    "sha256": "66d2a4ed008a64d61f93a585d9b093d08054e3887d92f223c1ded6a47844ce5d",
+    "bytes": 2551
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/IsolatedPaperTestTargetDataTests.cs",
+    "sha256": "5df9e8219a4ad56a67af148eca2140ea0f1ed084bbd59a4642f98c0e52970505",
+    "bytes": 9745
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/IsolatedRetentionAdminApplicationTests.cs",
+    "sha256": "1e5cda8282a3383232ca80ed6c9e53fe6a94a59174adeac43c7994d9af5cb55c",
+    "bytes": 2457
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/IsolatedRetentionAttemptTests.cs",
+    "sha256": "b4b2584f2a840b86d645911f351a3d4cdbb083c9fa66820c39255f887cad29b7",
+    "bytes": 1104
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/IsolatedRetentionOriginalProofTests.cs",
+    "sha256": "fef99ff53888d5f2bf978806a06bf12ce40ecfc384874a284d79e243275f5a34",
+    "bytes": 3946
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/IsolatedRetentionOutcomeTests.cs",
+    "sha256": "3b974ad71ae2b4ae703b99e2160e4beea5e0da5c890d7bcddf02857909c48f56",
+    "bytes": 1228
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/MessagingTests.cs",
+    "sha256": "380c53e33b442b4ea5c0c52d3204ef1633a06504ceb68cdf86d29f128b0b2c20",
+    "bytes": 3329
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/OfflineReservationTransaction.cs",
+    "sha256": "7e45210d38cfc56b0074d87fa2eafd2c721d6484576175da04f60eccb09118fb",
+    "bytes": 32781
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/OwnedReservationRecoveryTests.cs",
+    "sha256": "db82a872dac29416b7162a425a668cd3c1ce49a4ad5499663fa93fdd98fd39d9",
+    "bytes": 29006
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/PaperDecimalTests.cs",
+    "sha256": "9410363bd12ae443f4c52a8f9a860842f7259a772bdd3aeaa3e16ef3a7f25719",
+    "bytes": 644
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/PaperMarketSimulatorTests.cs",
+    "sha256": "c9dcccbeec424f1ead17c95653f0d2534a3904fffe9d21a24b60687be994ccb9",
+    "bytes": 2011
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/PaperOrderStateMachineTests.cs",
+    "sha256": "a320fd5ceb990b9d72fa265197fcc5d41f3e3ea9f64be5f1891ed35ec22d6aad",
+    "bytes": 867
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/PaperTransactionGuardTests.cs",
+    "sha256": "5e963e90e877b8f277168eaf19188f116ee7cd72566cec1aed160cfc73316c1a",
+    "bytes": 3036
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/PersistenceModelTests.cs",
+    "sha256": "2af259ff5bfd0e8a021faa1949ac14eedd39247e7c6968cd5d17d91548005b59",
+    "bytes": 2869
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/PositionActionTests.cs",
+    "sha256": "e88bcd872d457dc7c1a5d2d7f3b1c0474aeeb67c688fbdbc0a9181bb8e5ee8b2",
+    "bytes": 10594
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/PrerequisiteMigrationTests.cs",
+    "sha256": "f63cde7c48e6bd51b9ab8da34017f338673e02b901f1c01f4d15b84f5a2e7707",
+    "bytes": 1895
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ProtectedDependencyPersistenceCodecTests.cs",
+    "sha256": "4f2b7faa56533ee010019a44fb86526b427ef2f128a0b9be53873b419572b431",
+    "bytes": 3434
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ProtectedDependencyRetentionTests.cs",
+    "sha256": "95fc4653e0b34da73f28e95c6041b05dcdf8c75362402c9783d2b476758e1311",
+    "bytes": 34805
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ReservationJournalTests.cs",
+    "sha256": "d06f0ff7752ab5e912f92e14278e62c08b3c840d83587e1034f46f51345afc31",
+    "bytes": 16849
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ReservationLifecycleTests.cs",
+    "sha256": "570ef954a01ba6a55b457b4de465147b031e2191109e2de3025f3e6f1e781dac",
+    "bytes": 24748
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ReservationParticipationTests.cs",
+    "sha256": "fb373d85c26a84cf2e0f1967bb30c37c7f31d8170188b2c70be6387cb8296413",
+    "bytes": 21674
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ReservationRemediationTests.cs",
+    "sha256": "b8f5b0f8d31cc77ca8fef8ee427742cfe72d6b281ea095bc846979c7dfdae67f",
+    "bytes": 17767
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ReservationResolutionTests.cs",
+    "sha256": "eb218fa74679e5018e9b180ce87c4b35347115d5e6522fd95ca9ea9aa3029e41",
+    "bytes": 10454
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionAdminApplicationEvidenceTests.cs",
+    "sha256": "54cada591697bed002fc457b7e6b9cb869d1b8dd9630c734122fa362f35fecde",
+    "bytes": 14142
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionAdminApplicationRulesTests.cs",
+    "sha256": "f85254382b8c027b93e520b5a4f057085bf597ec1ad54e0854c8155f2835a5e4",
+    "bytes": 22570
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionAdminCommittedIntentDataTests.cs",
+    "sha256": "ff36ae367c4528b19abdb35233842210f63dd7f2694c4a61e4c0c3f384130936",
+    "bytes": 11892
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionAdminDeferredGuardSqlTests.cs",
+    "sha256": "f225cf816740ba9774b563a953d894347e0af721e640d7e540561eb690627a8c",
+    "bytes": 11545
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionAdminFirstCommitGuardTests.cs",
+    "sha256": "e3005d34241168faa75884e29aef11f1aa6c9fb640a4860d0836d7f71604cd56",
+    "bytes": 7272
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionAttemptProtocolTests.cs",
+    "sha256": "5c04c99cd4d32b1eaba26d4fe9c0263169e5479983a189b7f392301a2109a4c7",
+    "bytes": 10132
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionBootstrapCodecTests.cs",
+    "sha256": "2b841b99a00b5a56488aa8c519a976f8ffb467b28c19c220155e0848a51e3350",
+    "bytes": 5042
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionBootstrapSealCodecTests.cs",
+    "sha256": "5837eab42aa3dd896b20a7b0f017758f10f5a3c15f0afb52477339d11f792b9d",
+    "bytes": 4725
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionCompanionGoldenTests.cs",
+    "sha256": "48ad1d78f875a38de55ed2af9384e4fe6c92ea921c577f49b73e290356cf338a",
+    "bytes": 7449
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionHistoryCodecTests.cs",
+    "sha256": "97b561521aace4008aaa50e1cb821f519c9439eb86eafc44c55416b304f3ed39",
+    "bytes": 5712
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionOperatorDecisionBoundaryTests.cs",
+    "sha256": "953fa8c299a587d1abee234cef4f253db5c70799ee154c8551aa7ea4af5fa859",
+    "bytes": 6834
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionOperatorDecisionRecordTests.cs",
+    "sha256": "3a416807d2949f2d0080fe961af906243d9f7e79e440cffa1234b5c427383d68",
+    "bytes": 11536
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionOutcomeEvidenceTests.cs",
+    "sha256": "d909f0e7c15ecb56fa6e8bb1201ae470cfa585869a9eb392c74cbc946e59810e",
+    "bytes": 4722
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RetentionRecordCodecTests.cs",
+    "sha256": "cd16cb9c14cc5766c4af2e169ed26314969b1effbf67eb9be8f94f617f154c17",
+    "bytes": 4921
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/RiskCalculatorTests.cs",
+    "sha256": "db3dd937799a8c333a5f8aabcdfb21157ed8181ffa405b040d098686f232a37b",
+    "bytes": 13075
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/SmallAssetPrecisionTests.cs",
+    "sha256": "86c7b5457c1c7d50d1ba8dabec7e4a4a3952a0d9f62c12d3ae50e446536fc0c4",
+    "bytes": 14915
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/TradeCore.UnitTests.csproj",
+    "sha256": "80fa6db973197bee5137da5ab220bcd0764f22f29425c0201f2f644a07f23de6",
+    "bytes": 2037
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/WriterEnvelopeCodecTests.cs",
+    "sha256": "133480ce48f45f46c8e172e52e7c7482937b69455e6928c3818f6e05284d9300",
+    "bytes": 24495
+  }
+]

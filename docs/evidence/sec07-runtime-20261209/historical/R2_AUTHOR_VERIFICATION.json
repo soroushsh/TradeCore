@@ -1,0 +1,82 @@
+{
+  "utc": "2026-12-09T15:25:35.558302+00:00",
+  "attribution": "AUTHOR ONLY",
+  "commands": {
+    "final-build-Debug": {
+      "command": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-sec07-r2\\runtime-guard-validation\\final-build-Debug\\command.json",
+      "native_exit": 0,
+      "source_drift": 0,
+      "source_files": 322,
+      "warnings": 0,
+      "errors": 0
+    },
+    "final-offline-Debug": {
+      "command": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-sec07-r2\\runtime-guard-validation\\final-offline-Debug\\command.json",
+      "native_exit": 0,
+      "source_drift": 0,
+      "source_files": 322,
+      "passed": 18,
+      "failed": 0,
+      "skipped": 0,
+      "actual_postgres": 0,
+      "api_regressions": 0
+    },
+    "final-privileges-Debug": {
+      "command": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-sec07-r2\\runtime-guard-validation\\final-privileges-Debug\\command.json",
+      "native_exit": 0,
+      "source_drift": 0,
+      "source_files": 322,
+      "passed": 24,
+      "failed": 0,
+      "skipped": 0,
+      "actual_postgres": 22,
+      "api_regressions": 2
+    },
+    "final-build-Release": {
+      "command": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-sec07-r2\\runtime-guard-validation\\final-build-Release\\command.json",
+      "native_exit": 0,
+      "source_drift": 0,
+      "source_files": 322,
+      "warnings": 0,
+      "errors": 0
+    },
+    "final-offline-Release": {
+      "command": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-sec07-r2\\runtime-guard-validation\\final-offline-Release\\command.json",
+      "native_exit": 0,
+      "source_drift": 0,
+      "source_files": 322,
+      "passed": 18,
+      "failed": 0,
+      "skipped": 0,
+      "actual_postgres": 0,
+      "api_regressions": 0
+    },
+    "final-privileges-Release": {
+      "command": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-sec07-r2\\runtime-guard-validation\\final-privileges-Release\\command.json",
+      "native_exit": 0,
+      "source_drift": 0,
+      "source_files": 322,
+      "passed": 24,
+      "failed": 0,
+      "skipped": 0,
+      "actual_postgres": 22,
+      "api_regressions": 2
+    }
+  },
+  "config_test_maps_equal": true,
+  "production_diff_exactly_namespace_predicate": true,
+  "all_accepted_m06_source_test_bytes_unchanged": true,
+  "original_api_and_r1_test_bytes_unchanged": true,
+  "changed_existing_source": [
+    "src/TradeCore.Infrastructure/Persistence/ApiRuntimeConnectionGuard.cs"
+  ],
+  "disposable_catalog_restored_exact": true,
+  "original_m06_all_cold_bytes_unchanged": true,
+  "disposable_server_normally_stopped": true,
+  "system": "7717323426228118392",
+  "state": "shut down",
+  "raw_control_not_exported": true,
+  "independently_accepted": false,
+  "full_m06_accepted": false,
+  "restricted_m06_experiments_run": false
+}

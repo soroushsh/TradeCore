@@ -1,0 +1,135 @@
+{
+  "system": "7717328244798917380",
+  "database": {
+    "oid": "16388",
+    "datname": "tc_sec07_r2",
+    "datdba": "10",
+    "datacl": [
+      "tradecore_m06_bootstrap=CTc/tradecore_m06_bootstrap",
+      "tradecore_paper_test_runner=c/tradecore_m06_bootstrap",
+      "tradecore_financial_test_service=c/tradecore_m06_bootstrap"
+    ]
+  },
+  "roles": [
+    {
+      "oid": "16386",
+      "rolname": "tc_sec07_privileges",
+      "rolsuper": false,
+      "rolinherit": true,
+      "rolcreaterole": false,
+      "rolcreatedb": false,
+      "rolcanlogin": false,
+      "rolreplication": false,
+      "rolbypassrls": false
+    },
+    {
+      "oid": "16385",
+      "rolname": "tradecore_financial_test_service",
+      "rolsuper": false,
+      "rolinherit": true,
+      "rolcreaterole": false,
+      "rolcreatedb": false,
+      "rolcanlogin": true,
+      "rolreplication": false,
+      "rolbypassrls": false
+    },
+    {
+      "oid": "10",
+      "rolname": "tradecore_m06_bootstrap",
+      "rolsuper": true,
+      "rolinherit": true,
+      "rolcreaterole": true,
+      "rolcreatedb": true,
+      "rolcanlogin": true,
+      "rolreplication": true,
+      "rolbypassrls": true
+    },
+    {
+      "oid": "16384",
+      "rolname": "tradecore_paper_test_runner",
+      "rolsuper": false,
+      "rolinherit": true,
+      "rolcreaterole": false,
+      "rolcreatedb": false,
+      "rolcanlogin": true,
+      "rolreplication": false,
+      "rolbypassrls": false
+    }
+  ],
+  "memberships": [
+    {
+      "roleid": "3374",
+      "member": "3373",
+      "grantor": "10",
+      "admin_option": false,
+      "inherit_option": true,
+      "set_option": true
+    },
+    {
+      "roleid": "3375",
+      "member": "3373",
+      "grantor": "10",
+      "admin_option": false,
+      "inherit_option": true,
+      "set_option": true
+    },
+    {
+      "roleid": "3377",
+      "member": "3373",
+      "grantor": "10",
+      "admin_option": false,
+      "inherit_option": true,
+      "set_option": true
+    },
+    {
+      "roleid": "16386",
+      "member": "16385",
+      "grantor": "10",
+      "admin_option": false,
+      "inherit_option": true,
+      "set_option": true
+    }
+  ],
+  "schemas": [
+    {
+      "oid": "11",
+      "nspname": "pg_catalog",
+      "nspowner": "10",
+      "nspacl": [
+        "tradecore_m06_bootstrap=UC/tradecore_m06_bootstrap",
+        "=U/tradecore_m06_bootstrap"
+      ]
+    },
+    {
+      "oid": "99",
+      "nspname": "pg_toast",
+      "nspowner": "10",
+      "nspacl": [
+        "tradecore_m06_bootstrap=UC/tradecore_m06_bootstrap"
+      ]
+    },
+    {
+      "oid": "2200",
+      "nspname": "public",
+      "nspowner": "6171",
+      "nspacl": [
+        "pg_database_owner=UC/pg_database_owner",
+        "=U/pg_database_owner"
+      ]
+    },
+    {
+      "oid": "14759",
+      "nspname": "information_schema",
+      "nspowner": "10",
+      "nspacl": [
+        "tradecore_m06_bootstrap=UC/tradecore_m06_bootstrap",
+        "=U/tradecore_m06_bootstrap"
+      ]
+    }
+  ],
+  "runnerDdl": 0,
+  "runnerMember": 0,
+  "runnerDatabaseDdl": false,
+  "userObjects": 0,
+  "activeOther": 0
+}

@@ -1,0 +1,16 @@
+--- R1/ApiRuntimeConnectionGuard.cs
++++ R2/ApiRuntimeConnectionGuard.cs
+@@ -103,9 +103,11 @@
+             WHERE other.oid OPERATOR(pg_catalog.<>) r.oid AND pg_catalog.pg_has_role(r.oid,other.oid,'MEMBER'))
+           AND NOT pg_catalog.has_database_privilege(r.oid,d.oid,'CREATE')
+           AND NOT pg_catalog.has_database_privilege(r.oid,d.oid,'TEMP')
++          -- Namespace names are not a privilege boundary. Include system and
++          -- information schemas, effective PUBLIC/inherited grants, and owners
++          -- who revoked their own CREATE but retain the right to regrant it.
+           AND NOT EXISTS (SELECT 1 FROM pg_catalog.pg_namespace n WHERE n.nspowner OPERATOR(pg_catalog.=) r.oid
+-            OR (n.nspname OPERATOR(pg_catalog.!~) '^pg_' AND n.nspname OPERATOR(pg_catalog.<>) 'information_schema'
+-                AND pg_catalog.has_schema_privilege(r.oid,n.oid,'CREATE')))
++            OR pg_catalog.has_schema_privilege(r.oid,n.oid,'CREATE'))
+           AND NOT EXISTS (SELECT 1 FROM pg_catalog.pg_class c WHERE c.relowner OPERATOR(pg_catalog.=) r.oid)
+           AND NOT EXISTS (SELECT 1 FROM pg_catalog.pg_proc p WHERE p.proowner OPERATOR(pg_catalog.=) r.oid)
+           AND NOT EXISTS (SELECT 1 FROM pg_catalog.pg_type t WHERE t.typowner OPERATOR(pg_catalog.=) r.oid)

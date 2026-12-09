@@ -1,0 +1,17 @@
+  TradeCore.Domain -> C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Domain\bin\Release\net10.0\TradeCore.Domain.dll
+  TradeCore.Exchange.Abstractions -> C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Exchange.Abstractions\bin\Release\net10.0\TradeCore.Exchange.Abstractions.dll
+  TradeCore.Application -> C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Application\bin\Release\net10.0\TradeCore.Application.dll
+  TradeCore.Messaging -> C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Messaging\bin\Release\net10.0\TradeCore.Messaging.dll
+  TradeCore.Infrastructure -> C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Infrastructure\bin\Release\net10.0\TradeCore.Infrastructure.dll
+  TradeCore.Exchange.Paper -> C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Exchange.Paper\bin\Release\net10.0\TradeCore.Exchange.Paper.dll
+  TradeCore.Api -> C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.Api\bin\Release\net10.0\TradeCore.Api.dll
+  TradeCore.CapacityHarness -> C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\tests\TradeCore.CapacityHarness\bin\Release\net10.0\TradeCore.CapacityHarness.dll
+  TradeCore.DbMigrator -> C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\src\TradeCore.DbMigrator\bin\Release\net10.0\TradeCore.DbMigrator.dll
+  TradeCore.UnitTests -> C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\tests\TradeCore.UnitTests\bin\Release\net10.0\TradeCore.UnitTests.dll
+  TradeCore.IntegrationTests -> C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-publish-01a25b6e\candidate\tests\TradeCore.IntegrationTests\bin\Release\net10.0\TradeCore.IntegrationTests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:51.39

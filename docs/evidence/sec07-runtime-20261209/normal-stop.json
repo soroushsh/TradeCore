@@ -1,0 +1,18 @@
+{
+  "args": [
+    "C:\\Program Files\\PostgreSQL\\18\\bin\\pg_ctl.exe",
+    "-D",
+    "C:\\Users\\Tarahan\\Documents\\Codex\\private-tc-sec07-publish-01a25b6e\\data",
+    "-m",
+    "smart",
+    "-w",
+    "-t",
+    "30",
+    "stop"
+  ],
+  "native_exit": 0,
+  "stdout": "waiting for server to shut down.... done\nserver stopped\n",
+  "stderr": "",
+  "pid": 9212,
+  "utc": "2026-12-09T15:38:08.623264+00:00"
+}

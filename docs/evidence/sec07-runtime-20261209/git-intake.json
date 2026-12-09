@@ -1,0 +1,112 @@
+[
+  {
+    "args": [
+      "git",
+      "status",
+      "--porcelain=v2",
+      "--branch"
+    ],
+    "native_exit": 0,
+    "stdout": "# branch.oid 161e7599e6c579c9bf0e09535d218d11934c8e88\n# branch.head main\n# branch.upstream origin/main\n# branch.ab +5 -0\n1 .M N... 100644 100644 100644 98ca05eb72e5e70228720fbfad474840ec0c3078 98ca05eb72e5e70228720fbfad474840ec0c3078 AGENTS.md\n1 .M N... 100644 100644 100644 e87b5233238473b0f7f6ad3faae0224a0d7aa5fa e87b5233238473b0f7f6ad3faae0224a0d7aa5fa docs/DECISIONS.md\n1 .M N... 100644 100644 100644 48d623848f396b40f9ef939395706cc9b850abca 48d623848f396b40f9ef939395706cc9b850abca docs/DEVELOPER_HANDOFF.md\n1 .M N... 100644 100644 100644 67270e1ab2e8ab43555910c6255a21a84e4c3278 67270e1ab2e8ab43555910c6255a21a84e4c3278 docs/G02_M06_GAP_ANALYSIS.md\n1 .M N... 100644 100644 100644 16c6ad8879387a8ef55a55987021d98dfb012026 16c6ad8879387a8ef55a55987021d98dfb012026 docs/G02_M06_TEST_COVERAGE_MATRIX.md\n1 .M N... 100644 100644 100644 48e0c915c9511cdfd3b785059dead2e3191ee5f8 48e0c915c9511cdfd3b785059dead2e3191ee5f8 docs/G02_TEAM_COORDINATION.md\n1 .M N... 100644 100644 100644 289cf464747ff70eccbff55d4e1eb88c465bbf85 289cf464747ff70eccbff55d4e1eb88c465bbf85 docs/PROJECT_STATUS.md\n1 .M N... 100644 100644 100644 5f22e927482e6a742a8a948ffbbab793fa4fca2e 5f22e927482e6a742a8a948ffbbab793fa4fca2e docs/ROADMAP.md\n1 .M N... 100644 100644 100644 5164add5f0417a6c37d141c1b18263532f4caa8a 5164add5f0417a6c37d141c1b18263532f4caa8a docs/TRADECORE_CODE_GUIDE_EN.md\n1 .M N... 100644 100644 100644 359066ffaf5e3ff0f2e030eacd76664dba850401 359066ffaf5e3ff0f2e030eacd76664dba850401 docs/TRADECORE_CONTINUATION_CHECKPOINT.md\n1 .M N... 100644 100644 100644 b2fbceed7fb1336371afeb252f1fce791b9beb7b b2fbceed7fb1336371afeb252f1fce791b9beb7b docs/TRADECORE_DOCUMENTATION_REVIEW_EN.md\n1 .M N... 100644 100644 100644 2e01df2708f4ad2ebededae50e093f352e5b80ab 2e01df2708f4ad2ebededae50e093f352e5b80ab docs/TRADECORE_EXECUTION_PHASES.md\n1 .M N... 100644 100644 100644 08f97c7771fa000892dbf98e3ac77191e976ab6c 08f97c7771fa000892dbf98e3ac77191e976ab6c docs/TRADECORE_PROJECT_BRIEF_FOR_CHATGPT_EN.md\n1 .M N... 100644 100644 100644 40e1a960b190fb8cc5c28426cdb38c1901d20dd2 40e1a960b190fb8cc5c28426cdb38c1901d20dd2 docs/TRADECORE_PROJECT_BRIEF_FOR_CHATGPT_FA.md\n1 .M N... 100644 100644 100644 1fe21ca3a64fe9099056a1830909f1343f31918e 1fe21ca3a64fe9099056a1830909f1343f31918e src/TradeCore.Api/Program.cs\n? docs/G02_M06_A1_DATA_IMPLEMENTATION.md\n? docs/G02_M06_A2_RULES_IMPLEMENTATION.md\n? docs/G02_M06_A3_APP_EVIDENCE_IMPLEMENTATION.md\n? docs/G02_M06_A4_DEFERRED_GUARDS_ASSIGNMENT.md\n? docs/G02_M06_A4_DEFERRED_GUARDS_IMPLEMENTATION.md\n? docs/G02_M06_A4_R1_ABORT_D1_INDEPENDENT_ACCEPTANCE.md\n? docs/G02_M06_A4_R1_ASSIGNMENT.md\n? docs/G02_M06_A4_R1_SELF_REVIEW_AND_PROOF.md\n? docs/G02_M06_A4_R2_RUNTIME_SYNTAX_REMEDIATION.md\n? docs/G02_M06_A4_T1_INDEPENDENT_REVIEW_STOP.md\n? docs/G02_M06_A4_T1_SELF_REVIEW.md\n? docs/G02_M06_A5_COMPOSED_APPLICATION_ASSIGNMENT.md\n? docs/G02_M06_A5_REMEDIATION_R1.md\n? docs/G02_M06_A6_OBSERVER_DISPATCH_ASSIGNMENT.md\n? docs/G02_M06_A6_REMEDIATION_R1.md\n? docs/G02_M06_A7_ONE_USE_DURABILITY_ASSIGNMENT.md\n? docs/G02_M06_A7_TRANSPORT_ACK_LOSS_PROOF.md\n? docs/G02_M06_A8_COLD_RESTORE_EXECUTION.md\n? docs/G02_M06_A8_CONTROLLED_MIGRATION_ASSIGNMENT.md\n? docs/G02_M06_A8_FRESH_BRANCH_EXECUTION.md\n? docs/G02_M06_A8_NEGATIVE_BRANCH_EXECUTION.md\n? docs/G02_M06_A8_REMEDIATION_R1.md\n? docs/G02_M06_ABORT_DISPOSITION_D1.md\n? docs/G02_M06_ABORT_OWNER_DISPOSITION_REQUEST.md\n? docs/G02_M06_CONNECTED_REMEDIATION_R1.md\n? docs/G02_M06_CONNECTED_REMEDIATION_R1_SELF_REVIEW.md\n? docs/G02_M06_CONNECTED_SELF_REVIEW_20261208.md\n? docs/G02_M06_E1_ISOLATED_SCHEMA_ASSIGNMENT.md\n? docs/G02_M06_ISOLATED_EXECUTION_PLAN_20261208.md\n? docs/G02_M06_OPERATIONAL_ACK_EXECUTION.md\n? docs/G02_M06_T1_ISOLATED_TARGET_IMPLEMENTATION.md\n? docs/G02_M06_T1_R1_SELF_REVIEW_AND_IMPLEMENTATION.md\n? docs/G02_M06_T1_R1_TLS_SECURITY_PROPOSAL.md\n? docs/G02_SEC07_API_RUNTIME_GUARD_ASSIGNMENT.md\n? docs/G02_SEC07_API_RUNTIME_GUARD_SELF_REVIEW.md\n? docs/G02_SEC07_RUNTIME_R2_REMEDIATION.md\n? docs/PHASE5_COMPLETION_ASSIGNMENT_20261207.md\n? docs/PHASE5_COMPLETION_EXECUTION_CHECKPOINT.md\n? docs/PHASE5_CURRENT_DEPENDENCY_BLOCKERS_20261208.md\n? docs/PHASE5_FINAL_MASTER_AUTHORIZATION_20261208.md\n? docs/PHASE5_INDEPENDENT_TASK_AUDIT_20261207.md\n? docs/PHASE5_M01_B_CONFORMANCE_GAP_AUDIT.md\n? docs/PHASE5_M06_FULL_ACCEPTANCE_RECONCILIATION_20261209.md\n? docs/PHASE5_MASTER_EXECUTION_A2_PASS_20261207.md\n? docs/PHASE5_MASTER_EXECUTION_A4_R1_20261208.md\n? docs/PHASE5_MASTER_EXECUTION_ASSIGNMENT_20261207.md\n? docs/PHASE5_NATIVE_RESUMPTION_20261207.md\n? docs/PHASE5_REMAINING_DEPENDENCY_GRAPH.json\n? docs/PHASE5_REMAINING_DEPENDENCY_GRAPH.md\n? docs/PHASE5_REQUIREMENT_TRACEABILITY.json\n? docs/PHASE5_REQUIREMENT_TRACEABILITY.md\n? docs/PHASE5_SCOPE_RECONCILIATION.md\n? src/TradeCore.Infrastructure/Persistence/ApiRuntimeConnectionGuard.cs\n? src/TradeCore.Infrastructure/Persistence/G02/G02CurrentOriginalProofMigrationSql.cs\n? src/TradeCore.Infrastructure/Persistence/G02/G02IsolatedRetentionDispatchSql.cs\n? src/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdminApplicationSql.cs\n? src/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdminDeferredGuardSql.cs\n? src/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdminObserverSql.cs\n? src/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdminSqlSyntaxRemediation.cs\n? src/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdministrationSql.cs\n? src/TradeCore.Infrastructure/Persistence/G02/G02RetentionOriginalProofSql.cs\n? src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs\n? src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAdminApplication.cs\n? src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs\n? src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOriginalProof.cs\n? src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs\n? src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261208030000_G02RetentionAdministration.Designer.cs\n? src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261208030000_G02RetentionAdministration.cs\n? src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261208190000_G02CurrentOriginalProof.Designer.cs\n? src/TradeCore.Infrastructure/Persistence/G02/Migrations/20261208190000_G02CurrentOriginalProof.cs\n? tests/TradeCore.IntegrationTests/ApiRuntimeSchemaPrivilegePostgresTests.cs\n? tests/TradeCore.IntegrationTests/IsolatedApiRuntimeGuardPostgresTests.cs\n? tests/TradeCore.IntegrationTests/IsolatedM06AcceptancePrerequisitePostgresTests.cs\n? tests/TradeCore.IntegrationTests/IsolatedM06Fixture.cs\n? tests/TradeCore.IntegrationTests/IsolatedPaperTestConnectionPostgresTests.cs\n? tests/TradeCore.IntegrationTests/IsolatedRetentionAdminApplicationPostgresTests.cs\n? tests/TradeCore.IntegrationTests/IsolatedRetentionAttemptPostgresTests.cs\n? tests/TradeCore.IntegrationTests/IsolatedRetentionAuthorProbeRecoveryTests.cs\n? tests/TradeCore.IntegrationTests/IsolatedRetentionDurabilityPostgresTests.cs\n? tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAckFaultPostgresTests.cs\n? tests/TradeCore.IntegrationTests/IsolatedRetentionOutcomePostgresTests.cs\n? tests/TradeCore.UnitTests/ApiRuntimeConnectionGuardTests.cs\n? tests/TradeCore.UnitTests/G02CurrentOriginalProofMigrationTests.cs\n? tests/TradeCore.UnitTests/G02RetentionAdministrationMigrationTests.cs\n? tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs\n? tests/TradeCore.UnitTests/IsolatedRetentionAdminApplicationTests.cs\n? tests/TradeCore.UnitTests/IsolatedRetentionAttemptTests.cs\n? tests/TradeCore.UnitTests/IsolatedRetentionOriginalProofTests.cs\n? tests/TradeCore.UnitTests/IsolatedRetentionOutcomeTests.cs\n? tests/TradeCore.UnitTests/RetentionAdminDeferredGuardSqlTests.cs\n? tests/TradeCore.UnitTests/RetentionAdminFirstCommitGuardTests.cs\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "native_exit": 0,
+    "stdout": "161e7599e6c579c9bf0e09535d218d11934c8e88\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "git",
+      "branch",
+      "--show-current"
+    ],
+    "native_exit": 0,
+    "stdout": "main\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "git",
+      "log",
+      "--oneline",
+      "--decorate",
+      "-20",
+      "--all"
+    ],
+    "native_exit": 0,
+    "stdout": "161e759 (HEAD -> main) Preserve independently accepted M06 T1-R1 client policy\n839c9d6 feat: preserve independently accepted M06 application evidence code\n14a5722 feat: add independently accepted M06 administrative history rules\n902c43e feat: add independently accepted M06 committed-intent data\n650e66d docs: preserve bounded M06 operator and ADMIN contract acceptances\nc503358 (origin/main, origin/HEAD) docs: reconcile verified audit delivery and validation evidence\n3dff439 Audit engineering baseline, remediate citext acceptance, and preserve validation evidence\n40cdcbb 12_06_2026\n96cc321 up\nbbdc76e up1\ne4a52f8 Recover TradeCore checkpoint and finalize accepted offline exact settlement\n32f2fb4 fix(phase5): enforce bounded text decoding and null literal accounting\naabd55a feat(phase5): add exact EF Core/Npgsql financial provider\n9fb2c2b feat(phase5): add isolated exact financial arithmetic core\n6038a2a feat(phase5): strengthen financial precision and settlement safeguards\n1188bc4 Complete Risk Engine and Messaging\n999fd15 Complete Phase 2 Identity and Localization\n0989840 up1\ne9c0ebe Initial TradeCore project structure\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "git",
+      "diff",
+      "--stat"
+    ],
+    "native_exit": 0,
+    "stdout": " AGENTS.md                                      | 886 +++++++++++++++++++++++++\n docs/DECISIONS.md                              | 850 ++++++++++++++++++++++++\n docs/DEVELOPER_HANDOFF.md                      | 850 ++++++++++++++++++++++++\n docs/G02_M06_GAP_ANALYSIS.md                   | 362 ++++++++++\n docs/G02_M06_TEST_COVERAGE_MATRIX.md           | 362 ++++++++++\n docs/G02_TEAM_COORDINATION.md                  | 868 ++++++++++++++++++++++++\n docs/PROJECT_STATUS.md                         | 880 ++++++++++++++++++++++++\n docs/ROADMAP.md                                | 850 ++++++++++++++++++++++++\n docs/TRADECORE_CODE_GUIDE_EN.md                | 330 +++++++++\n docs/TRADECORE_CONTINUATION_CHECKPOINT.md      | 880 ++++++++++++++++++++++++\n docs/TRADECORE_DOCUMENTATION_REVIEW_EN.md      | 330 +++++++++\n docs/TRADECORE_EXECUTION_PHASES.md             | 838 +++++++++++++++++++++++\n docs/TRADECORE_PROJECT_BRIEF_FOR_CHATGPT_EN.md | 330 +++++++++\n docs/TRADECORE_PROJECT_BRIEF_FOR_CHATGPT_FA.md |  26 +\n src/TradeCore.Api/Program.cs                   |   7 +-\n 15 files changed, 8648 insertions(+), 1 deletion(-)\n",
+    "stderr": "warning: in the working copy of 'AGENTS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/G02_M06_GAP_ANALYSIS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/G02_M06_TEST_COVERAGE_MATRIX.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/G02_TEAM_COORDINATION.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/TRADECORE_CODE_GUIDE_EN.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/TRADECORE_CONTINUATION_CHECKPOINT.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/TRADECORE_DOCUMENTATION_REVIEW_EN.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/TRADECORE_EXECUTION_PHASES.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/TRADECORE_PROJECT_BRIEF_FOR_CHATGPT_EN.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/TRADECORE_PROJECT_BRIEF_FOR_CHATGPT_FA.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'src/TradeCore.Api/Program.cs', LF will be replaced by CRLF the next time Git touches it\n"
+  },
+  {
+    "args": [
+      "git",
+      "diff",
+      "--cached",
+      "--stat"
+    ],
+    "native_exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "git",
+      "ls-files",
+      "--others",
+      "--exclude-standard"
+    ],
+    "native_exit": 0,
+    "stdout": "docs/G02_M06_A1_DATA_IMPLEMENTATION.md\ndocs/G02_M06_A2_RULES_IMPLEMENTATION.md\ndocs/G02_M06_A3_APP_EVIDENCE_IMPLEMENTATION.md\ndocs/G02_M06_A4_DEFERRED_GUARDS_ASSIGNMENT.md\ndocs/G02_M06_A4_DEFERRED_GUARDS_IMPLEMENTATION.md\ndocs/G02_M06_A4_R1_ABORT_D1_INDEPENDENT_ACCEPTANCE.md\ndocs/G02_M06_A4_R1_ASSIGNMENT.md\ndocs/G02_M06_A4_R1_SELF_REVIEW_AND_PROOF.md\ndocs/G02_M06_A4_R2_RUNTIME_SYNTAX_REMEDIATION.md\ndocs/G02_M06_A4_T1_INDEPENDENT_REVIEW_STOP.md\ndocs/G02_M06_A4_T1_SELF_REVIEW.md\ndocs/G02_M06_A5_COMPOSED_APPLICATION_ASSIGNMENT.md\ndocs/G02_M06_A5_REMEDIATION_R1.md\ndocs/G02_M06_A6_OBSERVER_DISPATCH_ASSIGNMENT.md\ndocs/G02_M06_A6_REMEDIATION_R1.md\ndocs/G02_M06_A7_ONE_USE_DURABILITY_ASSIGNMENT.md\ndocs/G02_M06_A7_TRANSPORT_ACK_LOSS_PROOF.md\ndocs/G02_M06_A8_COLD_RESTORE_EXECUTION.md\ndocs/G02_M06_A8_CONTROLLED_MIGRATION_ASSIGNMENT.md\ndocs/G02_M06_A8_FRESH_BRANCH_EXECUTION.md\ndocs/G02_M06_A8_NEGATIVE_BRANCH_EXECUTION.md\ndocs/G02_M06_A8_REMEDIATION_R1.md\ndocs/G02_M06_ABORT_DISPOSITION_D1.md\ndocs/G02_M06_ABORT_OWNER_DISPOSITION_REQUEST.md\ndocs/G02_M06_CONNECTED_REMEDIATION_R1.md\ndocs/G02_M06_CONNECTED_REMEDIATION_R1_SELF_REVIEW.md\ndocs/G02_M06_CONNECTED_SELF_REVIEW_20261208.md\ndocs/G02_M06_E1_ISOLATED_SCHEMA_ASSIGNMENT.md\ndocs/G02_M06_ISOLATED_EXECUTION_PLAN_20261208.md\ndocs/G02_M06_OPERATIONAL_ACK_EXECUTION.md\ndocs/G02_M06_T1_ISOLATED_TARGET_IMPLEMENTATION.md\ndocs/G02_M06_T1_R1_SELF_REVIEW_AND_IMPLEMENTATION.md\ndocs/G02_M06_T1_R1_TLS_SECURITY_PROPOSAL.md\ndocs/G02_SEC07_API_RUNTIME_GUARD_ASSIGNMENT.md\ndocs/G02_SEC07_API_RUNTIME_GUARD_SELF_REVIEW.md\ndocs/G02_SEC07_RUNTIME_R2_REMEDIATION.md\ndocs/PHASE5_COMPLETION_ASSIGNMENT_20261207.md\ndocs/PHASE5_COMPLETION_EXECUTION_CHECKPOINT.md\ndocs/PHASE5_CURRENT_DEPENDENCY_BLOCKERS_20261208.md\ndocs/PHASE5_FINAL_MASTER_AUTHORIZATION_20261208.md\ndocs/PHASE5_INDEPENDENT_TASK_AUDIT_20261207.md\ndocs/PHASE5_M01_B_CONFORMANCE_GAP_AUDIT.md\ndocs/PHASE5_M06_FULL_ACCEPTANCE_RECONCILIATION_20261209.md\ndocs/PHASE5_MASTER_EXECUTION_A2_PASS_20261207.md\ndocs/PHASE5_MASTER_EXECUTION_A4_R1_20261208.md\ndocs/PHASE5_MASTER_EXECUTION_ASSIGNMENT_20261207.md\ndocs/PHASE5_NATIVE_RESUMPTION_20261207.md\ndocs/PHASE5_REMAINING_DEPENDENCY_GRAPH.json\ndocs/PHASE5_REMAINING_DEPENDENCY_GRAPH.md\ndocs/PHASE5_REQUIREMENT_TRACEABILITY.json\ndocs/PHASE5_REQUIREMENT_TRACEABILITY.md\ndocs/PHASE5_SCOPE_RECONCILIATION.md\nsrc/TradeCore.Infrastructure/Persistence/ApiRuntimeConnectionGuard.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/G02CurrentOriginalProofMigrationSql.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/G02IsolatedRetentionDispatchSql.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdminApplicationSql.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdminDeferredGuardSql.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdminObserverSql.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdminSqlSyntaxRemediation.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/G02RetentionAdministrationSql.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/G02RetentionOriginalProofSql.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAdminApplication.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOriginalProof.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/Migrations/20261208030000_G02RetentionAdministration.Designer.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/Migrations/20261208030000_G02RetentionAdministration.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/Migrations/20261208190000_G02CurrentOriginalProof.Designer.cs\nsrc/TradeCore.Infrastructure/Persistence/G02/Migrations/20261208190000_G02CurrentOriginalProof.cs\ntests/TradeCore.IntegrationTests/ApiRuntimeSchemaPrivilegePostgresTests.cs\ntests/TradeCore.IntegrationTests/IsolatedApiRuntimeGuardPostgresTests.cs\ntests/TradeCore.IntegrationTests/IsolatedM06AcceptancePrerequisitePostgresTests.cs\ntests/TradeCore.IntegrationTests/IsolatedM06Fixture.cs\ntests/TradeCore.IntegrationTests/IsolatedPaperTestConnectionPostgresTests.cs\ntests/TradeCore.IntegrationTests/IsolatedRetentionAdminApplicationPostgresTests.cs\ntests/TradeCore.IntegrationTests/IsolatedRetentionAttemptPostgresTests.cs\ntests/TradeCore.IntegrationTests/IsolatedRetentionAuthorProbeRecoveryTests.cs\ntests/TradeCore.IntegrationTests/IsolatedRetentionDurabilityPostgresTests.cs\ntests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAckFaultPostgresTests.cs\ntests/TradeCore.IntegrationTests/IsolatedRetentionOutcomePostgresTests.cs\ntests/TradeCore.UnitTests/ApiRuntimeConnectionGuardTests.cs\ntests/TradeCore.UnitTests/G02CurrentOriginalProofMigrationTests.cs\ntests/TradeCore.UnitTests/G02RetentionAdministrationMigrationTests.cs\ntests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs\ntests/TradeCore.UnitTests/IsolatedRetentionAdminApplicationTests.cs\ntests/TradeCore.UnitTests/IsolatedRetentionAttemptTests.cs\ntests/TradeCore.UnitTests/IsolatedRetentionOriginalProofTests.cs\ntests/TradeCore.UnitTests/IsolatedRetentionOutcomeTests.cs\ntests/TradeCore.UnitTests/RetentionAdminDeferredGuardSqlTests.cs\ntests/TradeCore.UnitTests/RetentionAdminFirstCommitGuardTests.cs\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "git",
+      "ls-remote",
+      "origin",
+      "refs/heads/main"
+    ],
+    "native_exit": 0,
+    "stdout": "c503358525ec5ae009518988a5646168a1431bae\trefs/heads/main\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "git",
+      "rev-list",
+      "--left-right",
+      "--count",
+      "HEAD...origin/main"
+    ],
+    "native_exit": 0,
+    "stdout": "5\t0\n",
+    "stderr": ""
+  },
+  {
+    "args": [
+      "git",
+      "log",
+      "--format=fuller",
+      "origin/main..HEAD"
+    ],
+    "native_exit": 0,
+    "stdout": "commit 161e7599e6c579c9bf0e09535d218d11934c8e88\nAuthor:     soroushgp <soroushgp@gmail.com>\nAuthorDate: Tue Dec 8 00:00:34 2026 +0400\nCommit:     soroushgp <soroushgp@gmail.com>\nCommitDate: Tue Dec 8 00:00:34 2026 +0400\n\n    Preserve independently accepted M06 T1-R1 client policy\n\ncommit 839c9d6c60d694461c455d9a8c2c349a8a4b18a8\nAuthor:     soroushgp <soroushgp@gmail.com>\nAuthorDate: Mon Dec 7 22:12:45 2026 +0400\nCommit:     soroushgp <soroushgp@gmail.com>\nCommitDate: Mon Dec 7 22:12:45 2026 +0400\n\n    feat: preserve independently accepted M06 application evidence code\n\ncommit 14a5722f98fff6704a503d17bae7fe9cc413046f\nAuthor:     soroushgp <soroushgp@gmail.com>\nAuthorDate: Mon Dec 7 18:31:27 2026 +0400\nCommit:     soroushgp <soroushgp@gmail.com>\nCommitDate: Mon Dec 7 18:31:27 2026 +0400\n\n    feat: add independently accepted M06 administrative history rules\n\ncommit 902c43e01c8ffc08af51634dcb05fea90b335de6\nAuthor:     soroushgp <soroushgp@gmail.com>\nAuthorDate: Mon Dec 7 18:31:25 2026 +0400\nCommit:     soroushgp <soroushgp@gmail.com>\nCommitDate: Mon Dec 7 18:31:25 2026 +0400\n\n    feat: add independently accepted M06 committed-intent data\n\ncommit 650e66d7e79fb8159a41e20905c7ccd03d175ba6\nAuthor:     soroushgp <soroushgp@gmail.com>\nAuthorDate: Mon Dec 7 18:31:24 2026 +0400\nCommit:     soroushgp <soroushgp@gmail.com>\nCommitDate: Mon Dec 7 18:31:24 2026 +0400\n\n    docs: preserve bounded M06 operator and ADMIN contract acceptances\n",
+    "stderr": ""
+  }
+]

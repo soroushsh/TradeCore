@@ -1,0 +1,14 @@
+{
+  "run": "SEC07-publish-01a25b6e",
+  "systemIdentifier": "7717328244798917380",
+  "database": "tc_sec07_r2",
+  "databaseOid": 16388,
+  "port": 55436,
+  "dataDirectory": "C:/Users/Tarahan/Documents/Codex/private-tc-sec07-publish-01a25b6e/data",
+  "serverVersion": "180007",
+  "certificateDirectory": "C:/Users/Tarahan/Documents/Codex/2026-12-07/tradecore-pg-m06-01a24d51/certificates",
+  "userSecretsId": "tradecore-m06-isolated-01a24d51",
+  "ownedPid": 9212,
+  "created_utc": "2026-12-09T15:35:08.167731+00:00",
+  "purpose": "Fresh disposable SEC07 privilege-only regressions; no financial schema/data or M06 experiment"
+}

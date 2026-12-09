@@ -1,0 +1,18 @@
+{
+  "args": [
+    "C:\\Program Files\\PostgreSQL\\18\\bin\\initdb.exe",
+    "-D",
+    "C:\\Users\\Tarahan\\Documents\\Codex\\private-tc-sec07-publish-01a25b6e\\data",
+    "-U",
+    "tradecore_m06_bootstrap",
+    "--pwfile=C:\\Users\\Tarahan\\Documents\\Codex\\private-tc-sec07-publish-01a25b6e\\bootstrap-password",
+    "--encoding=UTF8",
+    "--locale=C",
+    "--auth-local=reject",
+    "--auth-host=scram-sha-256"
+  ],
+  "utc": "2026-12-09T15:35:07.085507+00:00",
+  "native_exit": 0,
+  "stdout": "The files belonging to this database system will be owned by user \"Tarahan\".\nThis user must also own the server process.\n\nThe database cluster will be initialized with locale \"C\".\nThe default text search configuration will be set to \"english\".\n\nData page checksums are enabled.\n\ncreating directory C:/Users/Tarahan/Documents/Codex/private-tc-sec07-publish-01a25b6e/data ... ok\ncreating subdirectories ... ok\nselecting dynamic shared memory implementation ... windows\nselecting default \"max_connections\" ... 100\nselecting default \"shared_buffers\" ... 128MB\nselecting default time zone ... Asia/Dubai\ncreating configuration files ... ok\nrunning bootstrap script ... ok\nperforming post-bootstrap initialization ... ok\nsyncing data to disk ... ok\n\nSuccess. You can now start the database server using:\n\n    ^\"C^:^\\Program^ Files^\\PostgreSQL^\\18^\\bin^\\pg^_ctl^\" -D ^\"C^:^\\Users^\\Tarahan^\\Documents^\\Codex^\\private^-tc^-sec07^-publish^-01a25b6e^\\data^\" -l logfile start\n\n",
+  "stderr": ""
+}

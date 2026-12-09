@@ -1,0 +1,26 @@
+[
+  {
+    "path": "src/TradeCore.Api/Program.cs",
+    "git_blob_sha256": "ecc680246ab68d00d458920f51c82af83fecddfde71008dbb2386eb679b47a51",
+    "working_bytes_sha256": "21758fc449adff108c0aed3b7f97dde38327f21d2334a537665656f0d252a357",
+    "difference": "CRLF/LF normalization only"
+  },
+  {
+    "path": "src/TradeCore.Infrastructure/Persistence/ApiRuntimeConnectionGuard.cs",
+    "git_blob_sha256": "f438c8d2a51a17b59683ae5e6829e64aca6a3438fab25ca33b080cc359649fdf",
+    "working_bytes_sha256": "5bf7d8a5c914bfbc092f974df496d0925fd6a2863b8cd93256a00c8c05df2cea",
+    "difference": "CRLF/LF normalization only"
+  },
+  {
+    "path": "tests/TradeCore.UnitTests/ApiRuntimeConnectionGuardTests.cs",
+    "git_blob_sha256": "cb230b12edb2cd3d23da621e9c28b6eb5e5a61589c34dc0b1ec4146d914a9892",
+    "working_bytes_sha256": "cb230b12edb2cd3d23da621e9c28b6eb5e5a61589c34dc0b1ec4146d914a9892",
+    "difference": "none"
+  },
+  {
+    "path": "tests/TradeCore.IntegrationTests/ApiRuntimeSchemaPrivilegePostgresTests.cs",
+    "git_blob_sha256": "f91372bf78278ec1fe01c2c452841f51dc95480edbdf54ca25e04a1a4c143116",
+    "working_bytes_sha256": "f91372bf78278ec1fe01c2c452841f51dc95480edbdf54ca25e04a1a4c143116",
+    "difference": "none"
+  }
+]

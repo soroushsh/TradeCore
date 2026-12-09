@@ -1,0 +1,27 @@
+{
+  "args": [
+    "C:/Program Files/dotnet/dotnet.exe",
+    "test",
+    "tests/TradeCore.UnitTests/TradeCore.UnitTests.csproj",
+    "-c",
+    "Release",
+    "--no-build",
+    "--no-restore",
+    "--disable-build-servers",
+    "-m:1",
+    "-nr:false",
+    "-p:UseSharedCompilation=false",
+    "--filter",
+    "FullyQualifiedName~ApiRuntimeConnectionGuardTests",
+    "--logger",
+    "trx;LogFileName=candidate.trx",
+    "--results-directory",
+    "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-sec07-publish-01a25b6e\\candidate-validation\\offline-Release\\results"
+  ],
+  "cwd": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-sec07-publish-01a25b6e\\candidate",
+  "utc_start": "2026-12-09T15:40:51.914131+00:00",
+  "utc_end": "2026-12-09T15:40:57.945618+00:00",
+  "native_exit": 0,
+  "source_drift": false,
+  "attribution": "AUTHOR clean HEAD plus exactly four SEC07 files"
+}

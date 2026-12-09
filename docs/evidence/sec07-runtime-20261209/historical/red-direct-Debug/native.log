@@ -1,0 +1,113 @@
+Test run for E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:01.31]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_catalog", asynchronous: False) [FAIL]
+[xUnit.net 00:00:01.41]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_catalog", asynchronous: True) [FAIL]
+  Failed TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_catalog", asynchronous: False) [473 ms]
+  Error Message:
+   System.InvalidCastException : Writing values of 'System.UInt32' is not supported for parameters having no NpgsqlDbType or DataTypeName. Try setting one of these values to the expected database type..
+  Stack Trace:
+     at Npgsql.Internal.AdoSerializerHelpers.<GetTypeInfoForWriting>g__ThrowWritingNotSupported|1_0(Type type, PgSerializerOptions options, Nullable`1 pgTypeId, Nullable`1 npgsqlDbType, Exception inner)
+   at Npgsql.Internal.AdoSerializerHelpers.GetTypeInfoForWriting(Type type, Nullable`1 pgTypeId, PgSerializerOptions options, Nullable`1 npgsqlDbType)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options, IDbTypeResolver dbTypeResolver)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(ReloadableState reloadableState, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteScalar(Boolean async, CancellationToken cancellationToken)
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertIdentityAsync(NpgsqlConnection db, String login) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 230
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertIdentityAsync(NpgsqlConnection db, String login) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 230
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.VerifiedAdminAsync() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 208
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.VerifiedAdminAsync() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 209
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 33
+--- End of stack trace from previous location ---
+  Failed TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_catalog", asynchronous: True) [95 ms]
+  Error Message:
+   System.InvalidCastException : Writing values of 'System.UInt32' is not supported for parameters having no NpgsqlDbType or DataTypeName. Try setting one of these values to the expected database type..
+  Stack Trace:
+     at Npgsql.Internal.AdoSerializerHelpers.<GetTypeInfoForWriting>g__ThrowWritingNotSupported|1_0(Type type, PgSerializerOptions options, Nullable`1 pgTypeId, Nullable`1 npgsqlDbType, Exception inner)
+   at Npgsql.Internal.AdoSerializerHelpers.GetTypeInfoForWriting(Type type, Nullable`1 pgTypeId, PgSerializerOptions options, Nullable`1 npgsqlDbType)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options, IDbTypeResolver dbTypeResolver)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(ReloadableState reloadableState, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteScalar(Boolean async, CancellationToken cancellationToken)
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertIdentityAsync(NpgsqlConnection db, String login) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 230
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertIdentityAsync(NpgsqlConnection db, String login) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 230
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.VerifiedAdminAsync() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 208
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.VerifiedAdminAsync() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 209
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 33
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:01.51]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "information_schema", asynchronous: False) [FAIL]
+[xUnit.net 00:00:01.74]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_toast", asynchronous: False) [FAIL]
+[xUnit.net 00:00:01.83]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_toast", asynchronous: True) [FAIL]
+[xUnit.net 00:00:01.93]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "information_schema", asynchronous: True) [FAIL]
+  Failed TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "information_schema", asynchronous: False) [98 ms]
+  Error Message:
+   System.InvalidCastException : Writing values of 'System.UInt32' is not supported for parameters having no NpgsqlDbType or DataTypeName. Try setting one of these values to the expected database type..
+  Stack Trace:
+     at Npgsql.Internal.AdoSerializerHelpers.<GetTypeInfoForWriting>g__ThrowWritingNotSupported|1_0(Type type, PgSerializerOptions options, Nullable`1 pgTypeId, Nullable`1 npgsqlDbType, Exception inner)
+   at Npgsql.Internal.AdoSerializerHelpers.GetTypeInfoForWriting(Type type, Nullable`1 pgTypeId, PgSerializerOptions options, Nullable`1 npgsqlDbType)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options, IDbTypeResolver dbTypeResolver)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(ReloadableState reloadableState, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteScalar(Boolean async, CancellationToken cancellationToken)
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertIdentityAsync(NpgsqlConnection db, String login) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 230
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertIdentityAsync(NpgsqlConnection db, String login) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 230
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.VerifiedAdminAsync() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 208
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.VerifiedAdminAsync() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 209
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 33
+--- End of stack trace from previous location ---
+  Failed TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_toast", asynchronous: False) [229 ms]
+  Error Message:
+   System.InvalidCastException : Writing values of 'System.UInt32' is not supported for parameters having no NpgsqlDbType or DataTypeName. Try setting one of these values to the expected database type..
+  Stack Trace:
+     at Npgsql.Internal.AdoSerializerHelpers.<GetTypeInfoForWriting>g__ThrowWritingNotSupported|1_0(Type type, PgSerializerOptions options, Nullable`1 pgTypeId, Nullable`1 npgsqlDbType, Exception inner)
+   at Npgsql.Internal.AdoSerializerHelpers.GetTypeInfoForWriting(Type type, Nullable`1 pgTypeId, PgSerializerOptions options, Nullable`1 npgsqlDbType)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options, IDbTypeResolver dbTypeResolver)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(ReloadableState reloadableState, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteScalar(Boolean async, CancellationToken cancellationToken)
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertIdentityAsync(NpgsqlConnection db, String login) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 230
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertIdentityAsync(NpgsqlConnection db, String login) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 230
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.VerifiedAdminAsync() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 208
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.VerifiedAdminAsync() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 209
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 33
+--- End of stack trace from previous location ---
+  Failed TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_toast", asynchronous: True) [93 ms]
+  Error Message:
+   System.InvalidCastException : Writing values of 'System.UInt32' is not supported for parameters having no NpgsqlDbType or DataTypeName. Try setting one of these values to the expected database type..
+  Stack Trace:
+     at Npgsql.Internal.AdoSerializerHelpers.<GetTypeInfoForWriting>g__ThrowWritingNotSupported|1_0(Type type, PgSerializerOptions options, Nullable`1 pgTypeId, Nullable`1 npgsqlDbType, Exception inner)
+   at Npgsql.Internal.AdoSerializerHelpers.GetTypeInfoForWriting(Type type, Nullable`1 pgTypeId, PgSerializerOptions options, Nullable`1 npgsqlDbType)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options, IDbTypeResolver dbTypeResolver)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(ReloadableState reloadableState, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteScalar(Boolean async, CancellationToken cancellationToken)
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertIdentityAsync(NpgsqlConnection db, String login) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 230
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertIdentityAsync(NpgsqlConnection db, String login) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 230
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.VerifiedAdminAsync() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 208
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.VerifiedAdminAsync() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 209
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 33
+--- End of stack trace from previous location ---
+  Failed TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "information_schema", asynchronous: True) [94 ms]
+  Error Message:
+   System.InvalidCastException : Writing values of 'System.UInt32' is not supported for parameters having no NpgsqlDbType or DataTypeName. Try setting one of these values to the expected database type..
+  Stack Trace:
+     at Npgsql.Internal.AdoSerializerHelpers.<GetTypeInfoForWriting>g__ThrowWritingNotSupported|1_0(Type type, PgSerializerOptions options, Nullable`1 pgTypeId, Nullable`1 npgsqlDbType, Exception inner)
+   at Npgsql.Internal.AdoSerializerHelpers.GetTypeInfoForWriting(Type type, Nullable`1 pgTypeId, PgSerializerOptions options, Nullable`1 npgsqlDbType)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options, IDbTypeResolver dbTypeResolver)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(ReloadableState reloadableState, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteScalar(Boolean async, CancellationToken cancellationToken)
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertIdentityAsync(NpgsqlConnection db, String login) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 230
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertIdentityAsync(NpgsqlConnection db, String login) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 230
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.VerifiedAdminAsync() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 208
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.VerifiedAdminAsync() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 209
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 33
+--- End of stack trace from previous location ---
+Results File: C:\Users\Tarahan\Documents\Codex\2026-12-09\tc-sec07-r2\runtime-guard-validation\red-direct-Debug\results\author.trx
+
+Failed!  - Failed:     6, Passed:     0, Skipped:     0, Total:     6, Duration: 1 s - TradeCore.IntegrationTests.dll (net10.0)

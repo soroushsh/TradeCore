@@ -1,0 +1,312 @@
+# TRADECORE — SEC07-R1 REMEDIATION DIRECTIVE
+
+**Priority:** P2 — Security  
+**Repository:** E:\Development\TradeCore  
+**Branch:** main  
+**Target:** ApiRuntimeConnectionGuard.cs  
+**Finding:** SEC07-RUNTIME-IR-01  
+**Date:** 2026-12-09
+
+## 1. مأموریت
+
+اصلاح دقیق یافته امنیتی SEC07-R1، افزودن Regression Test، اجرای اعتبارسنجی Debug و Release، ثبت شواهد، Commit و Push ایمن به origin/main.
+
+مالک پروژه اجازه Commit و Push تغییرات مهندسی معتبر را صادر کرده است.
+
+این مأموریت باید مستقل و بدون درخواست گزارش دستی از مالک اجرا شود.
+
+## 2. مرحله صفر — بررسی وضعیت و حفاظت از تغییرات
+
+قبل از هرگونه تغییر:
+
+1. مسیر Repository را تأیید کن.
+2. وضعیت کامل Git را ثبت کن:
+   - HEAD
+   - Branch
+   - origin/main
+   - تعداد Commitهای Ahead و Behind
+   - Modified tracked files
+   - Untracked files
+   - Staged changes
+   - تمام Commitهای محلی منتشرنشده
+
+دستورات اولیه:
+
+```powershell
+git status --porcelain=v2 --branch
+git rev-parse HEAD
+git branch --show-current
+git log --oneline --decorate -20 --all
+git diff --stat
+git diff --cached --stat
+git ls-files --others --exclude-standard
+git ls-remote origin refs/heads/main
+```
+
+سپس وضعیت Remote را با Fetch ایمن بررسی کن.
+
+Snapshot قبلی گزارش‌شده:
+
+- Local HEAD: `161e7599e6c579c9bf0e09535d218d11934c8e88`
+- Remote main: `c503358525ec5ae009518988a5646168a1431bae`
+- پنج Commit محلی جلوتر
+- ۱۴ فایل tracked تغییرکرده
+- تعداد زیادی فایل Untracked
+
+این اطلاعات تاریخی هستند و باید دوباره بررسی شوند.
+
+**ممنوع:**
+
+- git reset --hard
+- git clean
+- Force Push
+- حذف تغییرات قبلی Codex
+- Stash کردن کورکورانه
+- git add -A
+- بازنویسی Commitهای قبلی
+
+تمام تغییرات قبلی باید حفظ شوند.
+
+## 3. بررسی مالکیت Slot
+
+شناسه Slot گزارش‌شده:
+
+`01a24d51-3d5c-7d30-b580-00038cfcc1aa`
+
+وضعیت واقعی Slot، مالک فعلی و نبود عملیات هم‌زمان را بررسی کن.
+
+بررسی موارد زیر ضروری است:
+
+- فعال نبودن Author یا Reviewer دیگر
+- نبود عملیات هم‌زمان روی Repository
+- نبود Build یا Test فعال متعلق به عملیات دیگر
+- نبود Testhost یا Migration نیمه‌تمام
+- نبود تراکنش دیتابیس مرتبط با مأموریت قبلی
+
+اگر مالکیت Slot یا نبود عملیات هم‌زمان قابل تأیید نیست، هیچ تغییری ایجاد نکن و علت توقف را مستند کن.
+
+## 4. بازیابی اسناد SEC07
+
+تمام فایل‌های زیر را پیدا و مطالعه کن:
+
+- گزارش اصلی SEC07-R1
+- گزارش Independent Reviewer
+- Source Snapshot بررسی‌شده
+- Test Evidence
+- Remediationهای قبلی مرتبط
+- گزارش‌های مالکیت Slot
+
+فایل زیر را پیدا کن:
+
+`ApiRuntimeConnectionGuard.cs`
+
+از جست‌وجوی سراسری Repository استفاده کن:
+
+```powershell
+rg --files -g "*ApiRuntimeConnectionGuard*"
+rg --files -g "*SEC07*"
+rg -n "SEC07-RUNTIME-IR-01|ApiRuntimeConnectionGuard|information_schema" src tests docs
+```
+
+فایل اصلی، نسخه بررسی‌شده Reviewer و تست‌های مرتبط را با یکدیگر تطبیق بده.
+
+همچنین این مستندات را مطالعه کن:
+
+- AGENTS.md
+- docs/PROJECT_STATUS.md
+- docs/TRADECORE_CONTINUATION_CHECKPOINT.md
+- docs/TRADECORE_PROJECT_BRIEF_FOR_CHATGPT_EN.md
+- docs/TRADECORE_EXECUTION_PHASES.md
+- docs/TRADECORE_MASTER_REQUIREMENTS.md
+- docs/G02_M06_GAP_ANALYSIS.md
+- docs/G02_M06_TEST_COVERAGE_MATRIX.md
+
+در صورت نبود Source یا گزارش اصلی SEC07، هیچ چیزی را حدس نزن و مأموریت را متوقف کن.
+
+## 5. شرح دقیق ایراد امنیتی
+
+Finding:
+
+`SEC07-RUNTIME-IR-01`
+
+Severity:
+
+`P2`
+
+Location:
+
+`ApiRuntimeConnectionGuard.cs:106`
+
+مشکل:
+
+در بررسی CREATE privilege، Schemaهای زیر از بررسی کنار گذاشته شده‌اند:
+
+- information_schema
+- Schemaهایی با پیشوند pg_
+
+در نتیجه ممکن است Login دارای مجوز مستقیم CREATE روی یکی از این Schemaها، اشتباهاً از Guard عبور کند.
+
+Reviewer این ایراد را به‌صورت Static Finding گزارش کرده است؛ آزمایش واقعی PostgreSQL privilege هنوز اثبات نشده است.
+
+آمار گزارش Reviewer:
+
+- ۱۸ Unit Test
+- ۹ Integration Test
+- Debug و Release
+- بدون Failure
+- بدون Skip
+- بدون Source Drift
+
+این نتایج را با گزارش و شواهد اصلی تطبیق بده.
+
+## 6. تحلیل قبل از اصلاح
+
+قبل از تغییر کد:
+
+1. Query واقعی PostgreSQL را بررسی کن.
+2. منطق استخراج Schemaها را مشخص کن.
+3. منطق ارزیابی CREATE privilege را بررسی کن.
+4. دلیل وجود Exclusionهای فعلی را پیدا کن.
+5. تفاوت Direct و Effective/Inherited privilege را بررسی کن.
+6. بررسی کن تغییر پیشنهادی باعث False Positive برای Loginهای مجاز نشود.
+
+هدف این است که هیچ Schema صرفاً به دلیل نام `information_schema` یا پیشوند `pg_` از بررسی امنیتی حذف نشود.
+
+منطق را بدون بررسی حذف نکن؛ کوچک‌ترین اصلاح صحیح را انتخاب کن.
+
+## 7. Regression Tests
+
+حداقل تست‌های زیر باید اضافه یا اصلاح شوند:
+
+| سناریو | انتظار |
+|---|---|
+| CREATE مستقیم روی information_schema | عبور اشتباه از Guard ممنوع |
+| CREATE مستقیم روی Schema دارای پیشوند pg_ | عبور اشتباه ممنوع |
+| CREATE روی Schema معمولی | شناسایی صحیح |
+| Login بدون CREATE privilege | رفتار صحیح قبلی حفظ شود |
+| Login مجاز | False Positive ایجاد نشود |
+| چند Schema با ترکیب مجوزها | نتیجه صحیح و قطعی |
+
+تست‌ها باید رفتار واقعی Guard را اثبات کنند، نه صرفاً وجود یک عبارت در Source را.
+
+اگر اثبات واقعی privilege نیازمند CREATE ROLE یا GRANT است:
+
+- ابتدا یک طرح آزمایش ایزوله تهیه کن.
+- از دیتابیس Production یا نقش‌های موجود استفاده نکن.
+- هیچ Role یا Permission موجودی را تغییر نده.
+- قبل از اجرای عملیات DDL یا Grant، محدودیت‌ها و نیاز به مجوز را گزارش کن.
+- آزمایش باید در محیط کاملاً مستقل و Synthetic باشد.
+
+تست‌های قبلی نباید حذف یا تضعیف شوند.
+
+## 8. محدودیت Scope
+
+تغییرات فقط به موارد زیر محدود باشند:
+
+- ApiRuntimeConnectionGuard
+- Unit Testهای مستقیم مرتبط
+- Integration Testهای مجاز و مرتبط
+- گزارش Remediation مربوط به SEC07
+- مستندات ضروری وضعیت پروژه
+
+به موارد زیر دست نزن:
+
+- قراردادهای پذیرفته‌شده M05
+- Migrationهای موجود
+- معماری M06
+- Financial Execution
+- Slot10
+- Account Holds
+- UNKNOWN handling
+- سایر Guardهای نامرتبط
+- قابلیت‌های پذیرفته‌شده قبلی
+
+هیچ Migration یا Financial Activation انجام نده.
+
+## 9. اعتبارسنجی
+
+پس از اصلاح:
+
+1. Build Debug
+2. Build Release
+3. Unit Tests مرتبط
+4. Integration Tests مجاز
+5. Regression Tests
+6. بررسی Source Drift
+7. بررسی Scope تغییرات
+8. بررسی عدم تغییر قراردادهای قبلی
+
+تست‌های WITHHELD نباید اجرا شوند.
+
+نتایج باید با Native Exit Code، تعداد Passed/Failed/Skipped و فایل‌های TRX ثبت شوند.
+
+هیچ نتیجه‌ای را بر اساس خروجی ناقص یا ادعای ابزار PASS اعلام نکن.
+
+## 10. گزارش Remediation
+
+یک گزارش مستقل تهیه کن که شامل موارد زیر باشد:
+
+- شرح Finding اصلی
+- Root Cause
+- منطق قبل و بعد
+- Source Delta
+- فایل‌های تغییرکرده
+- تست‌های جدید
+- نتایج Debug و Release
+- Integration Evidence
+- موارد آزمایش‌نشده
+- محدودیت‌های باقی‌مانده
+- SHA-256 فایل‌های مهم
+- Commit SHA
+
+گزارش Reviewer اصلی و شواهد خام قبلی باید بدون تغییر حفظ شوند.
+
+## 11. Commit و Push
+
+پس از موفقیت اعتبارسنجی:
+
+1. Git Status را مجدداً بررسی کن.
+2. فقط فایل‌های متعلق به این مأموریت را Stage کن.
+3. Diff کامل را بررسی کن.
+4. تغییرات نامرتبط را وارد Commit نکن.
+5. Commit مستقل با پیام معنادار بساز.
+6. Remote را دوباره Fetch کن.
+7. اگر Remote جلوتر رفته است، توقف و تطبیق ایمن انجام بده.
+8. فقط Fast-forward Push مجاز است.
+9. Force Push ممنوع است.
+10. SHA نهایی را مستقیماً از GitHub تأیید کن.
+
+## 12. Independent Re-review
+
+پس از Push، بسته Freeze‌شده جدید را برای Independent Reviewer آماده کن.
+
+نویسنده اصلاح اجازه صدور پذیرش مستقل ندارد.
+
+Reviewer باید:
+
+- Source نهایی را مستقلاً بررسی کند.
+- Regression Testها را بررسی و اجرا کند.
+- سناریوهای privilege را ارزیابی کند.
+- نبود Source Drift را تأیید کند.
+- نتیجه مستقل صادر کند.
+
+اگر Reviewer نتیجه REQUEST CHANGES صادر کرد، همان ایراد باید پیش از ادامه اصلاح شود.
+
+**SEC07-R1 فقط با Independent PASS بسته می‌شود.**
+
+## 13. گزارش نهایی
+
+گزارش کوتاه نهایی باید شامل این موارد باشد:
+
+1. اقدامات انجام‌شده
+2. فایل‌های تغییرکرده
+3. تست‌های اجراشده و نتایج
+4. Commit SHA
+5. وضعیت Push
+6. وضعیت Independent Review
+7. موارد باز
+8. اقدام بعدی
+
+تمام شواهد و گزارش‌ها را در Repository حفظ کن.
+
+**هدف: رفع واقعی SEC07-R1 بدون Regression و بدون دست‌زدن به بخش‌های پذیرفته‌شده TradeCore.**

@@ -1,3 +1,13 @@
+## SEC07 publication under new owner directive — 9 December 2026
+
+New explicit SEC07-R1 remediation/commit/push directive authorizes this publication by chat01a25b6e-33a2-7751-9fd4-881ae0af4696. Prior author01a24d51 and same reviewer01a23df8 were actually completed/inactive; R2 package COMPLETE/RELEASED and all581 incoming bytes matched before acquisition. No parallel writer/reviewer/validator, original cluster operation, migration or financial operation. Earlier no-commit instruction is superseded only for this bounded authorized publication. Historical frozen evidence remains unchanged.
+
+All-namespace ownership/effective-CREATE production correction retained exactly. Added ordinary direct-CREATE and mixed-schema sync/async regressions. Current AUTHOR Debug/Release each: solution build0warnings/0errors,18unit+28integration(26actualPG+2API),failed0/skipped0/native0/sourceDrift0/equal maps. Clean HEAD plus exactly four SEC07 files separately builds and passes18unit+2API each without uncommitted M06 dependencies. Fresh synthetic system7717328244798917380/owned55436 is normally stopped; accepted M06 and prior R2 clusters stayed stopped/byte-exact. Effective catalog restored; strict raw audit failure retained because pg_toast null ACL materialized as PostgreSQL acldefault (read-only equality confirmed). No false raw-byte equality claim.
+
+Publication/source commits and remote verification are recorded in docs/evidence/sec07-runtime-20261209/PUBLICATION.json; detailed scope, exact commands/TRX/hashes and outstanding acceptance in docs/G02_SEC07_RUNTIME_PUBLICATION_20261209.md. Only SEC07 source/tests/evidence and this new notice are staged; earlier unrelated tracked/untracked work is preserved. Genuine same-reviewer R2 independent PASS remains PENDING; no automatic dispatch/new reviewer. Follow the new package's actual FINALIZATION COMPLETE/RELEASED marker and HUMAN MANUAL review request. Full M06/SEC07/SEC08/M11/G02/Phase5 remain NOT ACCEPTED; restricted experiments unexecuted, predecessor gates unchanged, no G03/Phase6/live finance or schedule change.
+
+---
+
 # Project status - post-delivery reconciliation
 
 6 December 2026 (Asia/Dubai). This notice supersedes the pre-delivery Git status in the preserved snapshot below. Engineering implementation and acceptance dispositions are unchanged.

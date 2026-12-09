@@ -1,0 +1,1126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="d02e68cd-3fac-41a2-8a94-77bd6b45e042" name="Tarahan@DESKTOP-K2AQRG4 2026-12-09 19:20:14" runUser="DESKTOP-K2AQRG4\Tarahan" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-09T19:20:14.8587223+04:00" queuing="2026-12-09T19:20:14.8587228+04:00" start="2026-12-09T19:20:09.3305377+04:00" finish="2026-12-09T19:20:24.4036761+04:00" />
+  <TestSettings name="default" id="3822c12c-f1fc-4bc3-9ac7-1e7e68560830">
+    <Deployment runDeploymentRoot="Tarahan_DESKTOP-K2AQRG4_2026-12-09_19_20_14" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="ec86140e-72cb-48de-b6ee-9ca6cec1dfb8" testId="645582a1-a5a2-8ef1-b693-127c39f1f7b4" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.InheritedAndSetOnlySchemaAuthorityAreRejected(inherit: True, asynchronous: False)" computerName="DESKTOP-K2AQRG4" duration="00:00:01.1690661" startTime="2026-12-09T19:20:14.8386059+04:00" endTime="2026-12-09T19:20:15.9830336+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ec86140e-72cb-48de-b6ee-9ca6cec1dfb8" />
+    <UnitTestResult executionId="6e5cd4dc-19af-4f2e-8e39-f33865d626b9" testId="ebd5bc91-d8fc-3e16-2d2d-1bd04c036475" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: &quot;pg_toast&quot;, asynchronous: False)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.2896345" startTime="2026-12-09T19:20:22.6912056+04:00" endTime="2026-12-09T19:20:22.9809582+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6e5cd4dc-19af-4f2e-8e39-f33865d626b9">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Throws() Failure: Exception type was not an exact match&#xD;
+Expected: typeof(System.InvalidOperationException)&#xD;
+Actual:   typeof(Npgsql.PostgresException)&#xD;
+---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 45&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 47&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 48&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.Open()&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.&lt;&gt;c__DisplayClass11_1.&lt;AssertRuntimeAndReadinessAsync&gt;b__1() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 158</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="18697880-02f5-4713-bbfc-efba672606e2" testId="d6ddd194-8775-15dc-e902-6d37b2b89509" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(asynchronous: False)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.2742650" startTime="2026-12-09T19:20:23.7428387+04:00" endTime="2026-12-09T19:20:24.0171717+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="18697880-02f5-4713-bbfc-efba672606e2">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Throws() Failure: Exception type was not an exact match&#xD;
+Expected: typeof(System.InvalidOperationException)&#xD;
+Actual:   typeof(Npgsql.PostgresException)&#xD;
+---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 135&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 137&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 138&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.Open()&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.&lt;&gt;c__DisplayClass11_1.&lt;AssertRuntimeAndReadinessAsync&gt;b__1() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 158</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="aea2f97c-3743-4624-811f-359b75104eb8" testId="31050558-ab07-84b9-ad5a-1eec3a3fdf87" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: &quot;pg_toast&quot;, asynchronous: True)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.4291693" startTime="2026-12-09T19:20:22.9830330+04:00" endTime="2026-12-09T19:20:23.4122387+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aea2f97c-3743-4624-811f-359b75104eb8">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Throws() Failure: Exception type was not an exact match&#xD;
+Expected: typeof(System.InvalidOperationException)&#xD;
+Actual:   typeof(Npgsql.PostgresException)&#xD;
+---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 45&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 47&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 48&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="59c687ba-5e57-409e-b564-1db9b8a930bf" testId="d57560c0-0f04-a9c0-e2fc-7f75126e3e24" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(asynchronous: True)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.3010371" startTime="2026-12-09T19:20:24.0206671+04:00" endTime="2026-12-09T19:20:24.3203966+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="59c687ba-5e57-409e-b564-1db9b8a930bf">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Throws() Failure: Exception type was not an exact match&#xD;
+Expected: typeof(System.InvalidOperationException)&#xD;
+Actual:   typeof(Npgsql.PostgresException)&#xD;
+---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 135&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 137&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 138&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="aeee0b31-b2fe-4f38-ae2c-591b30f906fc" testId="55acd207-3a05-0eab-15f3-d6b0a4871676" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: &quot;pg_catalog&quot;, asynchronous: False)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.2977871" startTime="2026-12-09T19:20:21.7235269+04:00" endTime="2026-12-09T19:20:22.0229142+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aeee0b31-b2fe-4f38-ae2c-591b30f906fc">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Throws() Failure: Exception type was not an exact match&#xD;
+Expected: typeof(System.InvalidOperationException)&#xD;
+Actual:   typeof(Npgsql.PostgresException)&#xD;
+---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 45&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 47&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 48&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.Open()&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.&lt;&gt;c__DisplayClass11_1.&lt;AssertRuntimeAndReadinessAsync&gt;b__1() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 158</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="e1a805c0-a420-499c-8cde-85d452d0e718" testId="554c92e6-8c61-4db1-e9ae-015f87dfa9d8" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(asynchronous: False)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.2576849" startTime="2026-12-09T19:20:19.0927752+04:00" endTime="2026-12-09T19:20:19.3501193+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e1a805c0-a420-499c-8cde-85d452d0e718">
+      <Output>
+        <ErrorInfo>
+          <Message>Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.Open()&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 150&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 58&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 58&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="6a7f3703-c52d-4b4f-a160-d36e7a50f4a6" testId="cebd1c05-6474-f8e5-506c-369f78a0554b" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(asynchronous: True)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.7322506" startTime="2026-12-09T19:20:17.6901432+04:00" endTime="2026-12-09T19:20:18.4567570+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6a7f3703-c52d-4b4f-a160-d36e7a50f4a6">
+      <Output>
+        <ErrorInfo>
+          <Message>Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 150&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 74&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 74&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="da0bac06-0d27-41c5-9902-4d733e8c66bd" testId="60e99aac-2860-ee7d-4c56-197b874373c3" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.InheritedAndSetOnlySchemaAuthorityAreRejected(inherit: True, asynchronous: True)" computerName="DESKTOP-K2AQRG4" duration="00:00:03.4269941" startTime="2026-12-09T19:20:11.3707279+04:00" endTime="2026-12-09T19:20:14.8119517+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="da0bac06-0d27-41c5-9902-4d733e8c66bd" />
+    <UnitTestResult executionId="1017441d-5a2b-4ec7-b57e-12ac8dcf5aa1" testId="848ff558-2221-ad10-3830-6f4cf87c46fe" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(asynchronous: False)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.5938820" startTime="2026-12-09T19:20:18.4725212+04:00" endTime="2026-12-09T19:20:19.0905200+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1017441d-5a2b-4ec7-b57e-12ac8dcf5aa1">
+      <Output>
+        <ErrorInfo>
+          <Message>Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.Open()&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 150&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 74&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 74&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="67b5f4d0-542a-4c98-bab4-1769d6f39fa8" testId="959469c7-7d71-2534-41cb-e2eea26fa652" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(revokeCreate: False, asynchronous: False)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.3608255" startTime="2026-12-09T19:20:19.6222264+04:00" endTime="2026-12-09T19:20:19.9834925+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="67b5f4d0-542a-4c98-bab4-1769d6f39fa8">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Throws() Failure: Exception type was not an exact match&#xD;
+Expected: typeof(System.InvalidOperationException)&#xD;
+Actual:   typeof(Npgsql.PostgresException)&#xD;
+---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 119&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 121&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 122&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.Open()&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.&lt;&gt;c__DisplayClass11_1.&lt;AssertRuntimeAndReadinessAsync&gt;b__1() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 158</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="8328cad3-fa8e-43d1-9b67-a5645ab8017b" testId="41e31339-2bee-430f-fc36-484069693816" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.ServiceMembershipCannotBeUsedAsApiRuntime(asynchronous: True)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.4208173" startTime="2026-12-09T19:20:21.3021618+04:00" endTime="2026-12-09T19:20:21.7232757+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8328cad3-fa8e-43d1-9b67-a5645ab8017b" />
+    <UnitTestResult executionId="0669cd05-44bb-4ca8-910c-a6782bb58562" testId="b0b8b50f-7329-6b73-2324-20199a093b6c" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: &quot;pg_catalog&quot;, asynchronous: True)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.2747754" startTime="2026-12-09T19:20:22.0249467+04:00" endTime="2026-12-09T19:20:22.2998490+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0669cd05-44bb-4ca8-910c-a6782bb58562">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Throws() Failure: Exception type was not an exact match&#xD;
+Expected: typeof(System.InvalidOperationException)&#xD;
+Actual:   typeof(Npgsql.PostgresException)&#xD;
+---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 45&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 47&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 48&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0a5c67bb-878a-45ed-a9f5-822b02e0e2a7" testId="2649bb08-9714-29f8-1813-db25807e472d" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.ServiceMembershipCannotBeUsedAsApiRuntime(asynchronous: False)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.4342852" startTime="2026-12-09T19:20:20.8689565+04:00" endTime="2026-12-09T19:20:21.3019757+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0a5c67bb-878a-45ed-a9f5-822b02e0e2a7" />
+    <UnitTestResult executionId="e9026816-4af8-4f39-9fe2-539c81949352" testId="022a6fad-b822-6803-9cb9-5add09f81747" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(revokeCreate: True, asynchronous: True)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.3657949" startTime="2026-12-09T19:20:20.2419104+04:00" endTime="2026-12-09T19:20:20.6082262+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e9026816-4af8-4f39-9fe2-539c81949352">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Throws() Failure: Exception type was not an exact match&#xD;
+Expected: typeof(System.InvalidOperationException)&#xD;
+Actual:   typeof(Npgsql.PostgresException)&#xD;
+---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 119&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 121&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 122&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="48c8d5f4-ab43-4e65-9c36-a8d2e39807c9" testId="cd337447-f77e-bb4c-e4ed-d98c217270da" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: &quot;information_schema&quot;, asynchronous: False)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.3862822" startTime="2026-12-09T19:20:22.3014367+04:00" endTime="2026-12-09T19:20:22.6892983+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="48c8d5f4-ab43-4e65-9c36-a8d2e39807c9">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Throws() Failure: Exception type was not an exact match&#xD;
+Expected: typeof(System.InvalidOperationException)&#xD;
+Actual:   typeof(Npgsql.PostgresException)&#xD;
+---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 45&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 47&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 48&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.Open()&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.&lt;&gt;c__DisplayClass11_1.&lt;AssertRuntimeAndReadinessAsync&gt;b__1() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 158</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0e83fd5d-ab03-422e-8061-be83bb38fa4b" testId="50600add-322c-300a-bdcf-222b4aae1ee4" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(asynchronous: True)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.2678961" startTime="2026-12-09T19:20:19.3531993+04:00" endTime="2026-12-09T19:20:19.6204277+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0e83fd5d-ab03-422e-8061-be83bb38fa4b">
+      <Output>
+        <ErrorInfo>
+          <Message>Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 150&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 58&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 58&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="486287d3-b0ec-4099-b061-0b5689b3f213" testId="733bca27-3463-9a21-e685-80dd9076139c" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(revokeCreate: True, asynchronous: False)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.2537599" startTime="2026-12-09T19:20:19.9866440+04:00" endTime="2026-12-09T19:20:20.2395628+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="486287d3-b0ec-4099-b061-0b5689b3f213">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Throws() Failure: Exception type was not an exact match&#xD;
+Expected: typeof(System.InvalidOperationException)&#xD;
+Actual:   typeof(Npgsql.PostgresException)&#xD;
+---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 119&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 121&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 122&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.Open()&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+   at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.&lt;&gt;c__DisplayClass11_1.&lt;AssertRuntimeAndReadinessAsync&gt;b__1() in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 158</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="d2995861-a3b4-44f6-8acd-884161e5a7a5" testId="05fa596e-9e20-5c0b-957d-19e056f5d7e6" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(revokeCreate: False, asynchronous: True)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.2567831" startTime="2026-12-09T19:20:20.6097939+04:00" endTime="2026-12-09T19:20:20.8671676+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d2995861-a3b4-44f6-8acd-884161e5a7a5">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Throws() Failure: Exception type was not an exact match&#xD;
+Expected: typeof(System.InvalidOperationException)&#xD;
+Actual:   typeof(Npgsql.PostgresException)&#xD;
+---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 119&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 121&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 122&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a4ee5df8-8575-4d67-921d-a6b700fc42ab" testId="8f40fe2c-c6e1-c89d-4219-bc7addd7b724" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.InheritedAndSetOnlySchemaAuthorityAreRejected(inherit: False, asynchronous: False)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.8055411" startTime="2026-12-09T19:20:16.8815008+04:00" endTime="2026-12-09T19:20:17.6871606+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a4ee5df8-8575-4d67-921d-a6b700fc42ab" />
+    <UnitTestResult executionId="8dcf9542-4cc6-47dd-b40b-b119313a3d77" testId="12f3913b-b2e7-699b-be59-6f9a29377456" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: &quot;information_schema&quot;, asynchronous: True)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.3262756" startTime="2026-12-09T19:20:23.4141547+04:00" endTime="2026-12-09T19:20:23.7409472+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8dcf9542-4cc6-47dd-b40b-b119313a3d77">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Throws() Failure: Exception type was not an exact match&#xD;
+Expected: typeof(System.InvalidOperationException)&#xD;
+Actual:   typeof(Npgsql.PostgresException)&#xD;
+---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+&#xD;
+DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.</Message>
+          <StackTrace>   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 156&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 162&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 163&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 45&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 47&#xD;
+   at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous) in E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs:line 48&#xD;
+--- End of stack trace from previous location ---&#xD;
+----- Inner Stack Trace -----&#xD;
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+   at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="7bc48857-0d8b-4a12-8e94-4dfc84e4a0e2" testId="46372f8b-617e-3fe6-d507-658ed619fb4a" testName="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.InheritedAndSetOnlySchemaAuthorityAreRejected(inherit: False, asynchronous: True)" computerName="DESKTOP-K2AQRG4" duration="00:00:00.8974579" startTime="2026-12-09T19:20:15.9851032+04:00" endTime="2026-12-09T19:20:16.8810434+04:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7bc48857-0d8b-4a12-8e94-4dfc84e4a0e2" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(asynchronous: True)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="d57560c0-0f04-a9c0-e2fc-7f75126e3e24">
+      <Execution id="59c687ba-5e57-409e-b564-1db9b8a930bf" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="PublicCreateOnExcludedNamespaceIsEffectiveAuthority" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: &quot;pg_toast&quot;, asynchronous: True)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="31050558-ab07-84b9-ad5a-1eec3a3fdf87">
+      <Execution id="aea2f97c-3743-4624-811f-359b75104eb8" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(asynchronous: True)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="cebd1c05-6474-f8e5-506c-369f78a0554b">
+      <Execution id="6a7f3703-c52d-4b4f-a160-d36e7a50f4a6" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.InheritedAndSetOnlySchemaAuthorityAreRejected(inherit: True, asynchronous: True)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="60e99aac-2860-ee7d-4c56-197b874373c3">
+      <Execution id="da0bac06-0d27-41c5-9902-4d733e8c66bd" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="InheritedAndSetOnlySchemaAuthorityAreRejected" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(asynchronous: False)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="848ff558-2221-ad10-3830-6f4cf87c46fe">
+      <Execution id="1017441d-5a2b-4ec7-b57e-12ac8dcf5aa1" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: &quot;pg_catalog&quot;, asynchronous: False)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="55acd207-3a05-0eab-15f3-d6b0a4871676">
+      <Execution id="aeee0b31-b2fe-4f38-ae2c-591b30f906fc" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: &quot;pg_catalog&quot;, asynchronous: True)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="b0b8b50f-7329-6b73-2324-20199a093b6c">
+      <Execution id="0669cd05-44bb-4ca8-910c-a6782bb58562" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(revokeCreate: True, asynchronous: True)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="022a6fad-b822-6803-9cb9-5add09f81747">
+      <Execution id="e9026816-4af8-4f39-9fe2-539c81949352" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.InheritedAndSetOnlySchemaAuthorityAreRejected(inherit: False, asynchronous: False)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="8f40fe2c-c6e1-c89d-4219-bc7addd7b724">
+      <Execution id="a4ee5df8-8575-4d67-921d-a6b700fc42ab" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="InheritedAndSetOnlySchemaAuthorityAreRejected" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(asynchronous: False)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="554c92e6-8c61-4db1-e9ae-015f87dfa9d8">
+      <Execution id="e1a805c0-a420-499c-8cde-85d452d0e718" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="OrdinaryApplicationLoginWithoutDdlOpensAndIsReady" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: &quot;pg_toast&quot;, asynchronous: False)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="ebd5bc91-d8fc-3e16-2d2d-1bd04c036475">
+      <Execution id="6e5cd4dc-19af-4f2e-8e39-f33865d626b9" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(revokeCreate: False, asynchronous: False)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="959469c7-7d71-2534-41cb-e2eea26fa652">
+      <Execution id="67b5f4d0-542a-4c98-bab4-1769d6f39fa8" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(revokeCreate: False, asynchronous: True)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="05fa596e-9e20-5c0b-957d-19e056f5d7e6">
+      <Execution id="d2995861-a3b4-44f6-8acd-884161e5a7a5" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: &quot;information_schema&quot;, asynchronous: False)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="cd337447-f77e-bb4c-e4ed-d98c217270da">
+      <Execution id="48c8d5f4-ab43-4e65-9c36-a8d2e39807c9" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(revokeCreate: True, asynchronous: False)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="733bca27-3463-9a21-e685-80dd9076139c">
+      <Execution id="486287d3-b0ec-4099-b061-0b5689b3f213" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.InheritedAndSetOnlySchemaAuthorityAreRejected(inherit: False, asynchronous: True)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="46372f8b-617e-3fe6-d507-658ed619fb4a">
+      <Execution id="7bc48857-0d8b-4a12-8e94-4dfc84e4a0e2" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="InheritedAndSetOnlySchemaAuthorityAreRejected" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(asynchronous: False)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="d6ddd194-8775-15dc-e902-6d37b2b89509">
+      <Execution id="18697880-02f5-4713-bbfc-efba672606e2" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="PublicCreateOnExcludedNamespaceIsEffectiveAuthority" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(asynchronous: True)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="50600add-322c-300a-bdcf-222b4aae1ee4">
+      <Execution id="0e83fd5d-ab03-422e-8061-be83bb38fa4b" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="OrdinaryApplicationLoginWithoutDdlOpensAndIsReady" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.ServiceMembershipCannotBeUsedAsApiRuntime(asynchronous: True)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="41e31339-2bee-430f-fc36-484069693816">
+      <Execution id="8328cad3-fa8e-43d1-9b67-a5645ab8017b" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="ServiceMembershipCannotBeUsedAsApiRuntime" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: &quot;information_schema&quot;, asynchronous: True)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="12f3913b-b2e7-699b-be59-6f9a29377456">
+      <Execution id="8dcf9542-4cc6-47dd-b40b-b119313a3d77" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.InheritedAndSetOnlySchemaAuthorityAreRejected(inherit: True, asynchronous: False)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="645582a1-a5a2-8ef1-b693-127c39f1f7b4">
+      <Execution id="ec86140e-72cb-48de-b6ee-9ca6cec1dfb8" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="InheritedAndSetOnlySchemaAuthorityAreRejected" />
+    </UnitTest>
+    <UnitTest name="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.ServiceMembershipCannotBeUsedAsApiRuntime(asynchronous: False)" storage="e:\development\tradecore\tests\tradecore.integrationtests\bin\debug\net10.0\tradecore.integrationtests.dll" id="2649bb08-9714-29f8-1813-db25807e472d">
+      <Execution id="0a5c67bb-878a-45ed-a9f5-822b02e0e2a7" />
+      <TestMethod codeBase="E:\Development\TradeCore\tests\TradeCore.IntegrationTests\bin\Debug\net10.0\TradeCore.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests" name="ServiceMembershipCannotBeUsedAsApiRuntime" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="645582a1-a5a2-8ef1-b693-127c39f1f7b4" executionId="ec86140e-72cb-48de-b6ee-9ca6cec1dfb8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ebd5bc91-d8fc-3e16-2d2d-1bd04c036475" executionId="6e5cd4dc-19af-4f2e-8e39-f33865d626b9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d6ddd194-8775-15dc-e902-6d37b2b89509" executionId="18697880-02f5-4713-bbfc-efba672606e2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="31050558-ab07-84b9-ad5a-1eec3a3fdf87" executionId="aea2f97c-3743-4624-811f-359b75104eb8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d57560c0-0f04-a9c0-e2fc-7f75126e3e24" executionId="59c687ba-5e57-409e-b564-1db9b8a930bf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="55acd207-3a05-0eab-15f3-d6b0a4871676" executionId="aeee0b31-b2fe-4f38-ae2c-591b30f906fc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="554c92e6-8c61-4db1-e9ae-015f87dfa9d8" executionId="e1a805c0-a420-499c-8cde-85d452d0e718" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cebd1c05-6474-f8e5-506c-369f78a0554b" executionId="6a7f3703-c52d-4b4f-a160-d36e7a50f4a6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="60e99aac-2860-ee7d-4c56-197b874373c3" executionId="da0bac06-0d27-41c5-9902-4d733e8c66bd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="848ff558-2221-ad10-3830-6f4cf87c46fe" executionId="1017441d-5a2b-4ec7-b57e-12ac8dcf5aa1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="959469c7-7d71-2534-41cb-e2eea26fa652" executionId="67b5f4d0-542a-4c98-bab4-1769d6f39fa8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="41e31339-2bee-430f-fc36-484069693816" executionId="8328cad3-fa8e-43d1-9b67-a5645ab8017b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b0b8b50f-7329-6b73-2324-20199a093b6c" executionId="0669cd05-44bb-4ca8-910c-a6782bb58562" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2649bb08-9714-29f8-1813-db25807e472d" executionId="0a5c67bb-878a-45ed-a9f5-822b02e0e2a7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="022a6fad-b822-6803-9cb9-5add09f81747" executionId="e9026816-4af8-4f39-9fe2-539c81949352" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cd337447-f77e-bb4c-e4ed-d98c217270da" executionId="48c8d5f4-ab43-4e65-9c36-a8d2e39807c9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="50600add-322c-300a-bdcf-222b4aae1ee4" executionId="0e83fd5d-ab03-422e-8061-be83bb38fa4b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="733bca27-3463-9a21-e685-80dd9076139c" executionId="486287d3-b0ec-4099-b061-0b5689b3f213" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="05fa596e-9e20-5c0b-957d-19e056f5d7e6" executionId="d2995861-a3b4-44f6-8acd-884161e5a7a5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8f40fe2c-c6e1-c89d-4219-bc7addd7b724" executionId="a4ee5df8-8575-4d67-921d-a6b700fc42ab" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="12f3913b-b2e7-699b-be59-6f9a29377456" executionId="8dcf9542-4cc6-47dd-b40b-b119313a3d77" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="46372f8b-617e-3fe6-d507-658ed619fb4a" executionId="7bc48857-0d8b-4a12-8e94-4dfc84e4a0e2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="22" executed="22" passed="6" failed="16" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.15)&#xD;
+[xUnit.net 00:00:00.37]   Discovering: TradeCore.IntegrationTests&#xD;
+[xUnit.net 00:00:01.26]   Discovered:  TradeCore.IntegrationTests&#xD;
+[xUnit.net 00:00:01.31]   Starting:    TradeCore.IntegrationTests&#xD;
+[xUnit.net 00:00:08.44]       Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:08.44]       &#xD;
+[xUnit.net 00:00:08.44]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:08.44]       Stack Trace:&#xD;
+[xUnit.net 00:00:08.44]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:08.44]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:08.44]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:08.44]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:08.44]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:08.44]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:08.44]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:08.44]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:08.44]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:08.44]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:08.44]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(150,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:08.44]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:08.44]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:08.44]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(74,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:08.44]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(74,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:08.44]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:09.06]       Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:09.06]       &#xD;
+[xUnit.net 00:00:09.06]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:09.06]       Stack Trace:&#xD;
+[xUnit.net 00:00:09.06]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:09.06]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:09.06]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.06]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.06]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.06]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.06]            at Npgsql.NpgsqlConnection.Open()&#xD;
+[xUnit.net 00:00:09.06]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:09.06]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:09.06]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:09.06]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+[xUnit.net 00:00:09.06]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+[xUnit.net 00:00:09.06]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+[xUnit.net 00:00:09.06]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+[xUnit.net 00:00:09.06]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+[xUnit.net 00:00:09.06]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(150,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:09.06]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:09.06]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:09.06]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(74,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:09.06]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(74,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:09.06]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:09.32]       Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:09.32]       &#xD;
+[xUnit.net 00:00:09.32]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:09.32]       Stack Trace:&#xD;
+[xUnit.net 00:00:09.32]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:09.32]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:09.32]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.32]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.32]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.32]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.32]            at Npgsql.NpgsqlConnection.Open()&#xD;
+[xUnit.net 00:00:09.32]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:09.32]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:09.32]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:09.32]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+[xUnit.net 00:00:09.32]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+[xUnit.net 00:00:09.32]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+[xUnit.net 00:00:09.32]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+[xUnit.net 00:00:09.32]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+[xUnit.net 00:00:09.32]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(150,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:09.32]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:09.32]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:09.32]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(58,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:09.32]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(58,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:09.32]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:09.59]       Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:09.59]       &#xD;
+[xUnit.net 00:00:09.59]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:09.59]       Stack Trace:&#xD;
+[xUnit.net 00:00:09.59]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:09.59]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:09.59]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.59]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.59]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.59]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.59]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.59]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.59]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:09.59]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.59]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(150,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:09.59]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:09.59]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:09.59]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(58,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:09.59]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(58,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:09.59]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:09.95]       Assert.Throws() Failure: Exception type was not an exact match&#xD;
+[xUnit.net 00:00:09.95]       Expected: typeof(System.InvalidOperationException)&#xD;
+[xUnit.net 00:00:09.95]       Actual:   typeof(Npgsql.PostgresException)&#xD;
+[xUnit.net 00:00:09.95]       ---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:09.95]       &#xD;
+[xUnit.net 00:00:09.95]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:09.95]       Stack Trace:&#xD;
+[xUnit.net 00:00:09.95]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(156,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:09.95]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:09.95]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:09.95]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(119,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:09.95]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(121,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:09.95]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(122,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:09.95]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:09.95]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:09.95]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:09.95]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:09.95]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.95]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.95]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.96]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:09.96]            at Npgsql.NpgsqlConnection.Open()&#xD;
+[xUnit.net 00:00:09.96]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:09.96]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:09.96]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:09.96]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+[xUnit.net 00:00:09.96]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+[xUnit.net 00:00:09.96]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+[xUnit.net 00:00:09.96]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+[xUnit.net 00:00:09.96]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+[xUnit.net 00:00:09.96]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(158,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.&lt;&gt;c__DisplayClass11_1.&lt;AssertRuntimeAndReadinessAsync&gt;b__1()&#xD;
+[xUnit.net 00:00:10.21]       Assert.Throws() Failure: Exception type was not an exact match&#xD;
+[xUnit.net 00:00:10.21]       Expected: typeof(System.InvalidOperationException)&#xD;
+[xUnit.net 00:00:10.21]       Actual:   typeof(Npgsql.PostgresException)&#xD;
+[xUnit.net 00:00:10.21]       ---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:10.21]       &#xD;
+[xUnit.net 00:00:10.21]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:10.21]       Stack Trace:&#xD;
+[xUnit.net 00:00:10.21]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(156,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:10.21]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:10.21]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:10.21]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(119,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:10.21]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(121,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:10.21]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(122,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:10.21]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:10.21]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:10.21]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:10.21]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:10.21]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.21]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.21]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.21]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.21]            at Npgsql.NpgsqlConnection.Open()&#xD;
+[xUnit.net 00:00:10.21]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:10.21]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:10.21]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:10.21]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+[xUnit.net 00:00:10.21]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+[xUnit.net 00:00:10.21]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+[xUnit.net 00:00:10.21]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+[xUnit.net 00:00:10.21]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+[xUnit.net 00:00:10.21]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(158,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.&lt;&gt;c__DisplayClass11_1.&lt;AssertRuntimeAndReadinessAsync&gt;b__1()&#xD;
+[xUnit.net 00:00:10.58]       Assert.Throws() Failure: Exception type was not an exact match&#xD;
+[xUnit.net 00:00:10.58]       Expected: typeof(System.InvalidOperationException)&#xD;
+[xUnit.net 00:00:10.58]       Actual:   typeof(Npgsql.PostgresException)&#xD;
+[xUnit.net 00:00:10.58]       ---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:10.58]       &#xD;
+[xUnit.net 00:00:10.58]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:10.58]       Stack Trace:&#xD;
+[xUnit.net 00:00:10.58]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(156,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:10.58]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:10.58]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:10.58]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(119,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:10.58]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(121,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:10.58]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(122,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:10.58]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:10.58]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:10.58]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:10.58]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:10.58]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.58]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.58]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.58]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.58]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.58]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.58]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:10.58]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.84]       Assert.Throws() Failure: Exception type was not an exact match&#xD;
+[xUnit.net 00:00:10.84]       Expected: typeof(System.InvalidOperationException)&#xD;
+[xUnit.net 00:00:10.84]       Actual:   typeof(Npgsql.PostgresException)&#xD;
+[xUnit.net 00:00:10.84]       ---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:10.84]       &#xD;
+[xUnit.net 00:00:10.84]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:10.84]       Stack Trace:&#xD;
+[xUnit.net 00:00:10.84]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(156,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:10.84]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:10.84]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:10.84]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(119,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:10.84]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(121,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:10.84]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(122,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(Boolean revokeCreate, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:10.84]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:10.84]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:10.84]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:10.84]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:10.84]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.84]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.84]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.84]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.84]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.84]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:10.84]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:10.84]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:11.99]       Assert.Throws() Failure: Exception type was not an exact match&#xD;
+[xUnit.net 00:00:11.99]       Expected: typeof(System.InvalidOperationException)&#xD;
+[xUnit.net 00:00:11.99]       Actual:   typeof(Npgsql.PostgresException)&#xD;
+[xUnit.net 00:00:11.99]       ---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:11.99]       &#xD;
+[xUnit.net 00:00:11.99]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:11.99]       Stack Trace:&#xD;
+[xUnit.net 00:00:11.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(156,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:11.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:11.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:11.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(45,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:11.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(47,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:11.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(48,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:11.99]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:11.99]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:11.99]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:11.99]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:11.99]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:11.99]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:11.99]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:11.99]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:11.99]            at Npgsql.NpgsqlConnection.Open()&#xD;
+[xUnit.net 00:00:11.99]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:11.99]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:11.99]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:11.99]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+[xUnit.net 00:00:11.99]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+[xUnit.net 00:00:11.99]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+[xUnit.net 00:00:11.99]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+[xUnit.net 00:00:11.99]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+[xUnit.net 00:00:11.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(158,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.&lt;&gt;c__DisplayClass11_1.&lt;AssertRuntimeAndReadinessAsync&gt;b__1()&#xD;
+[xUnit.net 00:00:12.27]       Assert.Throws() Failure: Exception type was not an exact match&#xD;
+[xUnit.net 00:00:12.27]       Expected: typeof(System.InvalidOperationException)&#xD;
+[xUnit.net 00:00:12.27]       Actual:   typeof(Npgsql.PostgresException)&#xD;
+[xUnit.net 00:00:12.27]       ---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:12.27]       &#xD;
+[xUnit.net 00:00:12.27]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:12.27]       Stack Trace:&#xD;
+[xUnit.net 00:00:12.27]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(156,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:12.27]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:12.27]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:12.27]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(45,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:12.27]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(47,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:12.27]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(48,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:12.27]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:12.27]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:12.27]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:12.27]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:12.27]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.27]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.27]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.27]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.27]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.27]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.27]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:12.27]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.66]       Assert.Throws() Failure: Exception type was not an exact match&#xD;
+[xUnit.net 00:00:12.66]       Expected: typeof(System.InvalidOperationException)&#xD;
+[xUnit.net 00:00:12.66]       Actual:   typeof(Npgsql.PostgresException)&#xD;
+[xUnit.net 00:00:12.66]       ---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:12.66]       &#xD;
+[xUnit.net 00:00:12.66]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:12.66]       Stack Trace:&#xD;
+[xUnit.net 00:00:12.66]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(156,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:12.66]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:12.66]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:12.66]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(45,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:12.66]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(47,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:12.66]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(48,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:12.66]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:12.66]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:12.66]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:12.66]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:12.66]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.66]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.66]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.66]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.66]            at Npgsql.NpgsqlConnection.Open()&#xD;
+[xUnit.net 00:00:12.66]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:12.66]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:12.66]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:12.66]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+[xUnit.net 00:00:12.66]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+[xUnit.net 00:00:12.66]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+[xUnit.net 00:00:12.66]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+[xUnit.net 00:00:12.66]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+[xUnit.net 00:00:12.66]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(158,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.&lt;&gt;c__DisplayClass11_1.&lt;AssertRuntimeAndReadinessAsync&gt;b__1()&#xD;
+[xUnit.net 00:00:12.95]       Assert.Throws() Failure: Exception type was not an exact match&#xD;
+[xUnit.net 00:00:12.95]       Expected: typeof(System.InvalidOperationException)&#xD;
+[xUnit.net 00:00:12.95]       Actual:   typeof(Npgsql.PostgresException)&#xD;
+[xUnit.net 00:00:12.95]       ---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:12.95]       &#xD;
+[xUnit.net 00:00:12.95]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:12.95]       Stack Trace:&#xD;
+[xUnit.net 00:00:12.95]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(156,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:12.95]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:12.95]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:12.95]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(45,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:12.95]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(47,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:12.95]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(48,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:12.95]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:12.95]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:12.95]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:12.95]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:12.95]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.95]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.95]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.95]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:12.95]            at Npgsql.NpgsqlConnection.Open()&#xD;
+[xUnit.net 00:00:12.95]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:12.95]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:12.95]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:12.95]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+[xUnit.net 00:00:12.95]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+[xUnit.net 00:00:12.95]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+[xUnit.net 00:00:12.95]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+[xUnit.net 00:00:12.95]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+[xUnit.net 00:00:12.95]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(158,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.&lt;&gt;c__DisplayClass11_1.&lt;AssertRuntimeAndReadinessAsync&gt;b__1()&#xD;
+[xUnit.net 00:00:13.38]       Assert.Throws() Failure: Exception type was not an exact match&#xD;
+[xUnit.net 00:00:13.38]       Expected: typeof(System.InvalidOperationException)&#xD;
+[xUnit.net 00:00:13.38]       Actual:   typeof(Npgsql.PostgresException)&#xD;
+[xUnit.net 00:00:13.38]       ---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:13.38]       &#xD;
+[xUnit.net 00:00:13.38]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:13.38]       Stack Trace:&#xD;
+[xUnit.net 00:00:13.38]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(156,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:13.38]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:13.38]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:13.38]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(45,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:13.38]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(47,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:13.38]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(48,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:13.38]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:13.38]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:13.38]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:13.38]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:13.38]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.38]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.38]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.38]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.38]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.38]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.38]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:13.38]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.71]       Assert.Throws() Failure: Exception type was not an exact match&#xD;
+[xUnit.net 00:00:13.71]       Expected: typeof(System.InvalidOperationException)&#xD;
+[xUnit.net 00:00:13.71]       Actual:   typeof(Npgsql.PostgresException)&#xD;
+[xUnit.net 00:00:13.71]       ---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:13.71]       &#xD;
+[xUnit.net 00:00:13.71]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:13.71]       Stack Trace:&#xD;
+[xUnit.net 00:00:13.71]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(156,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:13.71]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:13.71]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:13.71]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(45,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:13.71]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(47,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:13.71]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(48,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(String schema, Boolean asynchronous)&#xD;
+[xUnit.net 00:00:13.71]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:13.71]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:13.71]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:13.71]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:13.71]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.71]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.71]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.71]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.71]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.71]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.71]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:13.71]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.99]       Assert.Throws() Failure: Exception type was not an exact match&#xD;
+[xUnit.net 00:00:13.99]       Expected: typeof(System.InvalidOperationException)&#xD;
+[xUnit.net 00:00:13.99]       Actual:   typeof(Npgsql.PostgresException)&#xD;
+[xUnit.net 00:00:13.99]       ---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:13.99]       &#xD;
+[xUnit.net 00:00:13.99]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:13.99]       Stack Trace:&#xD;
+[xUnit.net 00:00:13.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(156,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:13.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:13.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:13.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(135,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:13.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(137,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:13.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(138,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:13.99]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:13.99]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:13.99]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:13.99]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:13.99]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.99]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.99]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.99]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:13.99]            at Npgsql.NpgsqlConnection.Open()&#xD;
+[xUnit.net 00:00:13.99]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenDbConnection(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:13.99]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternal(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:13.99]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.Open(Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:13.99]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.&lt;&gt;c.&lt;OpenConnection&gt;b__24_0(DatabaseFacade database)&#xD;
+[xUnit.net 00:00:13.99]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.&lt;&gt;c__DisplayClass12_0`2.&lt;Execute&gt;b__0(DbContext _, TState s)&#xD;
+[xUnit.net 00:00:13.99]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)&#xD;
+[xUnit.net 00:00:13.99]            at Microsoft.EntityFrameworkCore.ExecutionStrategyExtensions.Execute[TState,TResult](IExecutionStrategy strategy, TState state, Func`2 operation, Func`2 verifySucceeded)&#xD;
+[xUnit.net 00:00:13.99]            at Microsoft.EntityFrameworkCore.RelationalDatabaseFacadeExtensions.OpenConnection(DatabaseFacade databaseFacade)&#xD;
+[xUnit.net 00:00:13.99]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(158,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.&lt;&gt;c__DisplayClass11_1.&lt;AssertRuntimeAndReadinessAsync&gt;b__1()&#xD;
+[xUnit.net 00:00:14.29]       Assert.Throws() Failure: Exception type was not an exact match&#xD;
+[xUnit.net 00:00:14.29]       Expected: typeof(System.InvalidOperationException)&#xD;
+[xUnit.net 00:00:14.29]       Actual:   typeof(Npgsql.PostgresException)&#xD;
+[xUnit.net 00:00:14.29]       ---- Npgsql.PostgresException : 42501: permission denied for database "tc_sec07_r2"&#xD;
+[xUnit.net 00:00:14.29]       &#xD;
+[xUnit.net 00:00:14.29]       DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+[xUnit.net 00:00:14.29]       Stack Trace:&#xD;
+[xUnit.net 00:00:14.29]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(156,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:14.29]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(162,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:14.29]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(163,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.AssertRuntimeAndReadinessAsync(String login, Boolean asynchronous, Boolean allowed)&#xD;
+[xUnit.net 00:00:14.29]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(135,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:14.29]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(137,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:14.29]         E:\Development\TradeCore\tests\TradeCore.IntegrationTests\ApiRuntimeSchemaPrivilegePostgresTests.cs(138,0): at TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(Boolean asynchronous)&#xD;
+[xUnit.net 00:00:14.29]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:14.29]         ----- Inner Stack Trace -----&#xD;
+[xUnit.net 00:00:14.29]            at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+[xUnit.net 00:00:14.29]            at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+[xUnit.net 00:00:14.29]            at Npgsql.Internal.NpgsqlConnector.&lt;Open&gt;g__OpenCore|210_0(NpgsqlConnector conn, String username, SslMode sslMode, GssEncryptionMode gssEncMode, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:14.29]            at Npgsql.Internal.NpgsqlConnector.Open(NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:14.29]            at Npgsql.UnpooledDataSource.Get(NpgsqlConnection conn, NpgsqlTimeout timeout, Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:14.29]            at Npgsql.NpgsqlConnection.&lt;Open&gt;g__OpenAsync|42_0(Boolean async, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:14.29]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:14.29]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:14.29]            at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)&#xD;
+[xUnit.net 00:00:14.29]            at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:14.30]   Finished:    TradeCore.IntegrationTests&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:18.4660976+04:00">
+        <Text>[xUnit.net 00:00:08.43]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(asynchronous: True) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:19.0911233+04:00">
+        <Text>[xUnit.net 00:00:09.06]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.NonsuperuserDatabaseOwnerIsRejectedAndConnectionClosed(asynchronous: False) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:19.3505827+04:00">
+        <Text>[xUnit.net 00:00:09.32]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(asynchronous: False) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:19.6209084+04:00">
+        <Text>[xUnit.net 00:00:09.59]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.OrdinaryApplicationLoginWithoutDdlOpensAndIsReady(asynchronous: True) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:19.9850544+04:00">
+        <Text>[xUnit.net 00:00:09.95]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(revokeCreate: False, asynchronous: False) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:20.2399764+04:00">
+        <Text>[xUnit.net 00:00:10.21]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(revokeCreate: True, asynchronous: False) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:20.6085685+04:00">
+        <Text>[xUnit.net 00:00:10.58]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(revokeCreate: True, asynchronous: True) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:20.8708945+04:00">
+        <Text>[xUnit.net 00:00:10.84]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.SchemaOwnershipIsDeniedEvenAfterOwnerRevokesOwnCreate(revokeCreate: False, asynchronous: True) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:22.0232812+04:00">
+        <Text>[xUnit.net 00:00:11.99]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_catalog", asynchronous: False) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:22.3001776+04:00">
+        <Text>[xUnit.net 00:00:12.27]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_catalog", asynchronous: True) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:22.6897429+04:00">
+        <Text>[xUnit.net 00:00:12.66]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "information_schema", asynchronous: False) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:22.9813052+04:00">
+        <Text>[xUnit.net 00:00:12.95]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_toast", asynchronous: False) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:23.4126064+04:00">
+        <Text>[xUnit.net 00:00:13.38]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "pg_toast", asynchronous: True) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:23.7412922+04:00">
+        <Text>[xUnit.net 00:00:13.71]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.DirectCreateOnSystemNamespaceRejectsRuntimeAndReadiness(schema: "information_schema", asynchronous: True) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:24.0193732+04:00">
+        <Text>[xUnit.net 00:00:13.99]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(asynchronous: False) [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="DESKTOP-K2AQRG4" outcome="Error" timestamp="2026-12-09T19:20:24.3207607+04:00">
+        <Text>[xUnit.net 00:00:14.29]     TradeCore.IntegrationTests.ApiRuntimeSchemaPrivilegePostgresTests.PublicCreateOnExcludedNamespaceIsEffectiveAuthority(asynchronous: True) [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

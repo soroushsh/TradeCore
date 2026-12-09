@@ -1,0 +1,65 @@
+{
+  "attribution": "AUTHOR ONLY",
+  "commands": {
+    "publish-build-Debug": {
+      "native_exit": 0,
+      "source_drift": 0,
+      "warnings": 0,
+      "errors": 0
+    },
+    "publish-offline-Debug": {
+      "native_exit": 0,
+      "source_drift": 0,
+      "passed": 18,
+      "failed": 0,
+      "skipped": 0,
+      "actual_postgres": 0
+    },
+    "publish-privileges-Debug": {
+      "native_exit": 0,
+      "source_drift": 0,
+      "passed": 28,
+      "failed": 0,
+      "skipped": 0,
+      "actual_postgres": 26
+    },
+    "publish-build-Release": {
+      "native_exit": 0,
+      "source_drift": 0,
+      "warnings": 0,
+      "errors": 0
+    },
+    "publish-offline-Release": {
+      "native_exit": 0,
+      "source_drift": 0,
+      "passed": 18,
+      "failed": 0,
+      "skipped": 0,
+      "actual_postgres": 0
+    },
+    "publish-privileges-Release": {
+      "native_exit": 0,
+      "source_drift": 0,
+      "passed": 28,
+      "failed": 0,
+      "skipped": 0,
+      "actual_postgres": 26
+    }
+  },
+  "test_maps_equal": true,
+  "existing_source_changes": [
+    "tests/TradeCore.IntegrationTests/ApiRuntimeSchemaPrivilegePostgresTests.cs"
+  ],
+  "production_guard_and_program_entry_bytes_exact": true,
+  "all_other_entry_files_exact": true,
+  "old_clusters_cold_bytes_exact": true,
+  "disposable_catalog_raw_exact": false,
+  "disposable_effective_catalog_exact": true,
+  "acl_representation_reconciliation": "ACL_REPRESENTATION_RECONCILIATION.json",
+  "matrix_wrapper_exit": 1,
+  "matrix_wrapper_reason": "strict raw catalog comparison; six build/test commands native0",
+  "new_cluster_system": "7717328244798917380",
+  "new_cluster_state": "shut down",
+  "independent_acceptance": "PENDING",
+  "restricted_tests_executed": false
+}

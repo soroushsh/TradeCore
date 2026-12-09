@@ -1,0 +1,46 @@
+[
+  {
+    "path": "C:\\Users\\Tarahan\\Documents\\Codex\\private-tc-sec07-publish-01a25b6e\\data\\postgresql.conf",
+    "sha256": "fc5a9847b1a2f452f6ec1fba8f15e6746f3373491bbd7a6caea956199d331a09"
+  },
+  {
+    "path": "C:\\Users\\Tarahan\\Documents\\Codex\\private-tc-sec07-publish-01a25b6e\\data\\pg_hba.conf",
+    "sha256": "b1fdc5331645d03ef36b5eb5ead2c2def158aed4aeac139ccc1f9d80918caed2"
+  },
+  {
+    "path": "C:\\Users\\Tarahan\\Documents\\Codex\\private-tc-sec07-publish-01a25b6e\\data\\PG_VERSION",
+    "sha256": "7ee29791fc17e986b97128845622b077fb45e349fdb80523fac9dba879b4ad60"
+  },
+  {
+    "path": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-07\\tradecore-pg-m06-01a24d51\\certificates\\server.crt",
+    "sha256": "8a37818dc64b5e3272d6a54f577c21833960d6288110a9d486e54af6db7596ff"
+  },
+  {
+    "path": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-07\\tradecore-pg-m06-01a24d51\\certificates\\ca.crt",
+    "sha256": "abfec87cca4ee38ddca0e45ce02b9345bf989b5af1b421ea318640716607a64a"
+  },
+  {
+    "path": "C:\\Program Files\\PostgreSQL\\18\\bin\\postgres.exe",
+    "sha256": "4e67c961ac182a36c44a18fefcb5548d1ad5b40b252abb9cfa1259112d7faf75"
+  },
+  {
+    "path": "C:\\Program Files\\PostgreSQL\\18\\bin\\initdb.exe",
+    "sha256": "1bb6b320887e52e45d1cdf0e7db57aded35854992cabc31bdba525f774708483"
+  },
+  {
+    "path": "C:\\Program Files\\PostgreSQL\\18\\bin\\pg_ctl.exe",
+    "sha256": "5083fb9353a569ab00cefb8bee79f2e9b98b96ae527fdae2fb30a2737d11aff4"
+  },
+  {
+    "path": "C:\\Program Files\\PostgreSQL\\18\\bin\\psql.exe",
+    "sha256": "3b1dc3f517736ea9ecfc0a5609269e8d5661e98262c1f88e0d65d99175dc4b57"
+  },
+  {
+    "path": "C:\\Program Files\\PostgreSQL\\18\\bin\\pg_controldata.exe",
+    "sha256": "8ece1cb1e0127fbfb2ab92cb6ba1f82c5f5d7022731941271929f0685fa643b3"
+  },
+  {
+    "path": "C:/Program Files/Git/usr/bin/openssl.exe",
+    "sha256": "6e6a931dbf6029e3033c26f40fbda7e191ed84576d50aa9c3fee0471e94fd62b"
+  }
+]

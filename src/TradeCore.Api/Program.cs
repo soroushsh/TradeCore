@@ -21,7 +21,12 @@ builder.Services.AddTradeCoreMessaging(builder.Configuration);
 builder.Services.AddLocalization();
 builder.Services.Configure<RequestLocalizationOptions>(options => options.SetDefaultCulture("en-US").AddSupportedCultures("en-US", "fa-IR").AddSupportedUICultures("en-US", "fa-IR"));
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
-if (!string.IsNullOrWhiteSpace(connectionString)) builder.Services.AddDbContext<TradeCoreDbContext>(options => options.UseNpgsql(connectionString));
+if (!string.IsNullOrWhiteSpace(connectionString))
+{
+    var runtimeGuard = new ApiRuntimeConnectionGuard(builder.Configuration["DatabaseRuntime:ExpectedDatabase"],
+        builder.Configuration["DatabaseRuntime:ExpectedLogin"]);
+    builder.Services.AddDbContext<TradeCoreDbContext>(options => options.UseNpgsql(connectionString).AddInterceptors(runtimeGuard));
+}
 builder.Services.AddIdentityCore<ApplicationUser>(options => {
     options.User.RequireUniqueEmail = true; options.Password.RequiredLength = 12;
     options.Lockout.AllowedForNewUsers = true; options.Lockout.MaxFailedAccessAttempts = 5; options.Lockout.DefaultLockoutTimeSpan = TimeSpan.FromMinutes(15);

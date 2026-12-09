@@ -1,0 +1,17 @@
+{
+  "args": [
+    "C:\\Program Files\\PostgreSQL\\18\\bin\\pg_ctl.exe",
+    "-D",
+    "C:\\Users\\Tarahan\\Documents\\Codex\\private-tc-sec07-publish-01a25b6e\\data",
+    "-l",
+    "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-sec07-publish-01a25b6e\\server.log",
+    "-w",
+    "-t",
+    "30",
+    "start"
+  ],
+  "native_exit": 0,
+  "utc": "2026-12-09T15:35:07.390563+00:00",
+  "system_identifier": "7717328244798917380",
+  "private_data_directory": "C:\\Users\\Tarahan\\Documents\\Codex\\private-tc-sec07-publish-01a25b6e\\data"
+}

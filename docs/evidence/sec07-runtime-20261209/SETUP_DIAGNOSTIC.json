@@ -1,0 +1,5 @@
+{
+  "first_attempt": "FileExistsError preserving already copied M06 cold manifest; before cluster creation or any database operation",
+  "resolution": "Compare existing manifest exactly and record separate recheck; no evidence overwritten",
+  "test_failures": 0
+}
