@@ -44,7 +44,7 @@ Historical first-fixture six OID failures, genuine old-R1 six admission failures
 
 Critical review checked the exact R1-to-R2 predicate delta, actual session binding, effective ACL evaluation, ownership and SET-only denial, parameterization/catalog-qualified operators, safe error/close semantics, no caching, sync/async/readiness coverage, cleanup and absence of financial registration. No new in-scope production defect was established. This is connection admission, not protection against a later privileged administrator change or full production provisioning/capacity certification.
 
-Commit SHA: assigned at source commit; the subsequent PUBLICATION.json and publication-record commit provide its exact identity. Push must be a normal fast-forward only after a fresh remote check. Final remote identity will be verified directly against github.com/soroushsh/TradeCore.git.
+Source commit SHA: `6efc1cca41966557441abfb57a22cd1bcf53297e`. Normal fast-forward push completed with native0 after fresh fetch/ancestry checks. Direct GitHub git ls-remote and fetched origin/main both returned that exact SHA. PUBLICATION.json preserves the command arrays, UTC/native exits and remote readback. A following documentation-only commit records this receipt; its final remote SHA is captured in the frozen package FINALIZATION.json. No source/test changes or test rerun occurs for that receipt.
 
 Independent review remains PENDING. New package for the published R2 source plus test supplement must be submitted HUMAN MANUALLY to the same reviewer01a23df8-bd13-7ee0-a829-6779d317433c; AGENTS.md requires human-manual submission and prohibits automatic dispatch/new reviewers. No independent PASS is supplied by this author. SEC07-R1 stays open until that genuine disposition.
 

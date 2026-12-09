@@ -280,6 +280,11 @@
     "bytes": 326
   },
   {
+    "path": "PUBLICATION.json",
+    "sha256": "05cf4c8292ed76dce924a9242e1b513ad17755f57b9dc0f2ffb193cdbeee62b5",
+    "bytes": 3199
+  },
+  {
     "path": "PUBLISHED_SOURCE_MANIFEST.json",
     "sha256": "22990494629b2e1b2e24f689598f3cbe1841dcb147c2a1f799627452a5246cf3",
     "bytes": 1251

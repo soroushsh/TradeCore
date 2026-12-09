@@ -1,0 +1,128 @@
+{
+  "utc": "2026-12-09T15:45:58.123242+00:00",
+  "source_commit": "6efc1cca41966557441abfb57a22cd1bcf53297e",
+  "parent": "161e7599e6c579c9bf0e09535d218d11934c8e88",
+  "remote_before": "c503358525ec5ae009518988a5646168a1431bae",
+  "github_main_verified": "6efc1cca41966557441abfb57a22cd1bcf53297e",
+  "push": "normal fast-forward; native0",
+  "prior_five_commits_preserved": true,
+  "commands": [
+    {
+      "args": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "native_exit": 0,
+      "stdout": "6efc1cca41966557441abfb57a22cd1bcf53297e\n",
+      "stderr": "",
+      "utc": "2026-12-09T15:45:25.823294+00:00"
+    },
+    {
+      "args": [
+        "git",
+        "rev-parse",
+        "HEAD^"
+      ],
+      "native_exit": 0,
+      "stdout": "161e7599e6c579c9bf0e09535d218d11934c8e88\n",
+      "stderr": "",
+      "utc": "2026-12-09T15:45:25.857319+00:00"
+    },
+    {
+      "args": [
+        "git",
+        "diff",
+        "--cached",
+        "--name-only"
+      ],
+      "native_exit": 0,
+      "stdout": "",
+      "stderr": "",
+      "utc": "2026-12-09T15:45:25.891173+00:00"
+    },
+    {
+      "args": [
+        "git",
+        "fetch",
+        "origin"
+      ],
+      "native_exit": 0,
+      "stdout": "",
+      "stderr": "",
+      "utc": "2026-12-09T15:45:26.986495+00:00"
+    },
+    {
+      "args": [
+        "git",
+        "rev-parse",
+        "origin/main"
+      ],
+      "native_exit": 0,
+      "stdout": "c503358525ec5ae009518988a5646168a1431bae\n",
+      "stderr": "",
+      "utc": "2026-12-09T15:45:27.018678+00:00"
+    },
+    {
+      "args": [
+        "git",
+        "merge-base",
+        "--is-ancestor",
+        "c503358525ec5ae009518988a5646168a1431bae",
+        "6efc1cca41966557441abfb57a22cd1bcf53297e"
+      ],
+      "native_exit": 0,
+      "stdout": "",
+      "stderr": "",
+      "utc": "2026-12-09T15:45:27.052678+00:00"
+    },
+    {
+      "args": [
+        "git",
+        "push",
+        "origin",
+        "HEAD:refs/heads/main"
+      ],
+      "native_exit": 0,
+      "stdout": "",
+      "stderr": "To https://github.com/soroushsh/TradeCore.git\n   c503358..6efc1cc  HEAD -> main\n",
+      "utc": "2026-12-09T15:45:56.105797+00:00"
+    },
+    {
+      "args": [
+        "git",
+        "ls-remote",
+        "origin",
+        "refs/heads/main"
+      ],
+      "native_exit": 0,
+      "stdout": "6efc1cca41966557441abfb57a22cd1bcf53297e\trefs/heads/main\n",
+      "stderr": "",
+      "utc": "2026-12-09T15:45:57.086768+00:00"
+    },
+    {
+      "args": [
+        "git",
+        "fetch",
+        "origin"
+      ],
+      "native_exit": 0,
+      "stdout": "",
+      "stderr": "",
+      "utc": "2026-12-09T15:45:58.090241+00:00"
+    },
+    {
+      "args": [
+        "git",
+        "rev-parse",
+        "origin/main"
+      ],
+      "native_exit": 0,
+      "stdout": "6efc1cca41966557441abfb57a22cd1bcf53297e\n",
+      "stderr": "",
+      "utc": "2026-12-09T15:45:58.122242+00:00"
+    }
+  ],
+  "independent_review": "PENDING; same-reviewer human-manual submission only",
+  "final_publication_record_commit": "follows; source unchanged"
+}
