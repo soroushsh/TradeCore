@@ -1,0 +1,18 @@
+# G02-SEC07-RUNTIME-R1 — independent Phase 5 prerequisite
+
+9 December 2026 Asia/Dubai. Author assignment; no independent acceptance.
+
+1. **Mission ID:** G02-SEC07-RUNTIME-R1.
+2. **Objective:** Reject privileged API database sessions before EF application commands and readiness success.
+3. **Requirements:** SEC07/SEC06; Stage3B.2 security design database-role matrix and startup/readiness paragraph; documented unresolved API runtime credential finding in G02_OWNER_DECISION_PACKAGE.md. This is a bounded prerequisite, not integrated M11 acceptance.
+4. **Reuse:** Existing EF connection interception, API DbContext registration and DatabaseHealthCheck. Keep accepted isolated M06 boundary unchanged.
+5. **Files:** New Infrastructure ApiRuntimeConnectionGuard.cs; API Program.cs registration; new focused unit and isolated PostgreSQL tests. Existing accepted M06 source, fixtures and historical evidence are frozen.
+6. **Dependencies:** Existing API/EF source and current sole author slot; owner-authorized isolated55435 target for optional catalog-only verification. This correction requires no M06 outcome, financial schema, M07 recovery or M09/M10 implementation.
+7. **Scope:** Explicit expected database/login configuration, VerifyFull transport configuration, per-EF-open actual session/role/ownership/membership/DDL privilege checks. Deny missing/unsafe configuration, owner/elevated/nonlogin/SET-ROLE-capable sessions, direct financial table/column grants and financial routine EXECUTE. The current API has no registered financial path; any later controlled financial permission profile requires separate review. Close rejected connections. Both sync/async paths; safe errors. No credential/config/role provisioning.
+8. **Exclusions:** API startup against PostgreSQL or network deployment; production deployment or credential changes; mutation/DDL/grants; broader financial schema/grammar/ACL certification; malicious DBA resistance; blocked malformed-seal/failure experiments; full SEC07 or M11 acceptance. In-memory SQLite TestServer registration regression is permitted. This guard does not register financial operations.
+9. **Verification:** New meaningful offline configuration-denial cases; actual read-only checks using already-verified owned runner/service/bootstrap identities, no role changes; focused Debug/Release and affected builds. Existing successful M06 verification is not repeated. Build/test evidence records exact source hashes/native exits/results.
+10. **Invariants:** Common I. No application command before connection validation; no raw credential/identity/SQL exception leakage; liveness remains separate. Current database privileges are inspected, never modified. No financial operation, retry, hold release or alternate blocked probe.
+11. **Acceptance:** Missing/mismatched expected identity, unsafe transport or privileged session cannot reach EF application commands; ordinary dedicated nonowner role passes bounded checks. Regression evidence, critical self-review, explicit limitations and genuine same-reviewer bounded PASS required.
+12. **Documentation:** Common D, current checkpoint/matrix/graph and evidence; preserve incoming bytes and old reports. Independent verdict pending until genuinely issued.
+13. **Independent review:** Common R, same designated reviewer01a23df8; human-manual only after exact freeze and safe release. Architecture/security review of this new boundary required; no automatic dispatch.
+14. **Done:** Common Z and criterion11. Production configuration remains unset; parent M06/M11/Phase5 acceptance and blocked experiments remain open. No G03/Phase6/live finance.

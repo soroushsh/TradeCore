@@ -1,0 +1,11 @@
+# M06-A4 deferred guards implementation
+
+**AUTHOR VERIFIED; INDEPENDENT A4 CODE REVIEW PENDING.** Accepted A0-R1/A1/A2/A3 reused unchanged. Assignment: G02_M06_A4_DEFERRED_GUARDS_ASSIGNMENT.md. Mandatory self-review/findings/regressions: G02_M06_A4_T1_SELF_REVIEW.md.
+
+New G02RetentionAdminDeferredGuardSql.cs supplies five prospective definitions: bounded canonical audit proof-DATA extractor; read-only final Committed/O/Held/prior-result predicate; derived general completion check; separate deferred transition/new-O obligations; immediate ordinary-history/identity-collision/sticky-O guards. Original immediate U→T denial and slot10 closure are unchanged. No installer/migration/grant/writer/observer/ACK result or host registration. Full authenticated proof, privilege composition and actual SQL semantics remain downstream.
+
+AUTHOR affected graph builds/focused Debug/Release13/0/0 and full2261/0/0 each, native0, all2248 predecessor IDs/exactnames/outcomes plus13. Zero source drift;292-path manifests. T1 later adds59 under separate assignment; final full2320 preserves A4 unchanged. Offline text/codec-layout checks are not a PostgreSQL parser, event/race/permission proof or full M06 acceptance. Actual rendered LF file SHA25661a97454c4882f671494e3419bc80633ff0570d9f3f8986431abb40663b6c10b, not executed. Exact commands/log/TRX/source and verification: C:/Users/Tarahan/Documents/Codex/2026-12-07/tradecore-m06-a4-guards/a4-deferred-guards/verification.json.
+
+Three initial self-review defects were corrected before validation; the initial source is retained. Four A4 commands ran (focused and full perconfiguration); no A4 validation was repeated. Additional T1 commands have their own distinct provenance. No database/preflight/integration operation. Source was tested on14a5722f before the accepted-only A3 metadata commit, with identical worktree/source hashes after it; no postcommit rerun is invented.
+
+Next: same designated reviewer manual bounded A4 CODE verdict, then composed immediate authenticated helper/observer/application/ACK child under its own assignment. Exact isolated SQL/roles/fixtures/privileges/security review and explicit owner authorization precede all database work. Full M06/G02/Phase5 INCOMPLETE.

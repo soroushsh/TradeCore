@@ -1,0 +1,11 @@
+# M06 six-migration physical restore — bounded author execution
+
+8 December 2026. Authorized by the final human master sections 3–3.2, only for the existing exclusively owned disposable localhost55435 target. This is M06 persistence verification; it does not accept M07 recovery freshness, Custodian, isolation or disaster recovery.
+
+Before stopping, verify actual cluster7716663408440891312/data directory/DB16392/18.7/loopback/durability/TLS and zero other active transactions. Capture all89 table counts and SHA256 digests, complete schema/function/trigger/constraint/role/membership catalogs, public and G02 histories, table ACLs and public configuration hashes. Verify the actual server process executable and exact data-directory argument.
+
+Stop only this owned server normally. Copy its stopped data directory into a new private `baseline-m06-six-migrations` under the exact existing run root. Resolve and verify all absolute paths, reject links/reparse points, require both destinations absent, and verify every copied file hash without publishing private contents or file manifests. Move the original stopped data directory to a new `data-preserved-before-m06-restore` under the same root. Restore the verified cold image into the original fixed `data` path and verify every restored file before startup. No recursive deletion, overwrite or move outside this root. Retain the original directory and backup.
+
+Start the restored image with the same configuration, certificates, credentials, fixed data-directory identity and both loopback listeners. Verify new server PID, actual target pins, all89 rows/digests, complete catalogs/histories/roles/memberships/table ACLs and public configuration equality. Record exact commands, UTC/native exits, paths and source preservation externally. Any failure stops the affected step with its exact state preserved; no blind retry, reconstructed financial permit, UNKNOWN release or automatic financial work. Do not copy data/private keys into public evidence.
+
+No independent acceptance is asserted. The exact action after successful restore is current Debug/Release production/unit/connected regression, remaining crash-window coverage, critical self-review and eventual human-manual same-reviewer acceptance. No G03 or Phase6.

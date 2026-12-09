@@ -1,3 +1,29 @@
+## SEC07-RUNTIME-R2 remediation — author verified, genuine review pending — 9 December 2026
+
+Recovered same-reviewer REQUEST CHANGES — G02-SEC07-RUNTIME-R1 ONLY, P2 SEC07-RUNTIME-IR-01, reportSHA25638af81ce9119f0cef914f79cec0873dd4f336dde047cf829c15d58a1a0055053. Actual reviewer turn01a25b41-b55c-76f3-a209-3d35b8cf4072 idle/completed and explicit COMPLETE/RELEASED verified; all other historical peers inactive. Entry579 repository/6597 external/2507 frozen package/85 reviewer records/four reviewed source hashes exact. Primary reacquired sole slot; all incoming bytes/reports preserved separately at C:/Users/Tarahan/Documents/Codex/2026-12-09/tc-sec07-r2.
+
+Production guard now rejects namespace ownership OR effective CREATE across ALL pg_namespace rows, including information_schema/pg_*; all other identity/TLS/membership/database/object/financial checks unchanged. Only that existing production file changed; new separate privilege-test file added. Accepted M06 source, API Program and R1 tests exact. Critical self-review and requested sync/async/runtime/readiness coverage recorded in docs/G02_SEC07_RUNTIME_R2_REMEDIATION.md. AUTHOR Debug AND Release: normal solution build0warnings/0errors/native0;18offline plus24integration(22actualPG+2API),failed0/skipped0/source drift0, exact ID/name/outcome maps equal. Historical failures preserved: first fixture six OID-binding failures; genuine unchanged-R1 six direct-grant admission failures; first wider fixed-source6pass/16fixture CONNECT-cleanup failures. No old result relabelled final and no full-suite/accepted review repeated.
+
+Fresh disposable owned system7717323426228118392/DBtc_sec07_r2/OID16388/localhost55436/PG18.7/VerifyFullTLS/SCRAM/dedicated project certificates/full durability used ONLY for authorized privilege tests. Exact identity checked before changes, all temporary grants/membership/ownership reverted; catalog baseline exact, runnerDDL0/member0/userObjects0/activeOther0. Owned PID9760 normally STOPPED native0; private cluster retained outside package. Original accepted55435 M06 server remained STOPPED; every preserved cold data file hash exact, no original database connection/SQL/migration/privilege/financial operation. Restricted M06 experiments remain UNVERIFIED and unexecuted.
+
+New immutable package candidate: C:/Users/Tarahan/Documents/Codex/2026-12-09/tc-sec07-r2/review-package-r1 (first package for CODE revision R2; old R1-code review-package-r2 untouched). Primary retains slot until its actual FINALIZATION.json is COMPLETE/RELEASED after native reconstruction/hash/secret-scan/readback. Then exact next: HUMAN MANUAL submission of its MANUAL_REVIEW_REQUEST.txt to SAME reviewer01a23df8-bd13-7ee0-a829-6779d317433c for G02-SEC07-RUNTIME-R2 ONLY. No automatic dispatch/new reviewer/parallel slot. No author/build/test/database operation after release; primary stays hands-off until explicit reviewer safe release.
+
+All genuine OP/A0/A1/A2/A3/T1/A4-R1/D1/T2/E1/A4-R2/A7/A5-R1/A6-R1/A8-R1 bounded PASS unchanged. Canonical894rows/40nodes preserves every original878 and all prior requirement texts, with R1 REQUEST CHANGES and separate R2 author revision. Full M06/SEC07/SEC08/M11/G02/Phase5 NOT ACCEPTED. Exhaustive remaining blockers in the R2 remediation record: full M06 needs restricted-evidence disposition plus explicit complete mission verdict; M07 originalfield6 needs full M06+O08/D12/S03–S04; M08needsM07; M09needsM08; M10needsM09+selectedpaperpolicy; M11needsall+integratedSEC+ownerrecognition. No additional concrete standalone code defect established by the current audit. Local engineering authority is not waived or blanket blocked; these are actual predecessor/security/acceptance gates. No G03/Phase6/live finance. Main/fullHEAD161e7599e6c579c9bf0e09535d218d11934c8e88/index unchanged/zero staged; no commit/push/reset/stash or new schedule. Existing one-time automation untouched.
+
+---
+
+## اصلاح بستهٔ بررسی مستقل — ۹ دسامبر۲۰۲۶
+
+نسخهٔ اول بسته به محدودیت طول مسیر ویندوز رسید و بدون تغییر حفظ شد؛ هیچ آزمونی برای بسته‌بندی تکرار نشد. بستهٔ نهایی جدید review-package-r2 در ریشهٔ tradecore-m06-full-reconciliation قرار دارد. فقط نشانگر واقعی COMPLETE/RELEASED این نسخه اجازهٔ تحویل دستی به همان بازبین را می‌دهد. نسخهٔ قبلی با نشانگر IN_PROGRESS مجوز تحویل نیست. بررسی مستقل اصلاح SEC07 هنوز در انتظار است؛ پذیرش کامل M06 یا فاز۵ ادعا نشده است.
+
+---
+
+## ادامهٔ واقعی فاز ۵ — ۹ دسامبر ۲۰۲۶
+
+پذیرش مستقل محدود A5-R1، A6-R1 و A8-R1 ثبت و حفظ شد؛ پذیرش کامل M06 یا فاز۵ صادر نشده است. سناریوی آزمایشی ممنوع همچنان اجرا نشده است. نقص مستقل کنترل نقش پایگاه داده در آماده‌بودن API با کد واقعی اصلاح شد؛ ساخت Debug و Release و در هر پیکربندی۱۸ آزمون آفلاین و۹ آزمون یکپارچه (۷ مورد PostgreSQL ایزوله و۲ رگرسیون API) موفق بود. داده‌ها، کاتالوگ و مجوزها بدون تغییر ماندند و سرور متعلق به پروژه عادی متوقف شد. بررسی مستقل این اصلاح جدید فقط با ارسال دستی به همان بازبین و پس از نشانگر واقعی COMPLETE/RELEASED بستهٔ جدید انجام می‌شود. هیچ پذیرش مستقل برای این کد یا اتمام فاز۵ ادعا نشده است. وابستگی‌های M07 تا M11 و محدودیت امنیتی برقرارند. زمان‌بندی بومی Codex برای۱۰ دسامبر ساعت۰۲:۳۰ به وقت دبی، فقط یک بار، ذخیره و فعال شده است. جزئیات دقیق و اقدام بعدی در PHASE5_COMPLETION_EXECUTION_CHECKPOINT.md و PHASE5_M06_FULL_ACCEPTANCE_RECONCILIATION_20261209.md ثبت شده است.
+
+---
+
 ## Latest verified handoff — independent review dispatch blocked
 
 6 December 2026. **No independent OP-IR-01 R1 review is running.** The prepared
