@@ -1,0 +1,203 @@
+{
+  "status": "DOCUMENTATION RECONCILIATION COMPLETE; NO ACCEPTANCE OR SECURITY DECISION",
+  "date": "2026-12-10 Asia/Dubai",
+  "utc": "2026-12-10T01:08:49.205373+00:00",
+  "official_mission": "TC-EX-G02-M06",
+  "head": "1b314bb2b58b53ff92e301d9403429e0be425462",
+  "branch": "main",
+  "remote_head": "1b314bb2b58b53ff92e301d9403429e0be425462",
+  "index_sha256": "8e43f2735dbbb449ecefab57fcc9e02c1ef7a74d5d7dd7259302cb7d1af3e8d8",
+  "staged": 0,
+  "source_test_configuration_SQL_migration_files_changed": 0,
+  "all_incoming_files_preserved_except11_authorized_documentation_updates": true,
+  "prefix_document_bodies_byte_exact": [
+    "AGENTS.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/PHASE5_M06_FULL_ACCEPTANCE_RECONCILIATION_20261209.md",
+    "docs/PHASE5_COMPLETION_EXECUTION_CHECKPOINT.md",
+    "docs/PHASE5_REQUIREMENT_TRACEABILITY.md",
+    "docs/DEVELOPER_HANDOFF.md",
+    "docs/TRADECORE_CONTINUATION_CHECKPOINT.md",
+    "docs/G02_TEAM_COORDINATION.md",
+    "docs/PHASE5_REMAINING_DEPENDENCY_GRAPH.md"
+  ],
+  "versioned_canonical_documents": [
+    "docs/PHASE5_REQUIREMENT_TRACEABILITY.json",
+    "docs/PHASE5_REMAINING_DEPENDENCY_GRAPH.json"
+  ],
+  "canonical_prior_bytes_retained_in": "E:\\Development\\TradeCore-acceptance-evidence\\2026-12-10\\m06-closure-reconciliation-01a25b8a\\incoming-documentation.zip",
+  "all894_requirement_IDs_texts_original_criteria_and_dependencies_unchanged": true,
+  "original878_global_records_preserved": true,
+  "all40_node_IDs_and_predecessor_edges_unchanged": true,
+  "all87_original_records_verbatim_preserved": true,
+  "all7_schedule_clauses_verbatim_preserved": true,
+  "category_counts": {
+    "CS": 24,
+    "UV": 8,
+    "SD": 20,
+    "HE": 13,
+    "AB": 22
+  },
+  "current_SR01_pending_status_superseded_in_current_graph_only": true,
+  "new_pass_report_sha256": "1efb0f5e140556d7d3297fbb5d511127cefe3f873ec48008793bbc1546a1909f",
+  "older_request_changes_report_sha256": "2c00b74b9438e5565af7d65dd4ef52dc02c6e1a8556dbd67e756a16e57c78da9",
+  "reviewed_source_sha256": [
+    {
+      "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+      "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+      "bytes": 18304
+    },
+    {
+      "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+      "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+      "bytes": 12345
+    },
+    {
+      "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+      "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+      "bytes": 8531
+    }
+  ],
+  "frozen_manifest_verification": [
+    {
+      "root": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-10\\tc-m06-sr01-r2-01a25b8a\\review-package-r2",
+      "manifest": "package-manifest.json",
+      "manifest_sha256": "119af8ce11ceafeb439cfe79def51b4fde181df3f0e693ea67754c10b93aa190",
+      "verified_records": 29
+    },
+    {
+      "root": "E:\\Development\\TradeCore-review-evidence\\2026-12-10\\tc-m06-sr01-r2-independent-01a23df8",
+      "manifest": "output-manifest.json",
+      "manifest_sha256": "5876abbe77db3f9287f284dd6f9361c9a35cc96793568489b3762e3758c2c2f7",
+      "verified_records": 37
+    },
+    {
+      "root": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-m06-independent-01a23df8",
+      "manifest": "output-manifest.json",
+      "manifest_sha256": "2db06fc7d19510681938f1799dc9eb54b260e1589c3be698d6706dc5307d95f4",
+      "verified_records": 37
+    }
+  ],
+  "original_restriction_provenance": {
+    "path": "E:\\Development\\TradeCore-acceptance-evidence\\2026-12-10\\m06-closure-reconciliation-01a25b8a\\ORIGINAL_HUMAN_RESTRICTION.json",
+    "sha256": "1bd8747c74540b5a0bbaee60de9c96b27c6dfe207dc95fcddcff27ac6781de87",
+    "bytes": 2512
+  },
+  "non_execution_record": {
+    "path": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-08\\tradecore-m06-application\\connected-m06-independent-review-01a23df8\\PROBE_NOT_EXECUTED.json",
+    "sha256": "023eba7bc06825300f47715971d70e033b0ae147a6dff5b126ea52c932df8b56",
+    "bytes": 710
+  },
+  "unverified_evidence": "M06-EVID-IR-01 / restricted S1-S7 components",
+  "human_security_disposition": "PENDING; not decided by this author",
+  "full_m06": "NOT ACCEPTED",
+  "phase5": "INCOMPLETE",
+  "M07": "BLOCKED",
+  "operations_this_task": {
+    "database": 0,
+    "migrations": 0,
+    "installations": 0,
+    "financial": 0,
+    "builds": 0,
+    "tests": 0,
+    "test_discovery": 0,
+    "restricted_probes_or_substitutes": 0,
+    "staging": 0,
+    "commit": 0,
+    "push": 0,
+    "reviewer_dispatch": 0,
+    "subagents": 0,
+    "schedule_changes": 0
+  },
+  "documentation_delta_paths": [
+    "AGENTS.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/PHASE5_M06_FULL_ACCEPTANCE_RECONCILIATION_20261209.md",
+    "docs/PHASE5_COMPLETION_EXECUTION_CHECKPOINT.md",
+    "docs/PHASE5_REQUIREMENT_TRACEABILITY.md",
+    "docs/DEVELOPER_HANDOFF.md",
+    "docs/TRADECORE_CONTINUATION_CHECKPOINT.md",
+    "docs/G02_TEAM_COORDINATION.md",
+    "docs/PHASE5_REMAINING_DEPENDENCY_GRAPH.md",
+    "docs/PHASE5_REQUIREMENT_TRACEABILITY.json",
+    "docs/PHASE5_REMAINING_DEPENDENCY_GRAPH.json",
+    "docs/G02_M06_SECURITY_DISPOSITION_BRIEF_20261210.md",
+    "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+    "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+    "docs/G02_M06_CLOSURE_PRESERVATION_20261210.json"
+  ],
+  "self_hash_policy": "This report excludes its own content hash; external FINALIZATION.json/repository-after-manifest.json pin the final bytes.",
+  "final_evidence_root": "E:\\Development\\TradeCore-acceptance-evidence\\2026-12-10\\m06-closure-reconciliation-01a25b8a",
+  "output_hashes_excluding_this_report": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "003da289d217c650653b0508149bf1abf1fa1a849e15e3ee9ae5d6e95dd0d42c",
+      "bytes": 446585
+    },
+    {
+      "path": "docs/PROJECT_STATUS.md",
+      "sha256": "15fa1c9658597204540955b813a4fd4508f64ea2d51b755d6c19d3c42fbab2c2",
+      "bytes": 884639
+    },
+    {
+      "path": "docs/PHASE5_M06_FULL_ACCEPTANCE_RECONCILIATION_20261209.md",
+      "sha256": "061d0d46f11b7bf7db9206c6ee7ecbd6d0760c9896773f5eb864a31339fe5ab6",
+      "bytes": 36934
+    },
+    {
+      "path": "docs/PHASE5_COMPLETION_EXECUTION_CHECKPOINT.md",
+      "sha256": "5c276bc8690beeba2e23eebc49b3879d8daa5913bef30c9748c5ebaa3a1190cb",
+      "bytes": 180446
+    },
+    {
+      "path": "docs/PHASE5_REQUIREMENT_TRACEABILITY.md",
+      "sha256": "a8f63d9cac1bd22c9490a8af4bbe3ed42456e3d5d000967929b4a64f5d7fc493",
+      "bytes": 2572117
+    },
+    {
+      "path": "docs/DEVELOPER_HANDOFF.md",
+      "sha256": "b82b8894b55fd9172ad6855d7ff1e755faa38271e1bb73d784c5427615c1708e",
+      "bytes": 779172
+    },
+    {
+      "path": "docs/TRADECORE_CONTINUATION_CHECKPOINT.md",
+      "sha256": "e66a7e48e3ffbcb0609fe2b3b0ed94abbe8f17e9acd6a8f6b81a81c2d000cd68",
+      "bytes": 546752
+    },
+    {
+      "path": "docs/G02_TEAM_COORDINATION.md",
+      "sha256": "c8dfdf00984c01aca5e62e28d6428c08b678070ea9e9dca411a36943eaf68108",
+      "bytes": 538282
+    },
+    {
+      "path": "docs/PHASE5_REMAINING_DEPENDENCY_GRAPH.md",
+      "sha256": "e8c1c0912cb6548244e8ed034c36b61248ee7bd54a5b598b89e447a64c06defc",
+      "bytes": 68367
+    },
+    {
+      "path": "docs/PHASE5_REQUIREMENT_TRACEABILITY.json",
+      "sha256": "442816a0fafecd5b9f1773ee67ed8856ffe09a514dab7b1e54158f4bcc804f53",
+      "bytes": 2916715
+    },
+    {
+      "path": "docs/PHASE5_REMAINING_DEPENDENCY_GRAPH.json",
+      "sha256": "f0e57ee53aedb6180781810d99b24e9b1031ba00d945442b7f524ef4ed8942a8",
+      "bytes": 951758
+    },
+    {
+      "path": "docs/G02_M06_SECURITY_DISPOSITION_BRIEF_20261210.md",
+      "sha256": "7958488a6206e4b23742c965b2eb4f9a4b048dce5d22611592999b8c52549e98",
+      "bytes": 8465
+    },
+    {
+      "path": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+      "sha256": "ae6566681940d7fb8dd31c7c32b9fe0b3cf5017213460047394341677617bb74",
+      "bytes": 105410
+    },
+    {
+      "path": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+      "sha256": "8a1e29efaecb95fd29c43c93d1d39cf19bc6b72df1c597f096c069b497707dcc",
+      "bytes": 769391
+    }
+  ]
+}

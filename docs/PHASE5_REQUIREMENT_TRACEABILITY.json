@@ -342,7 +342,30 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A1",
+          "A2",
+          "A7",
+          "SR01",
+          "FULL"
+        ],
+        "current_evidence": "Immutable original owned carrier/history and no renewed deadline are evidenced in the selected M06 protocol.",
+        "remaining_obligation": "Broader source/message/revision lineage is not closed by this local protocol; original-proof inability and parent acceptance remain open.",
+        "schedule_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "TC-MR-B06",
@@ -2294,7 +2317,29 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "evidence_refs": [
+          "A568",
+          "CONNECTED",
+          "SR01",
+          "FULL"
+        ],
+        "current_evidence": "Receipt-first identity, no restored permit and no blind retry retain bounded evidence; operational admission has current PASS.",
+        "remaining_obligation": "Complete current original proof on positive replay/old-observation acknowledgement remains experimentally unverified; Outbox/Inbox/network exactly-once are not certified by M06 child PASS.",
+        "schedule_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "TC-MR-L06",
@@ -2326,7 +2371,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "HIST",
+          "CONNECTED",
+          "FULL"
+        ],
+        "current_evidence": "The approved local selection is one charged original attempt with no automatic retry and preserved deadline/work.",
+        "remaining_obligation": "Production attempts/time/backoff/capacity/RPO/RTO/custodian choices remain unapproved; full reviewer must apply the actual local selection rather than invent numbers.",
+        "schedule_ids": [
+          "S5",
+          "S6"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "TC-MR-M01",
@@ -2358,7 +2422,22 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "SEC07",
+          "FULL"
+        ],
+        "current_evidence": "Current isolated authority/role checks are bounded; SEC07 API unsafe-role admission has its exact PASS.",
+        "remaining_obligation": "JWT/refresh/rate-limit/session/revocation/browser and integrated security acceptance remain separate; no complete Identity/security requirement PASS follows.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "TC-MR-M02",
@@ -2454,7 +2533,27 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A3",
+          "CONNECTED",
+          "A568",
+          "SR01",
+          "POLICY"
+        ],
+        "current_evidence": "Selected owned ADMIN/service boundaries reject supplied scope/identity as authority; current runner/operator denial is accepted.",
+        "remaining_obligation": "End-to-end user/channel/ranking/manual/internal paths and complete original security scope are not accepted by this correction.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "TC-MR-M05",
@@ -2486,7 +2585,23 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "A3",
+          "SEC07",
+          "FULL"
+        ],
+        "current_evidence": "The explicit local trust model is a trusted application service with separate runtime/admin/recovery roles.",
+        "remaining_obligation": "Independent human/session proof, machine-grant revocation and custody/issuer/DB-owner risks need the remaining O10/S01/S02 decisions and integrated evidence; shared-login proof is not invented.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "TC-MR-N01",
@@ -3222,7 +3337,31 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "evidence_refs": [
+          "A1",
+          "A2",
+          "A568",
+          "CONNECTED",
+          "SR01"
+        ],
+        "current_evidence": "Complete canonical original identity, receipt/result and immutable O are required; current admission correction preserves first completion.",
+        "remaining_obligation": "Runtime original-proof inability before every positive replay/old return and irreversible preservation across all routes remain the restricted evidence gap; no hash-only shortcut is accepted.",
+        "schedule_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "TC-MR-Q06",
@@ -3286,7 +3425,31 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "A568",
+          "HIST",
+          "FULL"
+        ],
+        "current_evidence": "Local contradiction hold/no retry/durable charge is selected and historically evidenced.",
+        "remaining_obligation": "O08/D12 freshness/custody/isolation, broader O09/O10 and S01-S04 production choices remain separate; restricted original-proof evidence and full mission verdict still block M06.",
+        "schedule_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "TC-MR-Q08",
@@ -4726,7 +4889,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "evidence_refs": [
+          "HIST",
+          "CONNECTED",
+          "A7",
+          "SR01"
+        ],
+        "current_evidence": "Retained financial and operational ACK-loss evidence preserves original identity/no second permit; R2 covers current operational admission.",
+        "remaining_obligation": "Old fault runs keep exact old source hashes; current-source compatibility/reuse and the broader submit/cancel/fill/fee/TP lifecycle require explicit mission/integration disposition.",
+        "schedule_ids": [
+          "S5",
+          "S6"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "MR-AT-32",
@@ -4758,7 +4940,27 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A3",
+          "CONNECTED",
+          "A568",
+          "SR01",
+          "POLICY"
+        ],
+        "current_evidence": "Selected owner/principal/deployment/writer and actual role denials are source-bound; supplied IDs do not authorize observation.",
+        "remaining_obligation": "Two-user/channel/strategy/period/TP/manual integration and production trust model coverage remain wider obligations, not accepted from service-only local evidence.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "MR-AT-33",
@@ -5238,7 +5440,25 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "CONNECTED",
+          "A568",
+          "SR01"
+        ],
+        "current_evidence": "Owned account/venue keys and actual current boundary checks have bounded real-PostgreSQL evidence.",
+        "remaining_obligation": "Full original join/FK/alternate-key/replay coverage and cross-cutting scope must receive the parent/integrated verdict; no entire DB01 PASS is inferred.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "DB02",
@@ -5334,7 +5554,30 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "evidence_refs": [
+          "A1",
+          "A2",
+          "A568",
+          "CONNECTED",
+          "FULL"
+        ],
+        "current_evidence": "Same original bytes/result binding and valid-proof replay distinctions have retained bounded evidence.",
+        "remaining_obligation": "Positive replay must establish complete CURRENT original proof; mandatory failure/inability variants remain unverified, independently of digest equality.",
+        "schedule_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "DB05",
@@ -5526,7 +5769,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "evidence_refs": [
+          "HIST",
+          "CONNECTED",
+          "A7",
+          "SR01"
+        ],
+        "current_evidence": "Distinct historical before-charge, after-charge, provisional financial crash and committed ACK-loss windows are retained; genuine rollback/current first completion have current bounded evidence.",
+        "remaining_obligation": "No old fault is relabelled current R2 execution; complete mission review must dispose of evidence reuse and required failure windows without repeating accepted work by default.",
+        "schedule_ids": [
+          "S5",
+          "S6"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "DB11",
@@ -5686,7 +5948,27 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "evidence_refs": [
+          "A4",
+          "A568",
+          "CONNECTED",
+          "HIST"
+        ],
+        "current_evidence": "Account-before-control and original authority lock ordering have source/engine evidence; R2 avoids a second connection waiting on financial locks.",
+        "remaining_obligation": "Every writer/FK/deferred/admin/recovery rank remains an original cross-cutting requirement; current complete-route acceptance is not supplied by an admission-only PASS.",
+        "schedule_ids": [
+          "S5",
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SEC01",
@@ -5718,7 +6000,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "Local database service authority is distinct from token/session authentication.",
+        "remaining_obligation": "Full JWT/issuer/audience/algorithm/session/action coverage and owner-selected production identity policy remain outside the bounded M06 verdict; no implementation defect is newly asserted here.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SEC02",
@@ -5750,7 +6046,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A3",
+          "CONNECTED",
+          "A568",
+          "SR01"
+        ],
+        "current_evidence": "Actual owned service/operator restrictions and wrong-scope denials have bounded evidence.",
+        "remaining_obligation": "Complete lists/cursors/links/queries/mutations across all application routes need integrated original-scope acceptance; restricted original-proof receipt resolution remains open.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SEC03",
@@ -5782,7 +6097,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "evidence_refs": [
+          "A3",
+          "CONNECTED",
+          "A568",
+          "SR01"
+        ],
+        "current_evidence": "Existing current-permission/expiry/lock-wait evidence and R2 natural-expiry denial preserve first financial completion.",
+        "remaining_obligation": "Do not expand selected trusted-service linearization to every human session/action/queued replay; complete security/mission coverage remains a separate disposition.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SEC04",
@@ -5814,7 +6148,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "M06 does not mint or rotate refresh sessions.",
+        "remaining_obligation": "Concurrent refresh/logout/reuse/key rotation/worker family policy and integrated evidence remain unaccepted here; separate owner/security decisions and review are needed.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SEC05",
@@ -5878,7 +6226,23 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "SEC07",
+          "SR01",
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "Prior package scans, dedicated local credentials and no unsafe runtime fallback are retained evidence; this task reads no credential material.",
+        "remaining_obligation": "This does not certify every log/error/backup/production secret path; wider security closure and key-custody decisions remain separate.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SEC07",
@@ -5910,7 +6274,23 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "SEC07",
+          "SR02",
+          "SR01",
+          "FULL"
+        ],
+        "current_evidence": "SEC07-R2 API guard and SR02 isolated all-namespace CREATE/owner denial retain exact independent PASS; R2 additionally checks actual observer admission.",
+        "remaining_obligation": "These bounded source profiles do not certify every default ACL/deployment/runtime schema, full SEC07 or integrated M11 security.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SEC08",
@@ -5942,7 +6322,25 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "evidence_refs": [
+          "CONNECTED",
+          "A568",
+          "SR02",
+          "SEC07"
+        ],
+        "current_evidence": "Retained runtime/runner/operator DML/EXECUTE/privilege and composed guard evidence remains source-bound; namespace admission is accepted.",
+        "remaining_obligation": "All direct/indirect routine/search-path/history routes across the complete application still require integrated review; no broader SEC08 PASS is inferred.",
+        "schedule_ids": [
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SEC09",
@@ -5974,7 +6372,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "A1",
+          "A2",
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "Accepted representation/codec/history limits bound their exact logical inputs; 737575 is an evidence-byte ceiling, not physical capacity.",
+        "remaining_obligation": "Production ingress/query/WAL/audit/protection capacity and browser/proxy/CSRF policy remain unapproved or integration-unaccepted; allocation cause is not resolved by passing admission tests.",
+        "schedule_ids": [
+          "S2",
+          "S3"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SEC10",
@@ -6038,7 +6455,28 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A0",
+          "A1",
+          "A3",
+          "A568",
+          "HIST"
+        ],
+        "current_evidence": "Selected successful immutable O has fixed server-derived actor/purpose/result, atomic commit semantics and historical ACK evidence.",
+        "remaining_obligation": "All finance/admin/recovery audit paths and denied-attempt production policy are not closed; restricted failure composition remains unverified.",
+        "schedule_ids": [
+          "S5",
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SEC12",
@@ -6070,7 +6508,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "Selected local service trust limitation is explicit; M06 adds no arbitrary external capability.",
+        "remaining_obligation": "Machine protection grant, user-vs-service proof and production credential/venue boundaries require remaining policy and integrated evidence, not M06 child acceptance.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "OPS01",
@@ -6102,7 +6554,30 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "evidence_refs": [
+          "A0",
+          "A568",
+          "FULL"
+        ],
+        "current_evidence": "Static complete-proof routing and negative-only invalidation retain bounded source acceptance; immutable O/resources are normative.",
+        "remaining_obligation": "Mandatory inability/contradiction schedules establishing irreversible UNKNOWN/Held across saturated/conflicting/old-return routes remain prohibited and experimentally unverified.",
+        "schedule_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "OPS02",
@@ -6166,7 +6641,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "evidence_refs": [
+          "HIST",
+          "CONNECTED",
+          "A7",
+          "SR01"
+        ],
+        "current_evidence": "Genuine encrypted COMMIT-response loss is distinguished from application ACK withholding; original obligations/no retry retained.",
+        "remaining_obligation": "Old transport/ACK source identities remain historical; external submit/cancel and complete current-source mission coverage need separate disposition, not a new experiment in this task.",
+        "schedule_ids": [
+          "S5",
+          "S6"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "OPS04",
@@ -6230,7 +6724,23 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "SEC07",
+          "SR02",
+          "SR01",
+          "FULL"
+        ],
+        "current_evidence": "Exact unsafe-role/target admission and original write-refusal boundaries have bounded evidence; no API/financial runtime is started.",
+        "remaining_obligation": "Do not infer acceptance of every provider/grammar/deployment path or replace the read-only/default refusal contract without separate review.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "OPS06",
@@ -6486,7 +6996,28 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "evidence_refs": [
+          "A0",
+          "A3",
+          "A4",
+          "A568",
+          "CONNECTED"
+        ],
+        "current_evidence": "Closed SQL signatures, principal/current owner, expected original template, lock/CAS, replay and UNKNOWN contracts have retained code/migration review.",
+        "remaining_obligation": "Every future routine and recovery/admin path still needs its own original-scope coverage; restricted proof composition and parent acceptance remain open.",
+        "schedule_ids": [
+          "S5",
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "DB18",
@@ -6550,7 +7081,23 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "A3",
+          "SR01",
+          "FULL"
+        ],
+        "current_evidence": "Exact service login plus original identity DATA is treated as local trusted-service authority, never independent human authentication.",
+        "remaining_obligation": "O10 threat model/independent user and machine-grant authorization and revocation evidence remain separate; service assertions cannot close this full requirement.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SEC14",
@@ -6582,7 +7129,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "A3",
+          "CONNECTED",
+          "FULL"
+        ],
+        "current_evidence": "Selected local wrong-role/scope/permission denials are retained within their declared trust model.",
+        "remaining_obligation": "Complete O10-selected actor/grant/action/audience/verifier and issuer/owner risk evidence is not closed by local checks or admission PASS.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "OPS07",
@@ -6988,7 +7554,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "evidence_refs": [
+          "CONNECTED",
+          "A568",
+          "FULL"
+        ],
+        "current_evidence": "Retained same-original/changed-payload/version cases establish only their exact original source/result behavior.",
+        "remaining_obligation": "Broader closed-state/direction/profile and failed-current-original-proof replay coverage requires parent/integrated disposition; no fresh execution is claimed.",
+        "schedule_ids": [
+          "S1",
+          "S4",
+          "S5"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A11",
@@ -7050,7 +7635,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "evidence_refs": [
+          "HIST",
+          "CONNECTED",
+          "A7",
+          "SR01"
+        ],
+        "current_evidence": "Distinct retained committed-but-unacknowledged cases preserve one original receipt; current first-COMMIT-after-denial and genuine rollback remain bounded PASS.",
+        "remaining_obligation": "Original completion/authority wait semantics and source reuse need explicit full mission assessment; absence before completion never authorizes retry.",
+        "schedule_ids": [
+          "S5",
+          "S6"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A13",
@@ -7298,7 +7902,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "evidence_refs": [
+          "HIST",
+          "CONNECTED",
+          "A7",
+          "SR01"
+        ],
+        "current_evidence": "Historical serialization/deadlock/timeout/crash/restart and current completion contention/cancellation evidence retain their identities.",
+        "remaining_obligation": "Separate commands are not merged into a fictional single run; old crash evidence is not current R2 execution and parent evidence disposition remains outstanding.",
+        "schedule_ids": [
+          "S5",
+          "S6"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A21",
@@ -7329,7 +7952,27 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "CONNECTED",
+          "A568",
+          "SR02",
+          "SEC07",
+          "SR01"
+        ],
+        "current_evidence": "Local wrong owner/actual role/direct-write/unsafe-schema/fallback denials have bounded evidence.",
+        "remaining_obligation": "The complete original administrator/cross-user/all-application route matrix remains integration-unaccepted; restricted original-proof route coverage stays open.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A22",
@@ -7391,7 +8034,25 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A568"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "First-application versus replay contract is accepted; live restricted failure composition remains unverified.",
+        "schedule_ids": [
+          "S5",
+          "S6"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-02",
@@ -7422,7 +8083,28 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A568"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "Irreversible O+U is accepted as contract; all-route failed-proof runtime evidence is not supplied by contract PASS.",
+        "schedule_ids": [
+          "S1",
+          "S2",
+          "S4",
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-03",
@@ -7453,7 +8135,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A568"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "Historical AppliedCommitted/current UnknownHeld distinction is accepted; restricted failure-path and ACK source attribution remain separate.",
+        "schedule_ids": [
+          "S1",
+          "S4",
+          "S6"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-04",
@@ -7484,7 +8185,24 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A568"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "Contract requires the safety9-first sequence; the restricted failed-proof/replay variant remains unverified.",
+        "schedule_ids": [
+          "S1"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-05",
@@ -7515,7 +8233,24 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A568"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "Contract accepts the eleven-fact bound; saturated restricted integrity preservation is not experimentally closed.",
+        "schedule_ids": [
+          "S2"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-06",
@@ -7546,7 +8281,25 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A568"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "Nonstorage/duplicate/conflict semantics are accepted; failed-current-proof early-return behavior still lacks required runtime evidence.",
+        "schedule_ids": [
+          "S3",
+          "S4"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-07",
@@ -7577,7 +8330,25 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A568"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "Forward/inverse/deferred predicates are accepted as contract; complete composed runtime route coverage is a separate evidence obligation.",
+        "schedule_ids": [
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-08",
@@ -7608,7 +8379,24 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A568"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "New-O first-commit-in-U prohibition is accepted as contract; retained guard executions stay at their original sources.",
+        "schedule_ids": [
+          "S6"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-09",
@@ -7639,7 +8427,30 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A568"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "No permit/retry/release/renewal invariant is accepted as contract; preservation under restricted proof inability remains unverified.",
+        "schedule_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-10",
@@ -7670,7 +8481,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A568"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "Fixed successful audit purpose/result mapping is accepted; this does not authenticate a live caller or prove all runtime paths.",
+        "schedule_ids": [
+          "S5",
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-11",
@@ -7701,7 +8531,25 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A568"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "Original carrier/purpose boundary is accepted and unchanged; runtime current authority and complete positive proof are separate.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-12",
@@ -7732,7 +8580,24 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A568"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "Atomic audit/state contract is accepted; historical ACK/deferred-fault evidence is not fresh current-source execution.",
+        "schedule_ids": [
+          "S6"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-13",
@@ -7763,7 +8628,25 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A568"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "Exact count/Evidence representation bound is accepted; it is neither physical capacity certification nor saturated negative-proof evidence.",
+        "schedule_ids": [
+          "S2",
+          "S3"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-14",
@@ -7794,7 +8677,22 @@
       "owner_decision": "Abort application remains disabled; full M06 needs explicit accepted unsupported disposition or separately reviewed genuine proof choice.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A4"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "Committed-only contract and accepted D1 retain unsupported operator Abort; genuine ordinary rollback remains mandatory and separately evidenced.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "A0-R1-15",
@@ -7825,7 +8723,22 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "accepted",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A0",
+          "CONTRACT",
+          "A1"
+        ],
+        "current_evidence": "Genuine PASS — A0-R1 CONTRACT ONLY; no implementation/runtime acceptance follows from that contract verdict.",
+        "remaining_obligation": "Proposed DATA-only next-child contract is accepted; A1 DATA later received its own bounded PASS, without application/parent acceptance.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0011",
@@ -12610,7 +13523,27 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A1",
+          "A3",
+          "CONNECTED",
+          "SR01",
+          "POLICY"
+        ],
+        "current_evidence": "The M06 original carrier, keys and current authority bind an individual owned account/venue.",
+        "remaining_obligation": "Full multi-user platform implementation and integrated acceptance are broader than this local M06 proof; no complete-platform PASS follows.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0272",
@@ -12643,7 +13576,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "This original list-introduction row is retained as context for its following independent-user clauses.",
+        "remaining_obligation": "It is not a self-closing feature; apply the complete child clauses and original source context, without treating a heading as acceptance.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0274",
@@ -12676,7 +13623,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A1",
+          "A3",
+          "CONNECTED",
+          "SR01"
+        ],
+        "current_evidence": "M06 preserves owned account and venue identity and rejects substitutions.",
+        "remaining_obligation": "Multiple-account application/query/integration behavior is not entirely established by local account-bound fixtures.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0275",
@@ -12709,7 +13675,22 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A1",
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "Original immutable lineage is retained in the M06 carrier where applicable.",
+        "remaining_obligation": "Multiple signal-source behavior and source-use integration remain wider requirements; no source parser/execution authority is inferred.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0276",
@@ -12742,7 +13723,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "M06 does not invent a new risk profile or change original limits.",
+        "remaining_obligation": "Independent risk-profile selection/integration remains governed by original owner policy and later mission acceptance.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0277",
@@ -12775,7 +13770,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "The only selected local execution policy is no automatic retry with one original charged attempt.",
+        "remaining_obligation": "Other execution policies require explicit selection and evidence; production retry/time numbers remain unapproved.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0278",
@@ -12808,7 +13817,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "No leverage/economic setting is changed by M06 admission or this reconciliation.",
+        "remaining_obligation": "Per-user leverage and supported venue economics remain original later-scope/owner-policy obligations, not implicitly accepted or permanently excluded.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0279",
@@ -12841,7 +13864,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "M06 preserves its original owned immutable operation rather than selecting trading preferences.",
+        "remaining_obligation": "Independent preference semantics and supported product scope need their original policy/integration disposition.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0280",
@@ -12874,7 +13911,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A1",
+          "CONNECTED",
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "Owned original operation identity and retained resources are evidenced in the local protocol.",
+        "remaining_obligation": "Complete independent orders/positions lifecycle remains later ledger/Paper integration, not current M06 acceptance.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0281",
@@ -12907,7 +13963,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "evidence_refs": [
+          "FULL",
+          "POLICY"
+        ],
+        "current_evidence": "No reporting feature is implemented or certified by the bounded admission/security fixes.",
+        "remaining_obligation": "Independent per-user performance-report acceptance has no complete evidence in this M06 packet; its original later requirement remains binding.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0283",
@@ -12940,7 +14010,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A3",
+          "CONNECTED",
+          "A568",
+          "SR01"
+        ],
+        "current_evidence": "Selected current owner/principal/deployment/writer and actual role denials have source-bound real-database evidence.",
+        "remaining_obligation": "Zero foreign disclosure/effects across every signal/order/position/private-data route remains a full integrated obligation, not a global PASS from local cases.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0285",
@@ -12973,7 +14062,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A3",
+          "CONNECTED",
+          "A568",
+          "SR01"
+        ],
+        "current_evidence": "Owned application host and controlled SQL boundaries are separately checked for the local original.",
+        "remaining_obligation": "Complete application/database query surface and all alternate routes require original integrated acceptance; restricted receipt-proof evidence is still open.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0291",
@@ -19045,7 +20153,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "The original security-list introduction is preserved with its source context.",
+        "remaining_obligation": "Do not count this structural row as an independently implemented security feature; each following clause retains its own evidence requirement.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0587",
@@ -19078,7 +20200,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "M06 database service identity is not ASP.NET Core Identity acceptance.",
+        "remaining_obligation": "The integrated identity/user/session requirement and applicable owner security choices remain separate and unaccepted here.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0588",
@@ -19111,7 +20247,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "Local database authentication is explicitly distinct from JWT authentication.",
+        "remaining_obligation": "JWT authentication/validation/session policy and complete integrated evidence remain separate; no new defect or completion is inferred from this docs task.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0589",
@@ -19144,7 +20294,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "No refresh-token/session-family capability is introduced by the bounded M06 fixes.",
+        "remaining_obligation": "Secure refresh rotation/reuse/logout policy and relevant independent integrated evidence remain outstanding outside this bounded verdict.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0590",
@@ -19177,7 +20341,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A3",
+          "CONNECTED",
+          "SR01",
+          "SEC07"
+        ],
+        "current_evidence": "Actual database capability role plus current owner/purpose checks have exact bounded evidence.",
+        "remaining_obligation": "Full API RBAC/current user/action authorization is not satisfied by a service login; integrated scope remains open.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0591",
@@ -19210,7 +20393,25 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A3",
+          "CONNECTED",
+          "SR01"
+        ],
+        "current_evidence": "Original owned user/account/venue identity and denials are retained in the local protocol.",
+        "remaining_obligation": "Complete user-data isolation across all platform features remains a separate original acceptance obligation.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0592",
@@ -19243,7 +20444,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "Logical M06 record/work bounds are not API ingress rate limiting.",
+        "remaining_obligation": "Rate-limit/proxy/capacity/protection behavior requires remaining policy and integrated security evidence; it is not certified here.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0593",
@@ -19276,7 +20491,27 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "A0",
+          "A1",
+          "A568",
+          "HIST"
+        ],
+        "current_evidence": "Immutable successful operator O and historical/current result separation have bounded evidence.",
+        "remaining_obligation": "Complete platform audit logging and current failure-path composition remain wider obligations, not blanket audit acceptance.",
+        "schedule_ids": [
+          "S5",
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0594",
@@ -19342,7 +20577,22 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "SEC07",
+          "SR01",
+          "POLICY"
+        ],
+        "current_evidence": "Retained exact package credential/private-key scans and local secret separation are evidence for their specific outputs.",
+        "remaining_obligation": "Every log/error/provider/backup path and production custody remain unclosed by those scans; no fresh scan of private secrets is performed in this task.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0596",
@@ -19375,7 +20625,22 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "SEC07",
+          "SR02",
+          "POLICY"
+        ],
+        "current_evidence": "Unsafe API/isolated caller profiles fail closed in their exact reviewed scopes.",
+        "remaining_obligation": "Complete secure production configuration and custody/rotation/compromise policy remain separate from local readiness checks.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0598",
@@ -19474,7 +20739,22 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "evidence_refs": [
+          "SEC07",
+          "SR01",
+          "POLICY"
+        ],
+        "current_evidence": "Prior bounded evidence scans retain no credential/private-key output for those packages.",
+        "remaining_obligation": "Never-in-any-log is broader than sampled packages; integrated logging/error/provider acceptance remains required.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0602",
@@ -19507,7 +20787,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "M06 adds no frontend secret-return path.",
+        "remaining_obligation": "Complete frontend/API exclusion of real credentials has no full evidence verdict in this local M06 packet and remains an original integrated obligation.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0603",
@@ -19573,7 +20867,21 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "POLICY",
+          "FULL"
+        ],
+        "current_evidence": "No real exchange credential decryption or runtime provider is activated by M06.",
+        "remaining_obligation": "Production authorized-service decryptability/key custody/rotation/compromise/backup policy and evidence remain unapproved or integration-unaccepted.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0606",
@@ -19672,7 +20980,26 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "security"
+      "scope_profile": "security",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "evidence_refs": [
+          "CONNECTED",
+          "A568",
+          "SR01",
+          "SR02"
+        ],
+        "current_evidence": "Retained cross-scope/actual-role/expiry denials include the new runner/operator cases and original eleven identity/boundary cases.",
+        "remaining_obligation": "The complete original user/application authorization test matrix still needs integrated disposition; no test is discovered or executed in this task.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "SRC-M-L0616",
@@ -28530,7 +29857,36 @@
       "owner_decision": "No additional decision for offline DATA. See PHASE5_SCOPE_RECONCILIATION.md decision register for downstream blockers.",
       "status": "in progress",
       "exclusion_rationale": "No permanent requirement exclusion asserted. Conditional scope boundary is subject to original source precedence and independent closure review.",
-      "scope_profile": "attempt"
+      "scope_profile": "attempt",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "evidence_refs": [
+          "A0",
+          "A568",
+          "CONNECTED",
+          "SR01",
+          "SR02",
+          "SEC07",
+          "POLICY",
+          "FULL",
+          "HIST"
+        ],
+        "current_evidence": "All bounded child corrections/PASS and published exact source are preserved; the current SR01 P2 is closed only in R2 scope.",
+        "remaining_obligation": "M06-EVID-IR-01 plus legitimate human disposition, complete original policy/87-row/seven-schedule evidence reconciliation and explicit full-M06 nonauthor verdict remain mandatory. No parent acceptance by aggregation.",
+        "schedule_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "TC-EX-G02-M07",
@@ -28743,7 +30099,21 @@
           "bytes": 11892,
           "sha256": "ff36ae367c4528b19abdb35233842210f63dd7f2694c4a61e4c0c3f384130936"
         }
-      ]
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A1",
+          "A0"
+        ],
+        "current_evidence": "Unchanged immutable Committed-intent/audit DATA-only child retains genuine bounded PASS.",
+        "remaining_obligation": "No live authority/application/positive proof/permit or complete parent acceptance is supplied by DATA-only acceptance.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "G02-M06-A2-RULES",
@@ -28856,7 +30226,29 @@
           "path": "tests/TradeCore.UnitTests/RetentionAdminApplicationRulesTests.cs",
           "sha256": "f85254382b8c027b93e520b5a4f057085bf597ec1ad54e0854c8155f2835a5e4"
         }
-      ]
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A2",
+          "A0"
+        ],
+        "current_evidence": "Unchanged pure history/transition/audit-data rules retain bounded PASS.",
+        "remaining_obligation": "Pure rule acceptance does not execute the restricted runtime integrity schedules or grant operator application authority.",
+        "schedule_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "G02-M06-A3-APP-EVIDENCE",
@@ -28944,7 +30336,24 @@
           "path": "tests/TradeCore.UnitTests/RetentionAdminApplicationEvidenceTests.cs",
           "sha256": "54cada591697bed002fc457b7e6b9cb869d1b8dd9630c734122fa362f35fecde"
         }
-      ]
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A3",
+          "A0"
+        ],
+        "current_evidence": "Unchanged application-purpose ADMIN evidence boundary retains CODE-ONLY PASS at its exact scope.",
+        "remaining_obligation": "Live integration/full original proof on every replay/observer path is not accepted solely by the A3 factory verdict.",
+        "schedule_ids": [
+          "S5",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "G02-M06-A4-DEFERRED-GUARDS",
@@ -29695,6 +31104,23 @@
         "meaning": "Ownership/handoff gate stop, no asserted technical defect; no independent build/test; author evidence audit incomplete.",
         "ownership_reconciliation": "Human manual review and primary continuation overlapped announcements. Reviewer final snapshot19:02:40 UTC had zero repository drift; primary recovery19:02:18 snapshot also exact. No concurrent repository edit or build/test by reviewer. Old release/earlier idle observation did not establish uncontested ownership. Preserve the race and correct with a new frozen handoff; do not infer acceptance or interrupt any peer.",
         "new_primary_source_commands": "T1-R1 source/tests and author verification are separate later revision, not reviewed old candidate; exact command UTC in new evidence. Reviewer now explicitly finished/released; no active reviewer claim."
+      },
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A4",
+          "CONNECTED"
+        ],
+        "current_evidence": "Original prospective guard correction retains CODE-ONLY PASS; separate A4-R2 runtime syntax disposition is preserved.",
+        "remaining_obligation": "Do not promote the early source-only verdict into independent execution of every current composed route.",
+        "schedule_ids": [
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
       }
     },
     {
@@ -29752,6 +31178,21 @@
         "meaning": "Ownership/handoff gate stop, no asserted technical defect; no independent build/test; author evidence audit incomplete.",
         "ownership_reconciliation": "Human manual review and primary continuation overlapped announcements. Reviewer final snapshot19:02:40 UTC had zero repository drift; primary recovery19:02:18 snapshot also exact. No concurrent repository edit or build/test by reviewer. Old release/earlier idle observation did not establish uncontested ownership. Preserve the race and correct with a new frozen handoff; do not infer acceptance or interrupt any peer.",
         "new_primary_source_commands": "T1-R1 source/tests and author verification are separate later revision, not reviewed old candidate; exact command UTC in new evidence. Reviewer now explicitly finished/released; no active reviewer claim."
+      },
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "A4",
+          "A0",
+          "POLICY"
+        ],
+        "current_evidence": "Owner-selected unsupported operator Abort retains DISPOSITION-ONLY PASS.",
+        "remaining_obligation": "No successful operator Abort is implemented or required by that selection; ordinary genuine whole rollback/UNKNOWN/ACK/restart duties remain mandatory.",
+        "schedule_ids": [],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
       }
     },
     {
@@ -29801,7 +31242,7 @@
       "database_approval": "Final human MASTER sections3/3.1/3.2; verified isolated owned target only.",
       "security_approval": "Author engineering; bounded eligible independent acceptance pending.",
       "owner_decision": "Unsupported operator Abort D1 accepted; no original rollback/UNKNOWN/restart duty waived.",
-      "status": "historical_bounded_pass_current_source_remediation_pending",
+      "status": "bounded_independent_T2_SR02_profile_pass",
       "exclusion_rationale": "No original requirement waived; no full M06/G02/Phase5 acceptance.",
       "review_history": [
         {
@@ -29816,44 +31257,17 @@
           "previous": "accepted_bounded",
           "utc": "2026-12-09T20:01:52.119767+00:00",
           "historical_bounded_pass_preserved": true
+        },
+        {
+          "status": "historical_bounded_pass_current_source_remediation_pending",
+          "date": "2026-12-10 Asia/Dubai",
+          "superseded_by": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md"
         }
       ],
       "current_author_revision": {
-        "utc": "2026-12-09T22:01:05.832250+00:00",
-        "official_mission": "TC-EX-G02-M06",
-        "revision": "M06-SR-01 R2",
-        "status": "AUTHOR VERIFIED; independent disposition PENDING",
-        "finding": "P2 M06-SR01-IR-01",
-        "independent_report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
-        "report": "docs/G02_M06_SR01_R2_REMEDIATION_20261210.md",
-        "source_test_hashes": [
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
-            "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
-            "bytes": 18304
-          },
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
-            "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
-            "bytes": 12345
-          },
-          {
-            "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
-            "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
-            "bytes": 8531
-          }
-        ],
-        "sr02": "INDEPENDENT PASS ONLY; three files exact",
-        "sec07_r2": "bounded independent PASS; source exact",
-        "each_configuration": {
-          "unit": 15,
-          "actual_postgres": 21,
-          "failed": 0,
-          "skipped": 0,
-          "source_drift": 0
-        },
-        "restricted_experiments_run": false,
-        "full_m06_accepted": false
+        "revision": "Published SR01-R2 / preserved SR02",
+        "status": "AUTHOR VERIFIED; existing exact bounded independent PASS recorded",
+        "published_head": "1b314bb2b58b53ff92e301d9403429e0be425462"
       },
       "author_revision_history": [
         {
@@ -29926,7 +31340,69 @@
             "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs"
           ]
         }
-      ]
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "CONNECTED",
+          "SR02",
+          "SEC07"
+        ],
+        "current_evidence": "Historical T2 bounded PASS plus exact SR02 isolated schema-authority PASS is retained; source remains exact.",
+        "remaining_obligation": "No full security/M06 acceptance; SEC07 API PASS is separate from this isolated connection and must not be merged into generic deployment certification.",
+        "schedule_ids": [
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      },
+      "historical_author_revisions": [
+        {
+          "utc": "2026-12-09T22:01:05.832250+00:00",
+          "official_mission": "TC-EX-G02-M06",
+          "revision": "M06-SR-01 R2",
+          "status": "AUTHOR VERIFIED; independent disposition PENDING",
+          "finding": "P2 M06-SR01-IR-01",
+          "independent_report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
+          "report": "docs/G02_M06_SR01_R2_REMEDIATION_20261210.md",
+          "source_test_hashes": [
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+              "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+              "bytes": 18304
+            },
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+              "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+              "bytes": 12345
+            },
+            {
+              "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+              "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+              "bytes": 8531
+            }
+          ],
+          "sr02": "INDEPENDENT PASS ONLY; three files exact",
+          "sec07_r2": "bounded independent PASS; source exact",
+          "each_configuration": {
+            "unit": 15,
+            "actual_postgres": 21,
+            "failed": 0,
+            "skipped": 0,
+            "source_drift": 0
+          },
+          "restricted_experiments_run": false,
+          "full_m06_accepted": false
+        }
+      ],
+      "current_independent_disposition": {
+        "scope": "M06-SR-02 ONLY",
+        "verdict": "INDEPENDENT PASS",
+        "report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
+        "report_sha256": "2c00b74b9438e5565af7d65dd4ef52dc02c6e1a8556dbd67e756a16e57c78da9"
+      }
     },
     {
       "id": "G02-M06-E1-ISOLATED-SCHEMA",
@@ -29996,7 +31472,23 @@
           "verdict": "PASS — M06-A4-R2 ONLY"
         }
       ],
-      "full_m06_accepted": false
+      "full_m06_accepted": false,
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "evidence_refs": [
+          "CONNECTED"
+        ],
+        "current_evidence": "Separate exact syntax-only runtime correction retains genuine bounded PASS; frozen R1 remains intact.",
+        "remaining_obligation": "This is not acceptance of every ADMIN/observer/proof schedule or new current-source fault execution.",
+        "schedule_ids": [
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "G02-M06-A5-COMPOSED-APPLICATION",
@@ -30067,7 +31559,30 @@
         }
       ],
       "full_m06_accepted": false,
-      "current_remediation": "M06-A5-A6-A8-R1"
+      "current_remediation": "M06-A5-A6-A8-R1",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "evidence_refs": [
+          "A568",
+          "FULL",
+          "A0"
+        ],
+        "current_evidence": "A5-R1 bounded source/evidence-flow PASS remains; complete live proof is statically required before existing-O responses.",
+        "remaining_obligation": "Restricted failed-original-proof/replay/conflict/saturated runtime composition remains M06-EVID-IR-01, experimentally unverified without human disposition.",
+        "schedule_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "G02-M06-A6-OBSERVER-DISPATCH",
@@ -30144,7 +31659,7 @@
       "database_approval": "Final human MASTER3/3.1/3.2; verified isolated owned target only.",
       "security_approval": "Bounded source correction accepted only; restricted experiments remain prohibited and unverified.",
       "owner_decision": "Unsupported operator Abort D1 accepted; ordinary rollback/UNKNOWN/restart duties preserved.",
-      "status": "historical_bounded_pass_current_source_remediation_pending",
+      "status": "bounded_prior_child_and_SR01_R2_admission_pass_full_m06_evidence_open",
       "exclusion_rationale": "No original requirement waived; no full M06/G02/Phase5 acceptance.",
       "review_history": [
         {
@@ -30188,44 +31703,17 @@
           "previous": "bounded_independently_accepted_restricted_experiment_unverified",
           "utc": "2026-12-09T20:01:52.119767+00:00",
           "historical_bounded_pass_preserved": true
+        },
+        {
+          "status": "historical_bounded_pass_current_source_remediation_pending",
+          "date": "2026-12-10 Asia/Dubai",
+          "superseded_by": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md"
         }
       ],
       "current_author_revision": {
-        "utc": "2026-12-09T22:01:05.832250+00:00",
-        "official_mission": "TC-EX-G02-M06",
-        "revision": "M06-SR-01 R2",
-        "status": "AUTHOR VERIFIED; independent disposition PENDING",
-        "finding": "P2 M06-SR01-IR-01",
-        "independent_report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
-        "report": "docs/G02_M06_SR01_R2_REMEDIATION_20261210.md",
-        "source_test_hashes": [
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
-            "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
-            "bytes": 18304
-          },
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
-            "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
-            "bytes": 12345
-          },
-          {
-            "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
-            "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
-            "bytes": 8531
-          }
-        ],
-        "sr02": "INDEPENDENT PASS ONLY; three files exact",
-        "sec07_r2": "bounded independent PASS; source exact",
-        "each_configuration": {
-          "unit": 15,
-          "actual_postgres": 21,
-          "failed": 0,
-          "skipped": 0,
-          "source_drift": 0
-        },
-        "restricted_experiments_run": false,
-        "full_m06_accepted": false
+        "revision": "Published SR01-R2 / preserved SR02",
+        "status": "AUTHOR VERIFIED; existing exact bounded independent PASS recorded",
+        "published_head": "1b314bb2b58b53ff92e301d9403429e0be425462"
       },
       "author_revision_history": [
         {
@@ -30284,7 +31772,97 @@
           "phase5": "INCOMPLETE",
           "new_top_level_phase": false
         }
-      ]
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "evidence_refs": [
+          "A568",
+          "SR01",
+          "FULL",
+          "A0"
+        ],
+        "current_evidence": "A6-R1 historical bounded PASS plus current SR01-R2 ordinary-rollback admission PASS is retained.",
+        "remaining_obligation": "Current runtime inability before old/conflicting/early-return acknowledgement and irreversible UNKNOWN/Held preservation remain experimentally unverified; admission PASS is not original-proof integrity evidence.",
+        "schedule_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5",
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      },
+      "historical_author_revisions": [
+        {
+          "utc": "2026-12-09T22:01:05.832250+00:00",
+          "official_mission": "TC-EX-G02-M06",
+          "revision": "M06-SR-01 R2",
+          "status": "AUTHOR VERIFIED; independent disposition PENDING",
+          "finding": "P2 M06-SR01-IR-01",
+          "independent_report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
+          "report": "docs/G02_M06_SR01_R2_REMEDIATION_20261210.md",
+          "source_test_hashes": [
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+              "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+              "bytes": 18304
+            },
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+              "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+              "bytes": 12345
+            },
+            {
+              "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+              "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+              "bytes": 8531
+            }
+          ],
+          "sr02": "INDEPENDENT PASS ONLY; three files exact",
+          "sec07_r2": "bounded independent PASS; source exact",
+          "each_configuration": {
+            "unit": 15,
+            "actual_postgres": 21,
+            "failed": 0,
+            "skipped": 0,
+            "source_drift": 0
+          },
+          "restricted_experiments_run": false,
+          "full_m06_accepted": false
+        }
+      ],
+      "current_independent_disposition": {
+        "scope": "M06-SR-01 R2 ONLY",
+        "verdict": "INDEPENDENT PASS",
+        "finding": "P2 M06-SR01-IR-01 resolved for exact R2 source",
+        "report": "docs/G02_M06_SR01_R2_INDEPENDENT_REVIEW_20261210.md",
+        "report_sha256": "1efb0f5e140556d7d3297fbb5d511127cefe3f873ec48008793bbc1546a1909f",
+        "reviewer": "01a23df8-bd13-7ee0-a829-6779d317433c",
+        "source_files": [
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+            "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+            "bytes": 18304
+          },
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+            "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+            "bytes": 12345
+          },
+          {
+            "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+            "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+            "bytes": 8531
+          }
+        ],
+        "attribution": "Existing genuine verdict inspected; not a new review/execution",
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "G02-M06-A7-ONE-USE-DURABILITY",
@@ -30315,7 +31893,7 @@
       "database_approval": "Final human MASTER3/3.1/3.2; verified isolated owned target only.",
       "security_approval": "No independent acceptance inferred.",
       "owner_decision": "Unsupported operator Abort D1 accepted; ordinary rollback/UNKNOWN/restart duties preserved.",
-      "status": "historical_bounded_pass_current_source_remediation_pending",
+      "status": "bounded_prior_child_and_SR01_R2_admission_pass_full_m06_evidence_open",
       "exclusion_rationale": "No original requirement waived; no full M06/G02/Phase5 acceptance.",
       "review_history": [
         {
@@ -30330,44 +31908,17 @@
           "previous": "accepted_bounded",
           "utc": "2026-12-09T20:01:52.119767+00:00",
           "historical_bounded_pass_preserved": true
+        },
+        {
+          "status": "historical_bounded_pass_current_source_remediation_pending",
+          "date": "2026-12-10 Asia/Dubai",
+          "superseded_by": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md"
         }
       ],
       "current_author_revision": {
-        "utc": "2026-12-09T22:01:05.832250+00:00",
-        "official_mission": "TC-EX-G02-M06",
-        "revision": "M06-SR-01 R2",
-        "status": "AUTHOR VERIFIED; independent disposition PENDING",
-        "finding": "P2 M06-SR01-IR-01",
-        "independent_report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
-        "report": "docs/G02_M06_SR01_R2_REMEDIATION_20261210.md",
-        "source_test_hashes": [
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
-            "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
-            "bytes": 18304
-          },
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
-            "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
-            "bytes": 12345
-          },
-          {
-            "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
-            "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
-            "bytes": 8531
-          }
-        ],
-        "sr02": "INDEPENDENT PASS ONLY; three files exact",
-        "sec07_r2": "bounded independent PASS; source exact",
-        "each_configuration": {
-          "unit": 15,
-          "actual_postgres": 21,
-          "failed": 0,
-          "skipped": 0,
-          "source_drift": 0
-        },
-        "restricted_experiments_run": false,
-        "full_m06_accepted": false
+        "revision": "Published SR01-R2 / preserved SR02",
+        "status": "AUTHOR VERIFIED; existing exact bounded independent PASS recorded",
+        "published_head": "1b314bb2b58b53ff92e301d9403429e0be425462"
       },
       "author_revision_history": [
         {
@@ -30426,7 +31977,93 @@
           "phase5": "INCOMPLETE",
           "new_top_level_phase": false
         }
-      ]
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "evidence_refs": [
+          "CONNECTED",
+          "A7",
+          "HIST",
+          "SR01",
+          "FULL"
+        ],
+        "current_evidence": "Original A7 bounded PASS and exact SR01-R2 completion/admission PASS coexist; real prior ACK/crash/restart data retain per-run manifests.",
+        "remaining_obligation": "No new-source fault/restart execution is claimed; complete original-M06 reviewer must explicitly dispose of historical-source reuse and the remaining integrity gap.",
+        "schedule_ids": [
+          "S5",
+          "S6"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      },
+      "historical_author_revisions": [
+        {
+          "utc": "2026-12-09T22:01:05.832250+00:00",
+          "official_mission": "TC-EX-G02-M06",
+          "revision": "M06-SR-01 R2",
+          "status": "AUTHOR VERIFIED; independent disposition PENDING",
+          "finding": "P2 M06-SR01-IR-01",
+          "independent_report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
+          "report": "docs/G02_M06_SR01_R2_REMEDIATION_20261210.md",
+          "source_test_hashes": [
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+              "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+              "bytes": 18304
+            },
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+              "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+              "bytes": 12345
+            },
+            {
+              "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+              "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+              "bytes": 8531
+            }
+          ],
+          "sr02": "INDEPENDENT PASS ONLY; three files exact",
+          "sec07_r2": "bounded independent PASS; source exact",
+          "each_configuration": {
+            "unit": 15,
+            "actual_postgres": 21,
+            "failed": 0,
+            "skipped": 0,
+            "source_drift": 0
+          },
+          "restricted_experiments_run": false,
+          "full_m06_accepted": false
+        }
+      ],
+      "current_independent_disposition": {
+        "scope": "M06-SR-01 R2 ONLY",
+        "verdict": "INDEPENDENT PASS",
+        "finding": "P2 M06-SR01-IR-01 resolved for exact R2 source",
+        "report": "docs/G02_M06_SR01_R2_INDEPENDENT_REVIEW_20261210.md",
+        "report_sha256": "1efb0f5e140556d7d3297fbb5d511127cefe3f873ec48008793bbc1546a1909f",
+        "reviewer": "01a23df8-bd13-7ee0-a829-6779d317433c",
+        "source_files": [
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+            "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+            "bytes": 18304
+          },
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+            "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+            "bytes": 12345
+          },
+          {
+            "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+            "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+            "bytes": 8531
+          }
+        ],
+        "attribution": "Existing genuine verdict inspected; not a new review/execution",
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "G02-M06-A8-CONTROLLED-MIGRATION",
@@ -30497,7 +32134,26 @@
         }
       ],
       "full_m06_accepted": false,
-      "current_remediation": "M06-A5-A6-A8-R1"
+      "current_remediation": "M06-A5-A6-A8-R1",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "evidence_refs": [
+          "A568",
+          "MIGRATION",
+          "HIST",
+          "FULL"
+        ],
+        "current_evidence": "A8-R1 bounded PASS and exact seventh artifact18a0795428cf80659bdb9885774cf22c3eededf459b79bc14870771bb5fa8d35 retain controlled rollback/install/idempotence/restore evidence.",
+        "remaining_obligation": "Installer/restore executions are historical author evidence inspected independently, not fresh execution or a waiver of restricted original-proof evidence/full mission verdict.",
+        "schedule_ids": [
+          "S6",
+          "S7"
+        ],
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false,
+        "new_independent_verdict": false
+      }
     },
     {
       "id": "G02-SEC07-RUNTIME-R1",
@@ -31906,6 +33562,33 @@
         "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
         "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs"
       ]
+    },
+    {
+      "scope": "M06-SR-01 R2 ONLY",
+      "verdict": "INDEPENDENT PASS",
+      "finding": "P2 M06-SR01-IR-01 resolved for exact R2 source",
+      "report": "docs/G02_M06_SR01_R2_INDEPENDENT_REVIEW_20261210.md",
+      "report_sha256": "1efb0f5e140556d7d3297fbb5d511127cefe3f873ec48008793bbc1546a1909f",
+      "reviewer": "01a23df8-bd13-7ee0-a829-6779d317433c",
+      "source_files": [
+        {
+          "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+          "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+          "bytes": 18304
+        },
+        {
+          "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+          "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+          "bytes": 12345
+        },
+        {
+          "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+          "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+          "bytes": 8531
+        }
+      ],
+      "attribution": "Existing genuine verdict inspected; not a new review/execution",
+      "full_m06_accepted": false
     }
   ],
   "current_scope_assessments": [
@@ -31932,6 +33615,24 @@
       "sr02": "bounded independently accepted; source exact",
       "full_m06_accepted": false,
       "restricted_experiment_verified": false,
+      "phase5": "INCOMPLETE"
+    },
+    {
+      "date": "2026-12-10 Asia/Dubai",
+      "utc": "2026-12-10T01:05:32.566394+00:00",
+      "kind": "post-publication author documentation reconciliation; no new verdict",
+      "published_head": "1b314bb2b58b53ff92e301d9403429e0be425462",
+      "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+      "row_dispositions": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+      "decision_brief": "docs/G02_M06_SECURITY_DISPOSITION_BRIEF_20261210.md",
+      "sr01_r2": "INDEPENDENT PASS ONLY",
+      "sr02": "INDEPENDENT PASS ONLY",
+      "sec07_r2": "INDEPENDENT PASS ONLY",
+      "sr01_report_sha256": "1efb0f5e140556d7d3297fbb5d511127cefe3f873ec48008793bbc1546a1909f",
+      "sr02_report_sha256": "2c00b74b9438e5565af7d65dd4ef52dc02c6e1a8556dbd67e756a16e57c78da9",
+      "sec07_report_sha256": "064e7e2f6085c17d059c11ec1f831cdc4311d18a4b5e695485f6c86032e8fe8c",
+      "full_m06_accepted": false,
+      "restricted_evidence": "PROHIBITED / EXPERIMENTALLY UNVERIFIED / no waiver",
       "phase5": "INCOMPLETE"
     }
   ],
@@ -32105,5 +33806,23 @@
       "restricted_experiments_run": false,
       "full_m06_accepted": false
     }
-  ]
+  ],
+  "current_m06_acceptance_reconciliation": {
+    "date": "2026-12-10 Asia/Dubai",
+    "utc": "2026-12-10T01:05:32.566394+00:00",
+    "kind": "post-publication author documentation reconciliation; no new verdict",
+    "published_head": "1b314bb2b58b53ff92e301d9403429e0be425462",
+    "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+    "row_dispositions": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+    "decision_brief": "docs/G02_M06_SECURITY_DISPOSITION_BRIEF_20261210.md",
+    "sr01_r2": "INDEPENDENT PASS ONLY",
+    "sr02": "INDEPENDENT PASS ONLY",
+    "sec07_r2": "INDEPENDENT PASS ONLY",
+    "sr01_report_sha256": "1efb0f5e140556d7d3297fbb5d511127cefe3f873ec48008793bbc1546a1909f",
+    "sr02_report_sha256": "2c00b74b9438e5565af7d65dd4ef52dc02c6e1a8556dbd67e756a16e57c78da9",
+    "sec07_report_sha256": "064e7e2f6085c17d059c11ec1f831cdc4311d18a4b5e695485f6c86032e8fe8c",
+    "full_m06_accepted": false,
+    "restricted_evidence": "PROHIBITED / EXPERIMENTALLY UNVERIFIED / no waiver",
+    "phase5": "INCOMPLETE"
+  }
 }

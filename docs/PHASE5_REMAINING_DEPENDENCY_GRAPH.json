@@ -1,6 +1,6 @@
 {
   "status": "AUTHOR dependency audit; Phase5 INCOMPLETE; no accepted review repeated",
-  "canonical_matrix_sha256": "bfb9b22033eeaa4f189d782ee61ac3c6d805be6290d0c86147a270a58c6c3363",
+  "canonical_matrix_sha256": "442816a0fafecd5b9f1773ee67ed8856ffe09a514dab7b1e54158f4bcc804f53",
   "counts": {
     "original": 878,
     "previous_child_records": 6,
@@ -39,10 +39,18 @@
     },
     {
       "id": "A4",
-      "status": "request_changes_P2_A4_IR_01",
+      "status": "historical_request_changes_superseded_in_corrected_scopes",
       "requires": [],
       "source": "docs/G02_M06_A4_T1_INDEPENDENT_REVIEW_STOP.md; A4 fields11/13/14",
-      "meaning": "Genuine static first-O early firing defect; old candidate preserved. Corrected R1 requires its own nonauthor verdict."
+      "meaning": "Historical rejected A4 candidate remains preserved. Its corrected CODE-ONLY A4-R1 and separate runtime syntax A4-R2 acceptances are retained; this old finding is not reopened as a new active blocker.",
+      "status_history": [
+        {
+          "status": "request_changes_P2_A4_IR_01",
+          "meaning": "Genuine static first-O early firing defect; old candidate preserved. Corrected R1 requires its own nonauthor verdict.",
+          "superseded_by": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+          "date": "2026-12-10 Asia/Dubai"
+        }
+      ]
     },
     {
       "id": "T1-R1",
@@ -69,7 +77,7 @@
         "T1-CONNECTED"
       ],
       "source": "A0-R1 sections4–7; A4-R1 assignment14; latest human master M06-A/B",
-      "meaning": "PASS — M06-A5-R1 ONLY; reviewed source/allowed16 PostgreSQL/11 offline per configuration. Restricted failures experimentally unverified; full M06 NOT ACCEPTED.",
+      "meaning": "Existing A5-R1 bounded source/evidence-flow PASS retained. No source defect is newly established; mandatory restricted proof-inability/replay/old-observation evidence remains unverified, so no complete parent PASS.",
       "latest_source": "docs/PHASE5_FINAL_MASTER_AUTHORIZATION_20261208.md; docs/G02_M06_A4_R1_ABORT_D1_INDEPENDENT_ACCEPTANCE.md",
       "review_history": [
         {
@@ -99,17 +107,20 @@
           "security_block": "Malformed-seal/replay/old-observation/failed-proof restricted schedules experimentally unverified; no alternative reproduction permitted. Full M06 remains unaccepted.",
           "release": "COMPLETE/RELEASED; reviewer stopped owned cluster and released sole slot"
         }
+      ],
+      "meaning_history": [
+        "PASS — M06-A5-R1 ONLY; reviewed source/allowed16 PostgreSQL/11 offline per configuration. Restricted failures experimentally unverified; full M06 NOT ACCEPTED."
       ]
     },
     {
       "id": "T1-CONNECTED",
-      "status": "historical_bounded_pass_current_source_remediation_pending",
+      "status": "bounded_independent_T2_and_SR02_pass_current_profile",
       "requires": [
         "T1-R1",
         "DB-AUTH"
       ],
       "source": "T1 fields8/14; T1-R1 fields8/14",
-      "meaning": "AUTHOR Debug/Release focused9/full2360/actualPG15 native0 each; all2351 historical identities preserved; independent T2 acceptance pending.",
+      "meaning": "Historical T2 bounded PASS plus exact SR02 namespace-authority PASS retained; current isolated connection source is independently accepted only in those scopes, not full SEC07/SEC08/M06.",
       "latest_source": "docs/PHASE5_FINAL_MASTER_AUTHORIZATION_20261208.md; docs/G02_M06_A4_R1_ABORT_D1_INDEPENDENT_ACCEPTANCE.md",
       "source_revision_history": [
         {
@@ -120,60 +131,9 @@
         }
       ],
       "current_author_revision": {
-        "id": "M06 source self-review remediation 20261209 R1",
-        "official_mission": "TC-EX-G02-M06",
-        "utc": "2026-12-09T20:01:52.119767+00:00",
-        "status": "AUTHOR VERIFIED; NEW SOURCE INDEPENDENT DISPOSITION PENDING",
-        "findings": [
-          "M06-SR-01",
-          "M06-SR-02"
-        ],
-        "report": "docs/G02_M06_ENGINEERING_SELF_REVIEW_20261209.md",
-        "evidence_root": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-m06-selfreview-01a25b8a",
-        "source_test_hashes": [
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs",
-            "sha256": "0cde8ce3dc5d15c1a0beef36f3e2985211a4a8023d9f0dfe8d2c17fb316a470e"
-          },
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
-            "sha256": "5320ebb98a58be55d7f125447bad60fd199173204fbd8b59042a8d01c0598d87"
-          },
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
-            "sha256": "297a3998883cdacf60af356c2742321d478764be38fe53bc74d47f67bf1a2f24"
-          },
-          {
-            "path": "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
-            "sha256": "5a05a8d9b85aec5fd4f2a48323d370aa1edc5f10bf5675b7dedccb18301e12ce"
-          },
-          {
-            "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionRollbackAdmissionPostgresTests.cs",
-            "sha256": "9dd19eec5907beb32ca3a174d143739db2ae2800b1b7dff59d4a3840d5ce0e59"
-          },
-          {
-            "path": "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs",
-            "sha256": "83a4a6ac6795198f05aa67724733db6ba64fcf32a64e52d684d1f06abd74d093"
-          }
-        ],
-        "author_each_configuration": {
-          "build_native_exit": 0,
-          "warnings": 0,
-          "errors": 0,
-          "unit": 25,
-          "actual_postgres": 24,
-          "failed": 0,
-          "skipped": 0,
-          "source_drift": 0
-        },
-        "historical_red_counts": [
-          8,
-          6
-        ],
-        "restricted_experiments_run": false,
-        "full_m06_accepted": false,
-        "phase5": "INCOMPLETE",
-        "new_top_level_phase": false
+        "revision": "Published M06-SR-01 R2 / preserved SR02 source",
+        "status": "Existing exact bounded independent dispositions recorded; author-pending labels above are historical",
+        "published_head": "1b314bb2b58b53ff92e301d9403429e0be425462"
       },
       "author_revision_history": [
         {
@@ -227,11 +187,83 @@
             "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs"
           ]
         }
-      ]
+      ],
+      "status_history": [
+        {
+          "status": "historical_bounded_pass_current_source_remediation_pending",
+          "meaning": "AUTHOR Debug/Release focused9/full2360/actualPG15 native0 each; all2351 historical identities preserved; independent T2 acceptance pending.",
+          "superseded_by": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+          "date": "2026-12-10 Asia/Dubai"
+        }
+      ],
+      "historical_author_revisions": [
+        {
+          "id": "M06 source self-review remediation 20261209 R1",
+          "official_mission": "TC-EX-G02-M06",
+          "utc": "2026-12-09T20:01:52.119767+00:00",
+          "status": "AUTHOR VERIFIED; NEW SOURCE INDEPENDENT DISPOSITION PENDING",
+          "findings": [
+            "M06-SR-01",
+            "M06-SR-02"
+          ],
+          "report": "docs/G02_M06_ENGINEERING_SELF_REVIEW_20261209.md",
+          "evidence_root": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-m06-selfreview-01a25b8a",
+          "source_test_hashes": [
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs",
+              "sha256": "0cde8ce3dc5d15c1a0beef36f3e2985211a4a8023d9f0dfe8d2c17fb316a470e"
+            },
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+              "sha256": "5320ebb98a58be55d7f125447bad60fd199173204fbd8b59042a8d01c0598d87"
+            },
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+              "sha256": "297a3998883cdacf60af356c2742321d478764be38fe53bc74d47f67bf1a2f24"
+            },
+            {
+              "path": "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
+              "sha256": "5a05a8d9b85aec5fd4f2a48323d370aa1edc5f10bf5675b7dedccb18301e12ce"
+            },
+            {
+              "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionRollbackAdmissionPostgresTests.cs",
+              "sha256": "9dd19eec5907beb32ca3a174d143739db2ae2800b1b7dff59d4a3840d5ce0e59"
+            },
+            {
+              "path": "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs",
+              "sha256": "83a4a6ac6795198f05aa67724733db6ba64fcf32a64e52d684d1f06abd74d093"
+            }
+          ],
+          "author_each_configuration": {
+            "build_native_exit": 0,
+            "warnings": 0,
+            "errors": 0,
+            "unit": 25,
+            "actual_postgres": 24,
+            "failed": 0,
+            "skipped": 0,
+            "source_drift": 0
+          },
+          "historical_red_counts": [
+            8,
+            6
+          ],
+          "restricted_experiments_run": false,
+          "full_m06_accepted": false,
+          "phase5": "INCOMPLETE",
+          "new_top_level_phase": false
+        }
+      ],
+      "current_independent_disposition": {
+        "scope": "M06-SR-02 ONLY",
+        "verdict": "INDEPENDENT PASS",
+        "report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
+        "report_sha256": "2c00b74b9438e5565af7d65dd4ef52dc02c6e1a8556dbd67e756a16e57c78da9"
+      }
     },
     {
       "id": "M06-DURABLE",
-      "status": "A7_bounded_independently_accepted_full_m06_pending",
+      "status": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
       "requires": [
         "M06-APP",
         "T1-CONNECTED",
@@ -239,7 +271,15 @@
         "A8"
       ],
       "source": "A0-R1 section8; M06 acceptance; current DB approval report",
-      "meaning": "Actual bounded original charge/one-use/rollback/ACK/crash/restart/concurrency/current guards/migration/restore author evidence preserved; required eligible independent/full-M06 verdict and original limits/dispositions remain pending."
+      "meaning": "Bounded one-use/ordinary rollback/admission and historical source-specific durability evidence retained. No active SR01 source finding remains for R2; restricted original-proof evidence/human disposition/full-M06 verdict remain open.",
+      "status_history": [
+        {
+          "status": "A7_bounded_independently_accepted_full_m06_pending",
+          "meaning": "Actual bounded original charge/one-use/rollback/ACK/crash/restart/concurrency/current guards/migration/restore author evidence preserved; required eligible independent/full-M06 verdict and original limits/dispositions remain pending.",
+          "superseded_by": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+          "date": "2026-12-10 Asia/Dubai"
+        }
+      ]
     },
     {
       "id": "ABORT",
@@ -259,12 +299,12 @@
         "ABORT"
       ],
       "source": "Original M06 mission fields6/11/13/14",
-      "meaning": "Required full nonauthor M06 acceptance; source-only PASS cannot satisfy durability or owner gates.",
+      "meaning": "Complete original M06 remains NOT ACCEPTED: restricted integrity evidence and legitimate human disposition plus full original mission/non-author verdict are unsatisfied; bounded corrections are accepted.",
       "current_remaining_gates": [
-        "Independent source-specific disposition of M06-SR-01 R2",
-        "Preserve bounded independently accepted SR02 source",
-        "Legitimate human disposition of restricted mandatory evidence gap M06-EVID-IR-01",
-        "Complete original M06 requirement/selected policy/evidence reconciliation and explicit full mission nonauthor verdict"
+        "M06-EVID-IR-01: Complete current original proof before positive replay/old-observation acknowledgement; irreversible UNKNOWN/Held on inability with immutable O/history/identity/charged work/deadline/resources; exact affected components of S1-S7 remain unclosed.",
+        "HUMAN-SECURITY-DISPOSITION: Legitimate explicit human security/evidence disposition identifying exact original clauses/schedules and binding restrictions. Maintaining prohibition leaves evidence unverified; no authority or waiver is inferred.",
+        "FULL-M06-RECONCILIATION-VERDICT: Eligible nonauthor must dispose of all87 original rows, all seven schedules, selected local policy and exact historical/current source attribution; this author document cannot supply that verdict.",
+        "FULL-M06-EXPLICIT-ACCEPTANCE: Separate explicit complete original M06 verdict after every applicable mandatory obligation has a legitimate disposition. Bounded passes/publication are not parent acceptance."
       ],
       "reconciliation": "docs/PHASE5_M06_FULL_ACCEPTANCE_RECONCILIATION_20261209.md",
       "gate_history": [
@@ -272,8 +312,38 @@
           "Restricted mandatory proof-failure experiments remain prohibited/unverified",
           "Complete original M06 independent verdict and exact selected local policy/evidence reconciliation",
           "Independent exact-source disposition of M06-SR-01/SR-02 current remediation; original security evidence and complete mission verdict still mandatory"
+        ],
+        [
+          "Independent source-specific disposition of M06-SR-01 R2",
+          "Preserve bounded independently accepted SR02 source",
+          "Legitimate human disposition of restricted mandatory evidence gap M06-EVID-IR-01",
+          "Complete original M06 requirement/selected policy/evidence reconciliation and explicit full mission nonauthor verdict"
         ]
-      ]
+      ],
+      "fulfilled_bounded_conditions": [
+        "Exact SR01-R2 independent PASS/P2 resolution",
+        "Exact SR02 isolated namespace PASS",
+        "Exact SEC07-R2 API guard PASS",
+        "Published source1b314bb2b58b53ff92e301d9403429e0be425462; publication does not accept parent"
+      ],
+      "current_reconciliation": {
+        "date": "2026-12-10 Asia/Dubai",
+        "utc": "2026-12-10T01:05:32.566394+00:00",
+        "kind": "post-publication author documentation reconciliation; no new verdict",
+        "published_head": "1b314bb2b58b53ff92e301d9403429e0be425462",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+        "row_dispositions": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "decision_brief": "docs/G02_M06_SECURITY_DISPOSITION_BRIEF_20261210.md",
+        "sr01_r2": "INDEPENDENT PASS ONLY",
+        "sr02": "INDEPENDENT PASS ONLY",
+        "sec07_r2": "INDEPENDENT PASS ONLY",
+        "sr01_report_sha256": "1efb0f5e140556d7d3297fbb5d511127cefe3f873ec48008793bbc1546a1909f",
+        "sr02_report_sha256": "2c00b74b9438e5565af7d65dd4ef52dc02c6e1a8556dbd67e756a16e57c78da9",
+        "sec07_report_sha256": "064e7e2f6085c17d059c11ec1f831cdc4311d18a4b5e695485f6c86032e8fe8c",
+        "full_m06_accepted": false,
+        "restricted_evidence": "PROHIBITED / EXPERIMENTALLY UNVERIFIED / no waiver",
+        "phase5": "INCOMPLETE"
+      }
     },
     {
       "id": "RECOVERY-AUTH",
@@ -509,11 +579,19 @@
         "DB-AUTH"
       ],
       "source": "docs/G02_M06_E1_ISOLATED_SCHEMA_ASSIGNMENT.md",
-      "meaning": "AUTHOR installed; narrow missing ExchangeAccounts REFERENCES grant corrected after proven foundation rollback; effective runtime financial EXECUTE0 at E1 before later A5 grants. Independent E1 acceptance pending.",
+      "meaning": "Existing genuine E1 isolated-schema prerequisite PASS retained at its exact source/target scope; no new database operation or review occurs here.",
       "review_history": [
         {
           "report_sha256": "ea98cdd926c3443cebd83f883e97d7f488c2e8735872aa05fef7c63710b28cfe",
           "verdict": "PASS ONLY"
+        }
+      ],
+      "status_history": [
+        {
+          "status": "accepted_bounded",
+          "meaning": "AUTHOR installed; narrow missing ExchangeAccounts REFERENCES grant corrected after proven foundation rollback; effective runtime financial EXECUTE0 at E1 before later A5 grants. Independent E1 acceptance pending.",
+          "superseded_by": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+          "date": "2026-12-10 Asia/Dubai"
         }
       ]
     },
@@ -525,24 +603,32 @@
         "E1"
       ],
       "source": "docs/G02_M06_A4_R2_RUNTIME_SYNTAX_REMEDIATION.md",
-      "meaning": "AUTHOR real SQL install passed1; original failure/context retained; runtime semantic/engine verification active; independent R2 verdict pending.",
+      "meaning": "Existing genuine syntax-only runtime A4-R2 PASS retained separately from frozen R1 and later full composed protocol evidence; no current syntax review is repeated.",
       "review_history": [
         {
           "report_sha256": "ea98cdd926c3443cebd83f883e97d7f488c2e8735872aa05fef7c63710b28cfe",
           "verdict": "PASS ONLY"
         }
+      ],
+      "status_history": [
+        {
+          "status": "accepted_bounded",
+          "meaning": "AUTHOR real SQL install passed1; original failure/context retained; runtime semantic/engine verification active; independent R2 verdict pending.",
+          "superseded_by": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+          "date": "2026-12-10 Asia/Dubai"
+        }
       ]
     },
     {
       "id": "A6",
-      "status": "historical_bounded_pass_current_source_remediation_pending",
+      "status": "bounded_A6_R1_and_SR01_R2_admission_pass_restricted_evidence_open",
       "requires": [
         "M06-APP",
         "T1-CONNECTED",
         "E1"
       ],
       "source": "docs/G02_M06_A6_OBSERVER_DISPATCH_ASSIGNMENT.md",
-      "meaning": "PASS — M06-A6-R1 ONLY; reviewed source/allowed16 PostgreSQL/11 offline per configuration. Restricted failures experimentally unverified; full M06 NOT ACCEPTED.",
+      "meaning": "Existing A6-R1 source/evidence-flow PASS and exact SR01-R2 ordinary-rollback admission PASS retained; mandatory current-original-proof inability/old-return/saturated/conflict runtime evidence remains M06-EVID-IR-01, unverified.",
       "review_history": [
         {
           "report_sha256": "ea98cdd926c3443cebd83f883e97d7f488c2e8735872aa05fef7c63710b28cfe",
@@ -585,60 +671,9 @@
         }
       ],
       "current_author_revision": {
-        "id": "M06 source self-review remediation 20261209 R1",
-        "official_mission": "TC-EX-G02-M06",
-        "utc": "2026-12-09T20:01:52.119767+00:00",
-        "status": "AUTHOR VERIFIED; NEW SOURCE INDEPENDENT DISPOSITION PENDING",
-        "findings": [
-          "M06-SR-01",
-          "M06-SR-02"
-        ],
-        "report": "docs/G02_M06_ENGINEERING_SELF_REVIEW_20261209.md",
-        "evidence_root": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-m06-selfreview-01a25b8a",
-        "source_test_hashes": [
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs",
-            "sha256": "0cde8ce3dc5d15c1a0beef36f3e2985211a4a8023d9f0dfe8d2c17fb316a470e"
-          },
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
-            "sha256": "5320ebb98a58be55d7f125447bad60fd199173204fbd8b59042a8d01c0598d87"
-          },
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
-            "sha256": "297a3998883cdacf60af356c2742321d478764be38fe53bc74d47f67bf1a2f24"
-          },
-          {
-            "path": "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
-            "sha256": "5a05a8d9b85aec5fd4f2a48323d370aa1edc5f10bf5675b7dedccb18301e12ce"
-          },
-          {
-            "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionRollbackAdmissionPostgresTests.cs",
-            "sha256": "9dd19eec5907beb32ca3a174d143739db2ae2800b1b7dff59d4a3840d5ce0e59"
-          },
-          {
-            "path": "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs",
-            "sha256": "83a4a6ac6795198f05aa67724733db6ba64fcf32a64e52d684d1f06abd74d093"
-          }
-        ],
-        "author_each_configuration": {
-          "build_native_exit": 0,
-          "warnings": 0,
-          "errors": 0,
-          "unit": 25,
-          "actual_postgres": 24,
-          "failed": 0,
-          "skipped": 0,
-          "source_drift": 0
-        },
-        "historical_red_counts": [
-          8,
-          6
-        ],
-        "restricted_experiments_run": false,
-        "full_m06_accepted": false,
-        "phase5": "INCOMPLETE",
-        "new_top_level_phase": false
+        "revision": "Published M06-SR-01 R2 / preserved SR02 source",
+        "status": "Existing exact bounded independent dispositions recorded; author-pending labels above are historical",
+        "published_head": "1b314bb2b58b53ff92e301d9403429e0be425462"
       },
       "author_revision_history": [
         {
@@ -678,18 +713,111 @@
           "restricted_experiments_run": false,
           "full_m06_accepted": false
         }
-      ]
+      ],
+      "status_history": [
+        {
+          "status": "historical_bounded_pass_current_source_remediation_pending",
+          "meaning": "PASS — M06-A6-R1 ONLY; reviewed source/allowed16 PostgreSQL/11 offline per configuration. Restricted failures experimentally unverified; full M06 NOT ACCEPTED.",
+          "superseded_by": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+          "date": "2026-12-10 Asia/Dubai"
+        }
+      ],
+      "historical_author_revisions": [
+        {
+          "id": "M06 source self-review remediation 20261209 R1",
+          "official_mission": "TC-EX-G02-M06",
+          "utc": "2026-12-09T20:01:52.119767+00:00",
+          "status": "AUTHOR VERIFIED; NEW SOURCE INDEPENDENT DISPOSITION PENDING",
+          "findings": [
+            "M06-SR-01",
+            "M06-SR-02"
+          ],
+          "report": "docs/G02_M06_ENGINEERING_SELF_REVIEW_20261209.md",
+          "evidence_root": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-m06-selfreview-01a25b8a",
+          "source_test_hashes": [
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs",
+              "sha256": "0cde8ce3dc5d15c1a0beef36f3e2985211a4a8023d9f0dfe8d2c17fb316a470e"
+            },
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+              "sha256": "5320ebb98a58be55d7f125447bad60fd199173204fbd8b59042a8d01c0598d87"
+            },
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+              "sha256": "297a3998883cdacf60af356c2742321d478764be38fe53bc74d47f67bf1a2f24"
+            },
+            {
+              "path": "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
+              "sha256": "5a05a8d9b85aec5fd4f2a48323d370aa1edc5f10bf5675b7dedccb18301e12ce"
+            },
+            {
+              "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionRollbackAdmissionPostgresTests.cs",
+              "sha256": "9dd19eec5907beb32ca3a174d143739db2ae2800b1b7dff59d4a3840d5ce0e59"
+            },
+            {
+              "path": "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs",
+              "sha256": "83a4a6ac6795198f05aa67724733db6ba64fcf32a64e52d684d1f06abd74d093"
+            }
+          ],
+          "author_each_configuration": {
+            "build_native_exit": 0,
+            "warnings": 0,
+            "errors": 0,
+            "unit": 25,
+            "actual_postgres": 24,
+            "failed": 0,
+            "skipped": 0,
+            "source_drift": 0
+          },
+          "historical_red_counts": [
+            8,
+            6
+          ],
+          "restricted_experiments_run": false,
+          "full_m06_accepted": false,
+          "phase5": "INCOMPLETE",
+          "new_top_level_phase": false
+        }
+      ],
+      "current_independent_disposition": {
+        "scope": "M06-SR-01 R2 ONLY",
+        "verdict": "INDEPENDENT PASS",
+        "finding": "P2 M06-SR01-IR-01 resolved for exact R2 source",
+        "report": "docs/G02_M06_SR01_R2_INDEPENDENT_REVIEW_20261210.md",
+        "report_sha256": "1efb0f5e140556d7d3297fbb5d511127cefe3f873ec48008793bbc1546a1909f",
+        "reviewer": "01a23df8-bd13-7ee0-a829-6779d317433c",
+        "source_files": [
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+            "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+            "bytes": 18304
+          },
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+            "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+            "bytes": 12345
+          },
+          {
+            "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+            "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+            "bytes": 8531
+          }
+        ],
+        "attribution": "Existing genuine verdict inspected; not a new review/execution",
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A7",
-      "status": "historical_bounded_pass_current_source_remediation_pending",
+      "status": "bounded_A7_and_SR01_R2_admission_pass_historical_fault_evidence",
       "requires": [
         "A6",
         "M06-APP",
         "T1-CONNECTED"
       ],
       "source": "docs/G02_M06_A7_ONE_USE_DURABILITY_ASSIGNMENT.md",
-      "meaning": "Private one-use invocation/full genuine rollback/atomic completion/lifecycle disposal implemented and corrected. Current Debug/Release full-unit2378/focused18/connected52 pass; additional forced40001/40P01 and57014 actual probes pass without retry/fabricated Abort. All eight real fault/ACK modes have separate Debug/Release evidence with exact source manifests; original Debug prior-source runs are not relabelled current-source. UNKNOWN/Held/no replacement permit/original work/deadline/attempt preserved. Two abandoned author probes safely recorded InfrastructureFailure; final audit zero Charged/unheldUNKNOWN/active transactions. Independent A7/full-M06 acceptance pending.",
+      "meaning": "Historical A7 one-use/durability PASS and current SR01-R2 completion/admission PASS retained. Original ACK/crash/restart runs remain source-attributed historical evidence; complete current mission evidence/reuse disposition is still required.",
       "review_history": [
         {
           "report_sha256": "ea98cdd926c3443cebd83f883e97d7f488c2e8735872aa05fef7c63710b28cfe",
@@ -705,60 +833,9 @@
         }
       ],
       "current_author_revision": {
-        "id": "M06 source self-review remediation 20261209 R1",
-        "official_mission": "TC-EX-G02-M06",
-        "utc": "2026-12-09T20:01:52.119767+00:00",
-        "status": "AUTHOR VERIFIED; NEW SOURCE INDEPENDENT DISPOSITION PENDING",
-        "findings": [
-          "M06-SR-01",
-          "M06-SR-02"
-        ],
-        "report": "docs/G02_M06_ENGINEERING_SELF_REVIEW_20261209.md",
-        "evidence_root": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-m06-selfreview-01a25b8a",
-        "source_test_hashes": [
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs",
-            "sha256": "0cde8ce3dc5d15c1a0beef36f3e2985211a4a8023d9f0dfe8d2c17fb316a470e"
-          },
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
-            "sha256": "5320ebb98a58be55d7f125447bad60fd199173204fbd8b59042a8d01c0598d87"
-          },
-          {
-            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
-            "sha256": "297a3998883cdacf60af356c2742321d478764be38fe53bc74d47f67bf1a2f24"
-          },
-          {
-            "path": "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
-            "sha256": "5a05a8d9b85aec5fd4f2a48323d370aa1edc5f10bf5675b7dedccb18301e12ce"
-          },
-          {
-            "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionRollbackAdmissionPostgresTests.cs",
-            "sha256": "9dd19eec5907beb32ca3a174d143739db2ae2800b1b7dff59d4a3840d5ce0e59"
-          },
-          {
-            "path": "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs",
-            "sha256": "83a4a6ac6795198f05aa67724733db6ba64fcf32a64e52d684d1f06abd74d093"
-          }
-        ],
-        "author_each_configuration": {
-          "build_native_exit": 0,
-          "warnings": 0,
-          "errors": 0,
-          "unit": 25,
-          "actual_postgres": 24,
-          "failed": 0,
-          "skipped": 0,
-          "source_drift": 0
-        },
-        "historical_red_counts": [
-          8,
-          6
-        ],
-        "restricted_experiments_run": false,
-        "full_m06_accepted": false,
-        "phase5": "INCOMPLETE",
-        "new_top_level_phase": false
+        "revision": "Published M06-SR-01 R2 / preserved SR02 source",
+        "status": "Existing exact bounded independent dispositions recorded; author-pending labels above are historical",
+        "published_head": "1b314bb2b58b53ff92e301d9403429e0be425462"
       },
       "author_revision_history": [
         {
@@ -798,7 +875,100 @@
           "restricted_experiments_run": false,
           "full_m06_accepted": false
         }
-      ]
+      ],
+      "status_history": [
+        {
+          "status": "historical_bounded_pass_current_source_remediation_pending",
+          "meaning": "Private one-use invocation/full genuine rollback/atomic completion/lifecycle disposal implemented and corrected. Current Debug/Release full-unit2378/focused18/connected52 pass; additional forced40001/40P01 and57014 actual probes pass without retry/fabricated Abort. All eight real fault/ACK modes have separate Debug/Release evidence with exact source manifests; original Debug prior-source runs are not relabelled current-source. UNKNOWN/Held/no replacement permit/original work/deadline/attempt preserved. Two abandoned author probes safely recorded InfrastructureFailure; final audit zero Charged/unheldUNKNOWN/active transactions. Independent A7/full-M06 acceptance pending.",
+          "superseded_by": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+          "date": "2026-12-10 Asia/Dubai"
+        }
+      ],
+      "historical_author_revisions": [
+        {
+          "id": "M06 source self-review remediation 20261209 R1",
+          "official_mission": "TC-EX-G02-M06",
+          "utc": "2026-12-09T20:01:52.119767+00:00",
+          "status": "AUTHOR VERIFIED; NEW SOURCE INDEPENDENT DISPOSITION PENDING",
+          "findings": [
+            "M06-SR-01",
+            "M06-SR-02"
+          ],
+          "report": "docs/G02_M06_ENGINEERING_SELF_REVIEW_20261209.md",
+          "evidence_root": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-m06-selfreview-01a25b8a",
+          "source_test_hashes": [
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs",
+              "sha256": "0cde8ce3dc5d15c1a0beef36f3e2985211a4a8023d9f0dfe8d2c17fb316a470e"
+            },
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+              "sha256": "5320ebb98a58be55d7f125447bad60fd199173204fbd8b59042a8d01c0598d87"
+            },
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+              "sha256": "297a3998883cdacf60af356c2742321d478764be38fe53bc74d47f67bf1a2f24"
+            },
+            {
+              "path": "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
+              "sha256": "5a05a8d9b85aec5fd4f2a48323d370aa1edc5f10bf5675b7dedccb18301e12ce"
+            },
+            {
+              "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionRollbackAdmissionPostgresTests.cs",
+              "sha256": "9dd19eec5907beb32ca3a174d143739db2ae2800b1b7dff59d4a3840d5ce0e59"
+            },
+            {
+              "path": "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs",
+              "sha256": "83a4a6ac6795198f05aa67724733db6ba64fcf32a64e52d684d1f06abd74d093"
+            }
+          ],
+          "author_each_configuration": {
+            "build_native_exit": 0,
+            "warnings": 0,
+            "errors": 0,
+            "unit": 25,
+            "actual_postgres": 24,
+            "failed": 0,
+            "skipped": 0,
+            "source_drift": 0
+          },
+          "historical_red_counts": [
+            8,
+            6
+          ],
+          "restricted_experiments_run": false,
+          "full_m06_accepted": false,
+          "phase5": "INCOMPLETE",
+          "new_top_level_phase": false
+        }
+      ],
+      "current_independent_disposition": {
+        "scope": "M06-SR-01 R2 ONLY",
+        "verdict": "INDEPENDENT PASS",
+        "finding": "P2 M06-SR01-IR-01 resolved for exact R2 source",
+        "report": "docs/G02_M06_SR01_R2_INDEPENDENT_REVIEW_20261210.md",
+        "report_sha256": "1efb0f5e140556d7d3297fbb5d511127cefe3f873ec48008793bbc1546a1909f",
+        "reviewer": "01a23df8-bd13-7ee0-a829-6779d317433c",
+        "source_files": [
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+            "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+            "bytes": 18304
+          },
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+            "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+            "bytes": 12345
+          },
+          {
+            "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+            "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+            "bytes": 8531
+          }
+        ],
+        "attribution": "Existing genuine verdict inspected; not a new review/execution",
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A8",
@@ -1088,12 +1258,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Broader source/message/revision lineage is not closed by this local protocol; original-proof inability and parent acceptance remain open.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "TC-MR-B06",
@@ -2353,12 +2541,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Complete current original proof on positive replay/old-observation acknowledgement remains experimentally unverified; Outbox/Inbox/network exactly-once are not certified by M06 child PASS.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "TC-MR-L06",
@@ -2378,12 +2584,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Production attempts/time/backoff/capacity/RPO/RTO/custodian choices remain unapproved; full reviewer must apply the actual local selection rather than invent numbers.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "TC-MR-M01",
@@ -2406,7 +2630,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "JWT/refresh/rate-limit/session/revocation/browser and integrated security acceptance remain separate; no complete Identity/security requirement PASS follows.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "TC-MR-M02",
@@ -2469,7 +2700,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "End-to-end user/channel/ranking/manual/internal paths and complete original security scope are not accepted by this correction.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "TC-MR-M05",
@@ -2492,7 +2730,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Independent human/session proof, machine-grant revocation and custody/issuer/DB-owner risks need the remaining O10/S01/S02 decisions and integrated evidence; shared-login proof is not invented.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "TC-MR-N01",
@@ -2978,12 +3223,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Runtime original-proof inability before every positive replay/old return and irreversible preservation across all routes remain the restricted evidence gap; no hash-only shortcut is accepted.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "TC-MR-Q06",
@@ -3024,12 +3287,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "O08/D12 freshness/custody/isolation, broader O09/O10 and S01-S04 production choices remain separate; restricted original-proof evidence and full mission verdict still block M06.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "TC-MR-Q08",
@@ -3973,12 +4254,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Old fault runs keep exact old source hashes; current-source compatibility/reuse and the broader submit/cancel/fill/fee/TP lifecycle require explicit mission/integration disposition.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "MR-AT-32",
@@ -4001,7 +4300,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Two-user/channel/strategy/period/TP/manual integration and production trust model coverage remain wider obligations, not accepted from service-only local evidence.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "MR-AT-33",
@@ -4330,7 +4636,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Full original join/FK/alternate-key/replay coverage and cross-cutting scope must receive the parent/integrated verdict; no entire DB01 PASS is inferred.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "DB02",
@@ -4392,12 +4705,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Positive replay must establish complete CURRENT original proof; mandatory failure/inability variants remain unverified, independently of digest equality.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "DB05",
@@ -4542,12 +4873,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "No old fault is relabelled current R2 execution; complete mission review must dispose of evidence reuse and required failure windows without repeating accepted work by default.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "DB11",
@@ -4658,7 +5007,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Every writer/FK/deferred/admin/recovery rank remains an original cross-cutting requirement; current complete-route acceptance is not supplied by an admission-only PASS.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SEC01",
@@ -4681,7 +5037,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Full JWT/issuer/audience/algorithm/session/action coverage and owner-selected production identity policy remain outside the bounded M06 verdict; no implementation defect is newly asserted here.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SEC02",
@@ -4704,7 +5067,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Complete lists/cursors/links/queries/mutations across all application routes need integrated original-scope acceptance; restricted original-proof receipt resolution remains open.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SEC03",
@@ -4727,7 +5097,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Do not expand selected trusted-service linearization to every human session/action/queued replay; complete security/mission coverage remains a separate disposition.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SEC04",
@@ -4750,7 +5127,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Concurrent refresh/logout/reuse/key rotation/worker family policy and integrated evidence remain unaccepted here; separate owner/security decisions and review are needed.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SEC05",
@@ -4798,7 +5182,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "This does not certify every log/error/backup/production secret path; wider security closure and key-custody decisions remain separate.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SEC07",
@@ -4821,7 +5212,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "These bounded source profiles do not certify every default ACL/deployment/runtime schema, full SEC07 or integrated M11 security.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SEC08",
@@ -4844,7 +5242,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "All direct/indirect routine/search-path/history routes across the complete application still require integrated review; no broader SEC08 PASS is inferred.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SEC09",
@@ -4867,7 +5272,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Production ingress/query/WAL/audit/protection capacity and browser/proxy/CSRF policy remain unapproved or integration-unaccepted; allocation cause is not resolved by passing admission tests.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SEC10",
@@ -4911,7 +5323,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "All finance/admin/recovery audit paths and denied-attempt production policy are not closed; restricted failure composition remains unverified.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SEC12",
@@ -4934,7 +5353,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Machine protection grant, user-vs-service proof and production credential/venue boundaries require remaining policy and integrated evidence, not M06 child acceptance.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "OPS01",
@@ -4954,12 +5380,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Mandatory inability/contradiction schedules establishing irreversible UNKNOWN/Held across saturated/conflicting/old-return routes remain prohibited and experimentally unverified.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "OPS02",
@@ -4998,12 +5442,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Old transport/ACK source identities remain historical; external submit/cancel and complete current-source mission coverage need separate disposition, not a new experiment in this task.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "OPS04",
@@ -5045,7 +5507,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Do not infer acceptance of every provider/grammar/deployment path or replace the read-only/default refusal contract without separate review.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "OPS06",
@@ -5221,7 +5690,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Every future routine and recovery/admin path still needs its own original-scope coverage; restricted proof composition and parent acceptance remain open.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "DB18",
@@ -5265,7 +5741,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "O10 threat model/independent user and machine-grant authorization and revocation evidence remain separate; service assertions cannot close this full requirement.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SEC14",
@@ -5288,7 +5771,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Complete O10-selected actor/grant/action/audience/verifier and issuer/owner risk evidence is not closed by local checks or admission PASS.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "OPS07",
@@ -5562,12 +6052,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Broader closed-state/direction/profile and failed-current-original-proof replay coverage requires parent/integrated disposition; no fresh execution is claimed.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A11",
@@ -5612,12 +6120,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Original completion/authority wait semantics and source reuse need explicit full mission assessment; absence before completion never authorizes retry.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A13",
@@ -5788,12 +6314,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Separate commands are not merged into a fictional single run; old crash evidence is not current R2 execution and parent evidence disposition remains outstanding.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A21",
@@ -5816,7 +6360,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "The complete original administrator/cross-user/all-application route matrix remains integration-unaccepted; restricted original-proof route coverage stays open.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A22",
@@ -5857,12 +6408,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "First-application versus replay contract is accepted; live restricted failure composition remains unverified.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-02",
@@ -5882,12 +6451,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Irreversible O+U is accepted as contract; all-route failed-proof runtime evidence is not supplied by contract PASS.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-03",
@@ -5907,12 +6494,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Historical AppliedCommitted/current UnknownHeld distinction is accepted; restricted failure-path and ACK source attribution remain separate.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-04",
@@ -5932,12 +6537,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Contract requires the safety9-first sequence; the restricted failed-proof/replay variant remains unverified.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-05",
@@ -5957,12 +6580,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Contract accepts the eleven-fact bound; saturated restricted integrity preservation is not experimentally closed.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-06",
@@ -5982,12 +6623,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Nonstorage/duplicate/conflict semantics are accepted; failed-current-proof early-return behavior still lacks required runtime evidence.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-07",
@@ -6007,12 +6666,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Forward/inverse/deferred predicates are accepted as contract; complete composed runtime route coverage is a separate evidence obligation.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-08",
@@ -6032,12 +6709,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "New-O first-commit-in-U prohibition is accepted as contract; retained guard executions stay at their original sources.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-09",
@@ -6057,12 +6752,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "No permit/retry/release/renewal invariant is accepted as contract; preservation under restricted proof inability remains unverified.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-10",
@@ -6082,12 +6795,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Fixed successful audit purpose/result mapping is accepted; this does not authenticate a live caller or prove all runtime paths.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-11",
@@ -6107,12 +6838,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Original carrier/purpose boundary is accepted and unchanged; runtime current authority and complete positive proof are separate.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-12",
@@ -6132,12 +6881,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Atomic audit/state contract is accepted; historical ACK/deferred-fault evidence is not fresh current-source execution.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-13",
@@ -6157,12 +6924,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Exact count/Evidence representation bound is accepted; it is neither physical capacity certification nor saturated negative-proof evidence.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-14",
@@ -6182,12 +6967,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Committed-only contract and accepted D1 retain unsupported operator Abort; genuine ordinary rollback remains mandatory and separately evidenced.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "A0-R1-15",
@@ -6207,12 +7010,30 @@
         "M06"
       ],
       "current_gate_states": {
-        "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
-        "M06-DURABLE": "author_verified_independent_full_m06_pending",
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified",
+        "M06-DURABLE": "bounded_durability_and_current_admission_accepted_full_m06_evidence_open",
         "ABORT": "unsupported_operator_abort_accepted",
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "author_implemented_self_reviewed_verified_independent_pending",
+            "M06-DURABLE": "author_verified_independent_full_m06_pending",
+            "ABORT": "unsupported_operator_abort_accepted",
+            "M06": "incomplete"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Proposed DATA-only next-child contract is accepted; A1 DATA later received its own bounded PASS, without application/parent acceptance.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0011",
@@ -9259,7 +10080,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Full multi-user platform implementation and integrated acceptance are broader than this local M06 proof; no complete-platform PASS follows.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0272",
@@ -9282,7 +10110,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "It is not a self-closing feature; apply the complete child clauses and original source context, without treating a heading as acceptance.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0274",
@@ -9305,7 +10140,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Multiple-account application/query/integration behavior is not entirely established by local account-bound fixtures.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0275",
@@ -9328,7 +10170,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Multiple signal-source behavior and source-use integration remain wider requirements; no source parser/execution authority is inferred.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0276",
@@ -9351,7 +10200,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Independent risk-profile selection/integration remains governed by original owner policy and later mission acceptance.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0277",
@@ -9374,7 +10230,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Other execution policies require explicit selection and evidence; production retry/time numbers remain unapproved.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0278",
@@ -9397,7 +10260,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Per-user leverage and supported venue economics remain original later-scope/owner-policy obligations, not implicitly accepted or permanently excluded.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0279",
@@ -9420,7 +10290,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Independent preference semantics and supported product scope need their original policy/integration disposition.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0280",
@@ -9443,7 +10320,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Complete independent orders/positions lifecycle remains later ledger/Paper integration, not current M06 acceptance.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0281",
@@ -9466,7 +10350,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Independent per-user performance-report acceptance has no complete evidence in this M06 packet; its original later requirement remains binding.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0283",
@@ -9489,7 +10380,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Zero foreign disclosure/effects across every signal/order/position/private-data route remains a full integrated obligation, not a global PASS from local cases.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0285",
@@ -9512,7 +10410,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Complete application/database query surface and all alternate routes require original integrated acceptance; restricted receipt-proof evidence is still open.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0291",
@@ -13198,7 +14103,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Do not count this structural row as an independently implemented security feature; each following clause retains its own evidence requirement.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0587",
@@ -13221,7 +14133,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "The integrated identity/user/session requirement and applicable owner security choices remain separate and unaccepted here.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0588",
@@ -13244,7 +14163,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "JWT authentication/validation/session policy and complete integrated evidence remain separate; no new defect or completion is inferred from this docs task.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0589",
@@ -13267,7 +14193,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Secure refresh rotation/reuse/logout policy and relevant independent integrated evidence remain outstanding outside this bounded verdict.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0590",
@@ -13290,7 +14223,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Full API RBAC/current user/action authorization is not satisfied by a service login; integrated scope remains open.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0591",
@@ -13313,7 +14253,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Complete user-data isolation across all platform features remains a separate original acceptance obligation.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0592",
@@ -13336,7 +14283,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Rate-limit/proxy/capacity/protection behavior requires remaining policy and integrated security evidence; it is not certified here.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0593",
@@ -13359,7 +14313,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Complete platform audit logging and current failure-path composition remain wider obligations, not blanket audit acceptance.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0594",
@@ -13403,7 +14364,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Every log/error/provider/backup path and production custody remain unclosed by those scans; no fresh scan of private secrets is performed in this task.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0596",
@@ -13426,7 +14394,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Complete secure production configuration and custody/rotation/compromise policy remain separate from local readiness checks.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0598",
@@ -13491,7 +14466,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "CONDITIONALLY SATISFIED — SELECTED LOCAL COMPONENT",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Never-in-any-log is broader than sampled packages; integrated logging/error/provider acceptance remains required.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0602",
@@ -13514,7 +14496,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Complete frontend/API exclusion of real credentials has no full evidence verdict in this local M06 packet and remains an original integrated obligation.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0603",
@@ -13558,7 +14547,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Production authorized-service decryptability/key custody/rotation/compromise/backup policy and evidence remain unapproved or integration-unaccepted.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0606",
@@ -13623,7 +14619,14 @@
         "M09": "blocked",
         "M11-SEC": "prerequisite_readonly_audit_done_integration_open"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "The complete original user/application authorization test matrix still needs integrated disposition; no test is discovered or executed in this task.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "SRC-M-L0616",
@@ -19089,7 +20092,14 @@
       "current_gate_states": {
         "M06": "incomplete"
       },
-      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority."
+      "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "AWAITING SEPARATE DECISION / INTEGRATED DISPOSITION",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "M06-EVID-IR-01 plus legitimate human disposition, complete original policy/87-row/seven-schedule evidence reconciliation and explicit full-M06 nonauthor verdict remain mandatory. No parent acceptance by aggregation.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "TC-EX-G02-M07",
@@ -19206,7 +20216,14 @@
       },
       "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
       "current_status": "accepted",
-      "current_review_history": []
+      "current_review_history": [],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "No live authority/application/positive proof/permit or complete parent acceptance is supplied by DATA-only acceptance.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "G02-M06-A2-RULES",
@@ -19227,7 +20244,14 @@
       },
       "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
       "current_status": "accepted",
-      "current_review_history": []
+      "current_review_history": [],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Pure rule acceptance does not execute the restricted runtime integrity schedules or grant operator application authority.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "G02-M06-A3-APP-EVIDENCE",
@@ -19248,7 +20272,14 @@
       },
       "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
       "current_status": "accepted_code_only",
-      "current_review_history": []
+      "current_review_history": [],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Live integration/full original proof on every replay/observer path is not accepted solely by the A3 factory verdict.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "G02-M06-A4-DEFERRED-GUARDS",
@@ -19263,11 +20294,19 @@
         "A4"
       ],
       "current_gate_states": {
-        "A4": "request_changes_P2_A4_IR_01"
+        "A4": "historical_request_changes_superseded_in_corrected_scopes"
       },
       "acceptance": "Exact original composite clause stays open unless actual bounded evidence closes it; graph does not confer PASS or authority.",
       "current_status": "request_changes_P2_A4_IR_01_remediation_R1_pending",
-      "current_review_history": []
+      "current_review_history": [],
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "A4": "request_changes_P2_A4_IR_01"
+          }
+        }
+      ]
     },
     {
       "id": "G02-M06-T1-ISOLATED-TARGET",
@@ -19324,7 +20363,14 @@
         "A4-R1": "accepted_code_only"
       },
       "current_status": "independently_accepted_bounded_scope",
-      "current_review_history": []
+      "current_review_history": [],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Do not promote the early source-only verdict into independent execution of every current composed route.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "G02-M06-ABORT-D1",
@@ -19343,7 +20389,14 @@
         "ABORT-D1": "accepted_disposition_only"
       },
       "current_status": "independently_accepted_bounded_scope",
-      "current_review_history": []
+      "current_review_history": [],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "No successful operator Abort is implemented or required by that selection; ordinary genuine whole rollback/UNKNOWN/ACK/restart duties remain mandatory.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "G02-M06-T2-CONNECTED",
@@ -19358,17 +20411,32 @@
         "T1-CONNECTED"
       ],
       "current_gate_states": {
-        "T1-CONNECTED": "author_verified_independent_pending"
+        "T1-CONNECTED": "bounded_independent_T2_and_SR02_pass_current_profile"
       },
       "acceptance": "Explicit bounded nonauthor PASS pending; no author result closes parent.",
-      "current_status": "accepted_bounded",
+      "current_status": "bounded_independent_T2_SR02_profile_pass",
       "current_review_history": [
         {
           "report": "C:/Users/Tarahan/Documents/Codex/2026-12-08/tradecore-m06-application/connected-m06-independent-review-01a23df8/CONNECTED_M06_INDEPENDENT_REVIEW.md",
           "report_sha256": "ea98cdd926c3443cebd83f883e97d7f488c2e8735872aa05fef7c63710b28cfe",
           "verdict": "PASS — M06-T2 ONLY"
         }
-      ]
+      ],
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "T1-CONNECTED": "author_verified_independent_pending"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "No full security/M06 acceptance; SEC07 API PASS is separate from this isolated connection and must not be merged into generic deployment certification.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "G02-M06-E1-ISOLATED-SCHEMA",
@@ -19383,7 +20451,7 @@
         "E1"
       ],
       "current_gate_states": {
-        "E1": "author_installed_independent_pending"
+        "E1": "accepted_bounded"
       },
       "acceptance": "Explicit bounded nonauthor PASS pending; no author result closes parent.",
       "current_status": "accepted_bounded",
@@ -19392,6 +20460,14 @@
           "report": "C:/Users/Tarahan/Documents/Codex/2026-12-08/tradecore-m06-application/connected-m06-independent-review-01a23df8/CONNECTED_M06_INDEPENDENT_REVIEW.md",
           "report_sha256": "ea98cdd926c3443cebd83f883e97d7f488c2e8735872aa05fef7c63710b28cfe",
           "verdict": "PASS — M06-E1 ONLY"
+        }
+      ],
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "E1": "author_installed_independent_pending"
+          }
         }
       ]
     },
@@ -19408,7 +20484,7 @@
         "A4-R2"
       ],
       "current_gate_states": {
-        "A4-R2": "author_runtime_syntax_corrected_independent_pending"
+        "A4-R2": "accepted_bounded"
       },
       "acceptance": "Explicit bounded nonauthor PASS pending; no author result closes parent.",
       "current_status": "accepted_bounded",
@@ -19418,7 +20494,22 @@
           "report_sha256": "ea98cdd926c3443cebd83f883e97d7f488c2e8735872aa05fef7c63710b28cfe",
           "verdict": "PASS — M06-A4-R2 ONLY"
         }
-      ]
+      ],
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "A4-R2": "author_runtime_syntax_corrected_independent_pending"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "ACCEPTED — EXACT BOUNDED SCOPE ONLY",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "This is not acceptance of every ADMIN/observer/proof schedule or new current-source fault execution.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "G02-M06-A5-COMPOSED-APPLICATION",
@@ -19433,7 +20524,7 @@
         "M06-APP"
       ],
       "current_gate_states": {
-        "M06-APP": "bounded_independently_accepted"
+        "M06-APP": "bounded_independently_accepted_restricted_experiment_unverified"
       },
       "acceptance": "PASS — M06-A5-R1 ONLY; full M06 remains unaccepted and restricted experiments unverified.",
       "current_status": "bounded_independently_accepted_restricted_experiment_unverified",
@@ -19470,7 +20561,22 @@
           "security_block": "Malformed-seal/replay/old-observation/failed-proof restricted schedules experimentally unverified; no alternative reproduction permitted. Full M06 remains unaccepted.",
           "release": "COMPLETE/RELEASED; reviewer stopped owned cluster and released sole slot"
         }
-      ]
+      ],
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "M06-APP": "bounded_independently_accepted"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Restricted failed-original-proof/replay/conflict/saturated runtime composition remains M06-EVID-IR-01, experimentally unverified without human disposition.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "G02-M06-A6-OBSERVER-DISPATCH",
@@ -19485,10 +20591,10 @@
         "A6"
       ],
       "current_gate_states": {
-        "A6": "bounded_independently_accepted"
+        "A6": "bounded_A6_R1_and_SR01_R2_admission_pass_restricted_evidence_open"
       },
       "acceptance": "PASS — M06-A6-R1 ONLY; full M06 remains unaccepted and restricted experiments unverified.",
-      "current_status": "bounded_independently_accepted_restricted_experiment_unverified",
+      "current_status": "bounded_prior_child_and_SR01_R2_admission_pass_full_m06_evidence_open",
       "current_review_history": [
         {
           "report": "C:/Users/Tarahan/Documents/Codex/2026-12-08/tradecore-m06-application/connected-m06-independent-review-01a23df8/CONNECTED_M06_INDEPENDENT_REVIEW.md",
@@ -19522,7 +20628,22 @@
           "security_block": "Malformed-seal/replay/old-observation/failed-proof restricted schedules experimentally unverified; no alternative reproduction permitted. Full M06 remains unaccepted.",
           "release": "COMPLETE/RELEASED; reviewer stopped owned cluster and released sole slot"
         }
-      ]
+      ],
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "A6": "bounded_independently_accepted"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "UNVERIFIED — SPECIFIED EVIDENCE STILL MISSING",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Current runtime inability before old/conflicting/early-return acknowledgement and irreversible UNKNOWN/Held preservation remain experimentally unverified; admission PASS is not original-proof integrity evidence.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "G02-M06-A7-ONE-USE-DURABILITY",
@@ -19537,7 +20658,7 @@
         "A7"
       ],
       "current_gate_states": {
-        "A7": "author_implemented_self_reviewed_verified_independent_pending"
+        "A7": "bounded_A7_and_SR01_R2_admission_pass_historical_fault_evidence"
       },
       "acceptance": "Explicit eligible nonauthor PASS pending; no author result closes parent.",
       "source_history": [
@@ -19546,14 +20667,29 @@
           "sha256": "ee48edefdc2da91882f96ac4f6b676317fd3160a680c3124af06e7551efaf506"
         }
       ],
-      "current_status": "accepted_bounded",
+      "current_status": "bounded_prior_child_and_SR01_R2_admission_pass_full_m06_evidence_open",
       "current_review_history": [
         {
           "report": "C:/Users/Tarahan/Documents/Codex/2026-12-08/tradecore-m06-application/connected-m06-independent-review-01a23df8/CONNECTED_M06_INDEPENDENT_REVIEW.md",
           "report_sha256": "ea98cdd926c3443cebd83f883e97d7f488c2e8735872aa05fef7c63710b28cfe",
           "verdict": "PASS — M06-A7 ONLY"
         }
-      ]
+      ],
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "A7": "author_implemented_self_reviewed_verified_independent_pending"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "No new-source fault/restart execution is claimed; complete original-M06 reviewer must explicitly dispose of historical-source reuse and the remaining integrity gap.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "G02-M06-A8-CONTROLLED-MIGRATION",
@@ -19568,7 +20704,7 @@
         "A8"
       ],
       "current_gate_states": {
-        "A8": "bounded_independently_accepted"
+        "A8": "bounded_independently_accepted_restricted_experiment_unverified"
       },
       "acceptance": "PASS — M06-A8-R1 ONLY; full M06 remains unaccepted and restricted experiments unverified.",
       "current_status": "bounded_independently_accepted_restricted_experiment_unverified",
@@ -19605,7 +20741,22 @@
           "security_block": "Malformed-seal/replay/old-observation/failed-proof restricted schedules experimentally unverified; no alternative reproduction permitted. Full M06 remains unaccepted.",
           "release": "COMPLETE/RELEASED; reviewer stopped owned cluster and released sole slot"
         }
-      ]
+      ],
+      "gate_state_history": [
+        {
+          "date": "2026-12-10 Asia/Dubai",
+          "states": {
+            "A8": "bounded_independently_accepted"
+          }
+        }
+      ],
+      "current_acceptance_reconciliation_20261210": {
+        "primary": "HISTORICALLY EVIDENCED — SOURCE-ATTRIBUTED REUSE",
+        "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+        "remaining_obligation": "Installer/restore executions are historical author evidence inspected independently, not fresh execution or a waiver of restricted original-proof evidence/full mission verdict.",
+        "original_requirement_unchanged": true,
+        "full_m06_accepted": false
+      }
     },
     {
       "id": "G02-SEC07-RUNTIME-R1",
@@ -19880,6 +21031,33 @@
         "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
         "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs"
       ]
+    },
+    {
+      "scope": "M06-SR-01 R2 ONLY",
+      "verdict": "INDEPENDENT PASS",
+      "finding": "P2 M06-SR01-IR-01 resolved for exact R2 source",
+      "report": "docs/G02_M06_SR01_R2_INDEPENDENT_REVIEW_20261210.md",
+      "report_sha256": "1efb0f5e140556d7d3297fbb5d511127cefe3f873ec48008793bbc1546a1909f",
+      "reviewer": "01a23df8-bd13-7ee0-a829-6779d317433c",
+      "source_files": [
+        {
+          "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+          "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+          "bytes": 18304
+        },
+        {
+          "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+          "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+          "bytes": 12345
+        },
+        {
+          "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+          "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+          "bytes": 8531
+        }
+      ],
+      "attribution": "Existing genuine verdict inspected; not a new review/execution",
+      "full_m06_accepted": false
     }
   ],
   "current_scope_assessments": [
@@ -19906,6 +21084,24 @@
       "sr02": "bounded independently accepted; source exact",
       "full_m06_accepted": false,
       "restricted_experiment_verified": false,
+      "phase5": "INCOMPLETE"
+    },
+    {
+      "date": "2026-12-10 Asia/Dubai",
+      "utc": "2026-12-10T01:05:32.566394+00:00",
+      "kind": "post-publication author documentation reconciliation; no new verdict",
+      "published_head": "1b314bb2b58b53ff92e301d9403429e0be425462",
+      "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+      "row_dispositions": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+      "decision_brief": "docs/G02_M06_SECURITY_DISPOSITION_BRIEF_20261210.md",
+      "sr01_r2": "INDEPENDENT PASS ONLY",
+      "sr02": "INDEPENDENT PASS ONLY",
+      "sec07_r2": "INDEPENDENT PASS ONLY",
+      "sr01_report_sha256": "1efb0f5e140556d7d3297fbb5d511127cefe3f873ec48008793bbc1546a1909f",
+      "sr02_report_sha256": "2c00b74b9438e5565af7d65dd4ef52dc02c6e1a8556dbd67e756a16e57c78da9",
+      "sec07_report_sha256": "064e7e2f6085c17d059c11ec1f831cdc4311d18a4b5e695485f6c86032e8fe8c",
+      "full_m06_accepted": false,
+      "restricted_evidence": "PROHIBITED / EXPERIMENTALLY UNVERIFIED / no waiver",
       "phase5": "INCOMPLETE"
     }
   ],
@@ -20079,5 +21275,23 @@
       "restricted_experiments_run": false,
       "full_m06_accepted": false
     }
-  ]
+  ],
+  "current_m06_acceptance_reconciliation": {
+    "date": "2026-12-10 Asia/Dubai",
+    "utc": "2026-12-10T01:05:32.566394+00:00",
+    "kind": "post-publication author documentation reconciliation; no new verdict",
+    "published_head": "1b314bb2b58b53ff92e301d9403429e0be425462",
+    "source": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md",
+    "row_dispositions": "docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.json",
+    "decision_brief": "docs/G02_M06_SECURITY_DISPOSITION_BRIEF_20261210.md",
+    "sr01_r2": "INDEPENDENT PASS ONLY",
+    "sr02": "INDEPENDENT PASS ONLY",
+    "sec07_r2": "INDEPENDENT PASS ONLY",
+    "sr01_report_sha256": "1efb0f5e140556d7d3297fbb5d511127cefe3f873ec48008793bbc1546a1909f",
+    "sr02_report_sha256": "2c00b74b9438e5565af7d65dd4ef52dc02c6e1a8556dbd67e756a16e57c78da9",
+    "sec07_report_sha256": "064e7e2f6085c17d059c11ec1f831cdc4311d18a4b5e695485f6c86032e8fe8c",
+    "full_m06_accepted": false,
+    "restricted_evidence": "PROHIBITED / EXPERIMENTALLY UNVERIFIED / no waiver",
+    "phase5": "INCOMPLETE"
+  }
 }

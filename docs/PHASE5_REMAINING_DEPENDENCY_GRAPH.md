@@ -1,3 +1,80 @@
+## Current original-M06 defensive engineering — 10 December 2026
+
+New explicit owner directive attachment020f182f supersedes earlier OWNER-imposed M06 testing prohibition for the exact isolated project environment; subsequent defensive instruction confirms no Daybreak enrollment wait for ordinary authorized work. External safeguards remain binding; original historical block source/reason UNKNOWN, possible ChatGPT/OpenAI attribution unverified. No native platform refusal occurred in this run. The assistant did not construct/execute privileged sealed-evidence integrity-bypass counterexamples or substitutes, so those original-proof-failure evidence components remain UNVERIFIED. Earlier B draft remains historical/unapproved, not silently activated; permission is not evidence or acceptance.
+
+Actual engineering: new M06DefensiveConservationPostgresTests.cs adds two genuine first-application database-lock races (same/different decision) and two full scoped-row/control/history/codec-budget conservation cases (short/saturated valid-proof history and ordinary uncertainty). Debug AND Release final solution builds0warnings/0errors;4actualPG each/failed0/skipped0/drift0/equal exact case maps. Original product/accepted SEC07-R2/SR02/SR01-R2 files unchanged, no accepted review/test repeated. No new production defect established; coverage gap corrected. Initial analyzer warning and premature Release zero-selection retained; zero-selection is not validation.
+
+Owned7716663408440891312/localhost55435/DBOID16392/PG18.7/VerifyFullTLS/SCRAM/full durability verified.1803 cold files backed up byte-exact privately on E: before start; all89 incoming table row hashes/catalog/roles/ACL/7G02/11public migrations preserved;602additional synthetic rows retained. Final Charged0/unheldUNKNOWN0/activeOther0/unsafeDDL0;ownedPID4564 smart STOPPED/native0, no55435listener. Unknown/unrelated processes untouched; no migration/grant/trigger/certificate change or financial retry/new permit.
+
+Complete AUTHOR87-row reconciliation preserves each original record/text, all seven schedule clauses and previous assessment: docs/G02_M06_DEFENSIVE_87_ROW_RECONCILIATION_20261210.md and.json. Full source/self-review/S1-S7 limitations/evidence: docs/G02_M06_DEFENSIVE_ENGINEERING_20261210.md. Canonical894/all878original texts/40nodes/predecessor edges unchanged. Full M06 remains NOT ACCEPTED: failed-original-proof schedule evidence, complete eligible nonauthor assessment and separate explicit parent verdict remain required. M07 still needs full acceptedM06+applicableO08/D12/S03-S04; M08-M11 original gates remain. No G03/Phase6/live finance.
+
+New complete mission review package: E:/Development/TradeCore-m06-full-evidence/2026-12-10/primary-01a25b8a/review-package-r1. Primary retains slot until ACTUAL FINALIZATION COMPLETE/RELEASED after reconstruction/hash/secret-scan/readback. Then HUMAN MANUAL request to SAME reviewer01a23df8-bd13-7ee0-a829-6779d317433c; no dispatch/new reviewer/subagent/schedule. Primary hands-off during review until safe reviewer release. No staging/commit/push. Main HEAD1b314bb2b58b53ff92e301d9403429e0be425462/index preserved; all680incoming files retained as exact or additive bytes. This notice supersedes only current author execution/status meanings; older bodies/reports/failures remain historical and unchanged.
+
+---
+
+## Current published M06 acceptance reconciliation — 10 December2026
+
+Published main/local+remote1b314bb2b58b53ff92e301d9403429e0be425462 verified. Existing exact bounded independent PASS: SEC07-R2, M06-SR-02 and M06-SR-01 R2. SR01 P2 M06-SR01-IR-01 is resolved for the published three-file source; prior pending/REQUEST CHANGES source labels below are historical and superseded only in that scope. New PASS reportSHA2561efb0f5e140556d7d3297fbb5d511127cefe3f873ec48008793bbc1546a1909f and older full-original REQUEST CHANGES reportSHA2562c00b74b9438e5565af7d65dd4ef52dc02c6e1a8556dbd67e756a16e57c78da9 both preserved exactly. The older evidence finding is NOT superseded.
+
+Complete AUTHOR87-row current-source reconciliation: docs/G02_M06_CURRENT_ACCEPTANCE_RECONCILIATION_20261210.md and.json; every original row/criterion/source, all seven A0-R1 section8 clauses,894canonical/all878 original texts/40nodes retained. Primary evidence buckets22bounded acceptances (including15CONTRACT-ONLY),24conditional local components,13historical evidence,8unverified,20separate decision/integrated disposition; these are not87 globally closed requirements. Historical ACK/crash/migration/restore/source attributions remain exact; no result rerun or relabelled current.
+
+Exact remaining M06 obligations: M06-EVID-IR-01 experimentally UNVERIFIED; legitimate explicit human security/evidence disposition; independent assessment of all original87rows/seven schedules/selected local policy/source-attributed evidence; separate explicit complete-M06 nonauthor verdict. No automatic waiver, acceptance by child aggregation or publication. Owner-facing decision brief: docs/G02_M06_SECURITY_DISPOSITION_BRIEF_20261210.md. Original human reply01a256e4 and retained PROBE_NOT_EXECUTED decision/non-execution record read; no detailed rejection reason exists in those records and none is invented.
+
+Restricted malformed-seal/FaultAnchor/structurallyBadSeal/replay/old-observation/failed-proof experiments and every substitute remain PROHIBITED; evidence UNVERIFIED/no waiver. Full M06 NOT ACCEPTED; Phase5 INCOMPLETE. M07 still needs full acceptedM06+applicable O08/D12/S03-S04; M08-M11 retain original predecessor/security/owner-recognition gates. Existing bounded local trusted-service/hold/no automatic retry policy is already approved; production numerical/custody/trust choices remain separate, not an invented blanket local engineering ban. No downstream phase or new mission is opened.
+
+This task is DOCUMENTATION ONLY: no source/config/SQL/migration changes, database/financial/install/build/test/test-discovery/probe operation, staging/commit/push, reviewer/subagent/message dispatch or schedule change. Existing one-time/history records are not recertified. Prior document bodies below remain exact suffixes; frozen reports/packages unchanged. Stop after presenting the complete documents and preservation report to the owner; do not make the security decision on their behalf.
+
+---
+
+## Current complete dependency graph — supersedes dated tables below
+
+| Node | Current bounded/evidence state | Original requires | Current meaning / remaining gate |
+|---|---|---|---|
+| M01-B | author_audit_complete_no_new_pure_defect | No engineering predecessor | Gap audit is not original-scenario independent acceptance; no concrete new pure code gap established. |
+| FOUNDATION | bounded_accepted_slices_reused | No engineering predecessor | No accepted review repeated; uncovered integrated original rows remain in downstream missions. |
+| A4 | historical_request_changes_superseded_in_corrected_scopes | No engineering predecessor | Historical rejected A4 candidate remains preserved. Its corrected CODE-ONLY A4-R1 and separate runtime syntax A4-R2 acceptances are retained; this old finding is not reopened as a new active blocker. |
+| T1-R1 | accepted_code_data_only | No engineering predecessor | Genuine independent73 focused each, author2334 full inspected. Accepted source committed separately; no connected adapter/target/certificate/execution authorization. |
+| DB-AUTH | owner_authorized_verified_isolated_target_only | No engineering predecessor | Explicit owner FINAL MASTER sections3/3.1/3.2, docs/PHASE5_FINAL_MASTER_AUTHORIZATION_20261208.md: isolated disposable target only; existing unidentified5432 excluded. Independent acceptance remains mandatory. |
+| M06-APP | bounded_independently_accepted_restricted_experiment_unverified | A4-R1, A4-R2, E1, T1-CONNECTED | Existing A5-R1 bounded source/evidence-flow PASS retained. No source defect is newly established; mandatory restricted proof-inability/replay/old-observation evidence remains unverified, so no complete parent PASS. |
+| T1-CONNECTED | bounded_independent_T2_and_SR02_pass_current_profile | T1-R1, DB-AUTH | Historical T2 bounded PASS plus exact SR02 namespace-authority PASS retained; current isolated connection source is independently accepted only in those scopes, not full SEC07/SEC08/M06. |
+| M06-DURABLE | bounded_durability_and_current_admission_accepted_full_m06_evidence_open | M06-APP, T1-CONNECTED, DB-AUTH, A8 | Bounded one-use/ordinary rollback/admission and historical source-specific durability evidence retained. No active SR01 source finding remains for R2; restricted original-proof evidence/human disposition/full-M06 verdict remain open. |
+| ABORT | unsupported_operator_abort_accepted | ABORT-D1 | D1 disposition accepted; genuine rollback requirements remain in M06-DURABLE. |
+| M06 | incomplete | M06-DURABLE, ABORT | Complete original M06 remains NOT ACCEPTED: restricted integrity evidence and legitimate human disposition plus full original mission/non-author verdict are unsatisfied; bounded corrections are accepted. |
+| RECOVERY-AUTH | isolated_fault_authority_granted_policy_decisions_remain | No engineering predecessor | Owner authorizes fault/restart/backup/restore only in isolated disposable target. Original Custodian/O08/D12/S03–S04 policy and M06 predecessor acceptance still apply. |
+| M07 | blocked | M06, RECOVERY-AUTH | Bounded reconstruction, 900/950/witness940, live former primary, restore interruption and measured capacity; cannot manufacture physical freshness with another pure oracle. |
+| M08-SCOPE | unresolved_owner_capability_and_independent_disposition | No engineering predecessor | Pure scope audit complete; selected successful protected release/replacement capability unresolved. Hold remains; neither unauthorized capability nor permanent exclusion invented. |
+| M08 | blocked | M07, M01-B, M08-SCOPE | Full original reservation acceptance and eligible reviewer, preserving every bounded predecessor PASS. |
+| FIN-AUTH | isolated_schema_admin_authorized_production_excluded | No engineering predecessor | Owner authorizes isolated synthetic schema/migration/roles/privileges; M08 predecessor acceptance and original policy/invariant review remain. |
+| M09-A | blocked | M08, FIN-AUTH | Exact selected schema/role artifacts |
+| M09-B | blocked | M09-A, FIN-AUTH | Typed operation/template |
+| M09-C | blocked | M09-B, FIN-AUTH | Actual fill/fees/residual/deficit ledger |
+| M09-D | blocked | M09-C, FIN-AUTH | Audited administrator funding/deficit settlement |
+| M09 | blocked | M09-D | All bounded schema/template/fill/admin acceptances, not simply balanced lines. |
+| PAPER-POLICY | selected_scope_review_pending | No engineering predecessor | Reviewed synthetic linear-USDT metadata/policy and explicit original Paper scope. Preserve unsupported Cross/Hedge/Forex/real venue denials. |
+| M10-A | blocked | M09, PAPER-POLICY | Submit/capability/metadata/settings and all interface contracts |
+| M10-B | blocked | M10-A, PAPER-POLICY | Match/actual fill |
+| M10-C | blocked | M10-B, PAPER-POLICY | Cancel/state/late-fill |
+| M10-D | blocked | M10-C, PAPER-POLICY | Positions/queries/exact reconciliation |
+| M10-E | blocked | M10-D, PAPER-POLICY | SL/TP protection |
+| M10-F | blocked | M10-E, PAPER-POLICY | Close/typed settlement |
+| M10-G | blocked | M10-F, PAPER-POLICY | Complete Paper lifecycle, Stop/restart and integrated source ownership |
+| M10 | blocked | M10-G | All complete Paper lifecycle children independently accepted. |
+| M11-SEC | prerequisite_readonly_audit_done_integration_open | M06, M09, M10, API-RUNTIME | Inherited identity source inspected; no new standalone defect established; serialized current finance auth/revocation/browser/credential limitations remain explicit. |
+| FUTURE-SEAMS | original_group_order_preserved | M10 | Future-group features remain full original requirements; Phase5 must independently verify denial/immutable lineage/safe seams, no G03 or Phase6 implementation now. |
+| M11 | blocked | M10, M11-SEC, FUTURE-SEAMS | Every original requirement evidence/limitations, Git/remote verification, eligible closure verdict and explicit owner recognition; no final closure now. |
+| A4-R1 | accepted_code_only | No engineering predecessor | Genuine accepted prospective R1 CODE ONLY; exact accepted files/package unchanged. Separate new author runtime/R2/install evidence does not expand R1 acceptance. |
+| ABORT-D1 | accepted_disposition_only | No engineering predecessor | Unsupported operator Abort accepted; ordinary WholeRollback/UNKNOWN/restart/durable duties remain mandatory. |
+| E1 | accepted_bounded | DB-AUTH | Existing genuine E1 isolated-schema prerequisite PASS retained at its exact source/target scope; no new database operation or review occurs here. |
+| A4-R2 | accepted_bounded | A4-R1, E1 | Existing genuine syntax-only runtime A4-R2 PASS retained separately from frozen R1 and later full composed protocol evidence; no current syntax review is repeated. |
+| A6 | bounded_A6_R1_and_SR01_R2_admission_pass_restricted_evidence_open | M06-APP, T1-CONNECTED, E1 | Existing A6-R1 source/evidence-flow PASS and exact SR01-R2 ordinary-rollback admission PASS retained; mandatory current-original-proof inability/old-return/saturated/conflict runtime evidence remains M06-EVID-IR-01, unverified. |
+| A7 | bounded_A7_and_SR01_R2_admission_pass_historical_fault_evidence | A6, M06-APP, T1-CONNECTED | Historical A7 one-use/durability PASS and current SR01-R2 completion/admission PASS retained. Original ACK/crash/restart runs remain source-attributed historical evidence; complete current mission evidence/reuse disposition is still required. |
+| A8 | bounded_independently_accepted_restricted_experiment_unverified | A7, M06-APP, T1-CONNECTED | PASS — M06-A8-R1 ONLY; reviewed source/allowed16 PostgreSQL/11 offline per configuration. Restricted failures experimentally unverified; full M06 NOT ACCEPTED. |
+| API-RUNTIME | independently_accepted_bounded_r2 | FOUNDATION, DB-AUTH | Genuine same-reviewer R2-only PASS/P2 resolution on exact four-file source; full SEC07/M06/M11 not accepted. |
+
+All40 original node IDs and predecessor edges are preserved. No new phase/mission/automatic dispatch is created. Current gate states in JSON are synchronized from these actual node states; earlier maps and author-pending records are retained in history. M06/M07-M11 remain unaccepted/blocked as stated, even though SR01/SR02/SEC07 bounded corrections are accepted.
+
+---
+
 ## M06-SR-01 R2 author remediation — 10 December2026 — independent disposition pending
 
 Designated complete-M06 review is genuine SR01 REQUEST CHANGES/P2 M06-SR01-IR-01, SR02 PASS ONLY, fullM06 NOT ACCEPTED; exact report docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md/SHA2562c00b74b9438e5565af7d65dd4ef52dc02c6e1a8556dbd67e756a16e57c78da9 preserved. Reviewer COMPLETE/RELEASED to primary01a25b8a verified. HEAD505d0d008ca210bdcd9b9a76d962bdb7783cfa13/index exact/zero staged;669 entry bytes/37reviewer outputs/all owner14document history retained. SR02 three files and SEC07-R2 four source files remain exact and bounded independently accepted; no repeated security review/test.
@@ -222,3 +299,18 @@ Completed independent work: exact recovery and verdicts; A4-R1 production/test r
 Application composition requires actual A4-R1 PASS. Connected T1 engineering requires the approved target/security plan demanded by the latest human M06-E; TLS design and source PASS do not authorize credentials, certificates, connection/provisioning or SQL. Full M06 additionally requires actual authorized durability/current authentication and independently accepted Abort disposition. M07 then M08 then M09-A/B/C/D then M10-A..G then M11 retain their original field6 predecessors and separate recovery/financial/owner gates. No dependent task is advanced by a report or unit-test count.
 
 Next after frozen safe release: HUMAN MANUAL same-reviewer A4-R1 CODE ONLY and separate Abort-D1 DISPOSITION ONLY review. No accepted T1-R1/OP/A0/A1/A2/A3 review repeated. On actual A4-R1 PASS/release, resume composed M06 code. No new reviewer, automatic dispatch, parallel writer, G03/Phase6, database execution or financial activation.
+
+
+---
+
+## Owner clarification — original block source UNKNOWN — 10 December 2026
+
+Current clarification: [owner-clarified security reassessment](G02_M06_SECURITY_REASSESSMENT_20261210_OWNER_CLARIFIED.md) and [owner-clarified decision draft](G02_M06_OWNER_SECURITY_DECISION_DRAFT_20261210_OWNER_CLARIFIED.md). Both supplied files preserve their historical originals as exact byte prefixes. The originals and frozen evidence remain unchanged. This append-only notice governs interpretation of earlier B1/authority wording; it does not replace original requirements, evidence or verdicts.
+
+The original block source is **UNKNOWN**. **ChatGPT/OpenAI is an unverified owner recollection**, not confirmed attribution. No exact refusal, product surface, model, request ID, technical rejection reason or account warning/restriction notice is established. B1 does not presume a separately identifiable OpenAI security authority, a project-specific exception process or an appealable account restriction. No missing fact is reconstructed from memory or treated as consent.
+
+Project-owner authority concerns the owner's project-level restriction only. A future change would require a separate explicit attributable decision and could not override external OpenAI safeguards or another applicable control. No different model, product, endpoint, process, fixture, SQL/direct-method route, rewording or substitute may evade a refusal or the existing human prohibition. Official feedback/review routes apply only to the actual recovered interaction or notice; no feedback, support, review or appeal was submitted here. Verified conditional guidance is recorded at `E:/Development/TradeCore-security-clarification/2026-12-10/m06-owner-clarification-01a25b8a/OFFICIAL_GUIDANCE_VERIFICATION.md`.
+
+**B remains UNAPPROVED / INACTIVE; B1–B7 remain UNRESOLVED. M06-EVID-IR-01 remains PROHIBITED / EXPERIMENTALLY UNVERIFIED. Full M06 remains NOT ACCEPTED; Phase 5 INCOMPLETE; M07 BLOCKED pending full M06 acceptance and applicable O08/D12/S03–S04 decisions; M08–M11 retain their original predecessor/security/owner-recognition gates.** Exact bounded SEC07-R2/SR02/SR01-R2 PASS remains unchanged. No waiver, activation, evidence acceptance or execution permission is inferred.
+
+This synchronization is documentation only: no source/config/SQL/migration change, experiment/substitute, database/financial operation, build/test/test discovery, reviewer/message dispatch, staging/commit/push or schedule change. Existing historical bodies are retained byte-for-byte; canonical JSON criteria, 894 records/878 original requirements, 40 nodes and all seven schedules remain unchanged. Stop after the owner receives the complete documentation diff and preservation/status report.
