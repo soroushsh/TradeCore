@@ -21,12 +21,41 @@ internal static class IsolatedRetentionOutcome
         TrustedRetentionResolutionIdentity current,IsolatedRetentionAttempt.OneUsePermit invocation,Guid observation,
         CancellationToken cancellationToken=default)
     {
+        ArgumentNullException.ThrowIfNull(boundary);ArgumentNullException.ThrowIfNull(current);
         ArgumentNullException.ThrowIfNull(invocation);
-        if(observation==Guid.Empty)throw Invalid();
-        var original=await invocation.AcknowledgeWholeRollbackAsync(cancellationToken);
-        var record=RetentionOutcomeRecordCodec.Encode(original,new(observation,RetentionAttemptFactKind.WholeRollback,
-            RetentionAttemptObservation.ProvenWholeRollback,RetentionUncertainty.None,[]));
-        return await ObserveAsync(boundary,current,original,observation,record,null,cancellationToken);
+        if(observation==Guid.Empty || current!=invocation.OriginalIdentityData)throw Invalid();
+        var tx=await boundary.BeginSerializableAsync(cancellationToken);var handedOff=false;
+        try
+        {
+            var original=await invocation.AcknowledgeWholeRollbackForObservationAsync(boundary,tx,current,cancellationToken);
+            var record=RetentionOutcomeRecordCodec.Encode(original,new(observation,RetentionAttemptFactKind.WholeRollback,
+                RetentionAttemptObservation.ProvenWholeRollback,RetentionUncertainty.None,[]));
+            // Same admitted operational transaction; full locking SQL authority
+            // still runs after finance releases its locks, before recording a fact.
+            handedOff=true;
+            return await ObserveAsync(boundary,current,original,observation,record,null,cancellationToken,tx);
+        }
+        finally {if(!handedOff)await tx.DisposeAsync();}
+    }
+
+    internal static async Task RequireRollbackObserverAsync(IsolatedPaperTestConnection boundary,NpgsqlTransaction tx,
+        CancellationToken cancellationToken)
+    {
+        await boundary.VerifyAsync(tx,cancellationToken);
+        // A safe runner/operator login is not ordinary observer authority. Query
+        // catalog OIDs without resolving names through an unauthorized schema.
+        await using var query=new NpgsqlCommand("""
+            SELECT session_user='tradecore_financial_test_service' AND current_user=session_user
+              AND current_setting('transaction_isolation')='serializable' AND current_setting('transaction_read_only')='off'
+              AND pg_catalog.pg_has_role(session_user,'tradecore_financial_test_runtime','MEMBER')
+              AND (SELECT pg_catalog.has_schema_privilege(session_user,n.oid,'USAGE') FROM pg_catalog.pg_namespace n WHERE n.nspname='tc_finance')
+              AND (SELECT count(*)=2 AND bool_and(pg_catalog.has_function_privilege(session_user,p.oid,'EXECUTE'))
+                   FROM pg_catalog.pg_proc p JOIN pg_catalog.pg_namespace n ON n.oid=p.pronamespace
+                   WHERE n.nspname='tc_finance' AND
+                     ((p.proname='retention_attempt_authority_v1' AND pg_catalog.oidvectortypes(p.proargtypes)='uuid, uuid, uuid') OR
+                      (p.proname='observe_retention_admin_aware_v1' AND pg_catalog.oidvectortypes(p.proargtypes)='uuid, uuid, uuid, uuid, bytea, bytea, bytea, bytea')))
+            """,boundary.Connection,tx);
+        if((bool?)await query.ExecuteScalarAsync(cancellationToken)!=true)throw Invalid();
     }
 
     internal static Task<IsolatedRetentionOutcomeResult> ObserveUncertaintyAsync(IsolatedPaperTestConnection boundary,
@@ -44,11 +73,11 @@ internal static class IsolatedRetentionOutcome
 
     private static async Task<IsolatedRetentionOutcomeResult> ObserveAsync(IsolatedPaperTestConnection boundary,
         TrustedRetentionResolutionIdentity current,RetentionAttemptStart original,Guid observation,byte[]? uncertainty,
-        WriterCodecBudget? budget,CancellationToken cancellationToken)
+        WriterCodecBudget? budget,CancellationToken cancellationToken,NpgsqlTransaction? admittedTransaction=null)
     {
         ArgumentNullException.ThrowIfNull(boundary);ArgumentNullException.ThrowIfNull(current);ArgumentNullException.ThrowIfNull(original);
         if(observation==Guid.Empty || current.Owner!=original.Context.Owner)throw Invalid();
-        var db=boundary.Connection;var tx=await boundary.BeginSerializableAsync(cancellationToken);var uncertainCommit=false;
+        var db=boundary.Connection;var tx=admittedTransaction ?? await boundary.BeginSerializableAsync(cancellationToken);var uncertainCommit=false;
         try
         {
             await using(var query=Command("SELECT tc_finance.retention_attempt_authority_v1(@u,@a,@v)::text"))

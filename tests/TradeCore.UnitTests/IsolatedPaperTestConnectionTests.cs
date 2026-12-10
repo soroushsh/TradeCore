@@ -11,7 +11,8 @@ public sealed class IsolatedPaperTestConnectionTests
         ["sessionUser"]="tradecore_financial_test_operator",["currentUser"]="tradecore_financial_test_operator",
         ["address"]="::1",["port"]=55435,["dataDirectory"]=IsolatedPaperTestTargetData.DataDirectory,["version"]=180007,
         ["canLogin"]=true,["superuser"]=false,["createRole"]=false,["createDatabase"]=false,["replication"]=false,["bypassRls"]=false,
-        ["fsync"]=true,["fullPageWrites"]=true,["synchronousCommit"]="on",["ownsDatabase"]=false,["unsafeMembership"]=false,["tls"]=true
+        ["fsync"]=true,["fullPageWrites"]=true,["synchronousCommit"]="on",["ownsDatabase"]=false,["unsafeMembership"]=false,
+        ["unsafeSchemaAuthority"]=false,["tls"]=true
     };
 
     [Fact]
@@ -27,6 +28,7 @@ public sealed class IsolatedPaperTestConnectionTests
     [InlineData("tls",false)]
     [InlineData("ownsDatabase",true)]
     [InlineData("unsafeMembership",true)]
+    [InlineData("unsafeSchemaAuthority",true)]
     public void UnsafeObservedTransportOrInheritedPrivilegeCannotBecomeIdentityData(string field,bool value)
     {
         var projection=Projection();projection[field]=value;

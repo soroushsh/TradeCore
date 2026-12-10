@@ -71,6 +71,9 @@ internal sealed class IsolatedPaperTestConnection : IAsyncDisposable
               'tradecore_paper_test_migrator','tradecore_paper_test_owner','tradecore_paper_ledger_owner',
               'tradecore_financial_owner','tradecore_financial_recovery')
               AND pg_has_role(session_user,unsafe.oid,'MEMBER')),
+          'unsafeSchemaAuthority',EXISTS(SELECT 1 FROM pg_catalog.pg_namespace n
+            WHERE pg_catalog.pg_has_role(r.oid,n.nspowner,'MEMBER')
+              OR pg_catalog.has_schema_privilege(r.oid,n.oid,'CREATE')),
           'tls',COALESCE((SELECT ssl FROM pg_catalog.pg_stat_ssl WHERE pid=pg_backend_pid()),false))::text
         FROM pg_catalog.pg_database d CROSS JOIN pg_catalog.pg_roles r
           CROSS JOIN LATERAL (SELECT tc_test.cluster_pins_v1() AS pins) p
@@ -83,7 +86,7 @@ internal sealed class IsolatedPaperTestConnection : IAsyncDisposable
         if(raw is null || raw.Length is <2 or >8192)throw Invalid();
         using var document=JsonDocument.Parse(raw);var x=document.RootElement;
         if(!x.GetProperty("tls").GetBoolean() || x.GetProperty("ownsDatabase").GetBoolean() ||
-            x.GetProperty("unsafeMembership").GetBoolean())throw Invalid();
+            x.GetProperty("unsafeMembership").GetBoolean() || x.GetProperty("unsafeSchemaAuthority").GetBoolean())throw Invalid();
         return new(x.GetProperty("systemIdentifier").GetString()!,x.GetProperty("databaseOid").GetUInt32(),
             x.GetProperty("roleOid").GetUInt32(),x.GetProperty("database").GetString()!,
             x.GetProperty("sessionUser").GetString()!,x.GetProperty("currentUser").GetString()!,

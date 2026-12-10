@@ -1,6 +1,6 @@
 {
   "status": "AUTHOR dependency audit; Phase5 INCOMPLETE; no accepted review repeated",
-  "canonical_matrix_sha256": "53ed0c35c6b7310b48593f40096f57cca1ec84b25e4b1ef3cd019aa98906e639",
+  "canonical_matrix_sha256": "bfb9b22033eeaa4f189d782ee61ac3c6d805be6290d0c86147a270a58c6c3363",
   "counts": {
     "original": 878,
     "previous_child_records": 6,
@@ -103,14 +103,131 @@
     },
     {
       "id": "T1-CONNECTED",
-      "status": "T2_bounded_independently_accepted",
+      "status": "historical_bounded_pass_current_source_remediation_pending",
       "requires": [
         "T1-R1",
         "DB-AUTH"
       ],
       "source": "T1 fields8/14; T1-R1 fields8/14",
       "meaning": "AUTHOR Debug/Release focused9/full2360/actualPG15 native0 each; all2351 historical identities preserved; independent T2 acceptance pending.",
-      "latest_source": "docs/PHASE5_FINAL_MASTER_AUTHORIZATION_20261208.md; docs/G02_M06_A4_R1_ABORT_D1_INDEPENDENT_ACCEPTANCE.md"
+      "latest_source": "docs/PHASE5_FINAL_MASTER_AUTHORIZATION_20261208.md; docs/G02_M06_A4_R1_ABORT_D1_INDEPENDENT_ACCEPTANCE.md",
+      "source_revision_history": [
+        {
+          "prior_status": "T2_bounded_independently_accepted",
+          "prior_meaning": "AUTHOR Debug/Release focused9/full2360/actualPG15 native0 each; all2351 historical identities preserved; independent T2 acceptance pending.",
+          "historical_acceptance_preserved": true,
+          "current_author_revision": "M06 source self-review remediation 20261209 R1"
+        }
+      ],
+      "current_author_revision": {
+        "id": "M06 source self-review remediation 20261209 R1",
+        "official_mission": "TC-EX-G02-M06",
+        "utc": "2026-12-09T20:01:52.119767+00:00",
+        "status": "AUTHOR VERIFIED; NEW SOURCE INDEPENDENT DISPOSITION PENDING",
+        "findings": [
+          "M06-SR-01",
+          "M06-SR-02"
+        ],
+        "report": "docs/G02_M06_ENGINEERING_SELF_REVIEW_20261209.md",
+        "evidence_root": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-m06-selfreview-01a25b8a",
+        "source_test_hashes": [
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs",
+            "sha256": "0cde8ce3dc5d15c1a0beef36f3e2985211a4a8023d9f0dfe8d2c17fb316a470e"
+          },
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+            "sha256": "5320ebb98a58be55d7f125447bad60fd199173204fbd8b59042a8d01c0598d87"
+          },
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+            "sha256": "297a3998883cdacf60af356c2742321d478764be38fe53bc74d47f67bf1a2f24"
+          },
+          {
+            "path": "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
+            "sha256": "5a05a8d9b85aec5fd4f2a48323d370aa1edc5f10bf5675b7dedccb18301e12ce"
+          },
+          {
+            "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionRollbackAdmissionPostgresTests.cs",
+            "sha256": "9dd19eec5907beb32ca3a174d143739db2ae2800b1b7dff59d4a3840d5ce0e59"
+          },
+          {
+            "path": "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs",
+            "sha256": "83a4a6ac6795198f05aa67724733db6ba64fcf32a64e52d684d1f06abd74d093"
+          }
+        ],
+        "author_each_configuration": {
+          "build_native_exit": 0,
+          "warnings": 0,
+          "errors": 0,
+          "unit": 25,
+          "actual_postgres": 24,
+          "failed": 0,
+          "skipped": 0,
+          "source_drift": 0
+        },
+        "historical_red_counts": [
+          8,
+          6
+        ],
+        "restricted_experiments_run": false,
+        "full_m06_accepted": false,
+        "phase5": "INCOMPLETE",
+        "new_top_level_phase": false
+      },
+      "author_revision_history": [
+        {
+          "utc": "2026-12-09T22:01:05.832250+00:00",
+          "official_mission": "TC-EX-G02-M06",
+          "revision": "M06-SR-01 R2",
+          "status": "AUTHOR VERIFIED; independent disposition PENDING",
+          "finding": "P2 M06-SR01-IR-01",
+          "independent_report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
+          "report": "docs/G02_M06_SR01_R2_REMEDIATION_20261210.md",
+          "source_test_hashes": [
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+              "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+              "bytes": 18304
+            },
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+              "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+              "bytes": 12345
+            },
+            {
+              "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+              "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+              "bytes": 8531
+            }
+          ],
+          "sr02": "INDEPENDENT PASS ONLY; three files exact",
+          "sec07_r2": "bounded independent PASS; source exact",
+          "each_configuration": {
+            "unit": 15,
+            "actual_postgres": 21,
+            "failed": 0,
+            "skipped": 0,
+            "source_drift": 0
+          },
+          "restricted_experiments_run": false,
+          "full_m06_accepted": false
+        }
+      ],
+      "bounded_scope_acceptances": [
+        {
+          "scope": "M06-SR-02 ONLY",
+          "verdict": "INDEPENDENT PASS",
+          "reviewer": "01a23df8-bd13-7ee0-a829-6779d317433c",
+          "report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
+          "sha256": "2c00b74b9438e5565af7d65dd4ef52dc02c6e1a8556dbd67e756a16e57c78da9",
+          "source_paths": [
+            "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs",
+            "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
+            "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs"
+          ]
+        }
+      ]
     },
     {
       "id": "M06-DURABLE",
@@ -144,10 +261,19 @@
       "source": "Original M06 mission fields6/11/13/14",
       "meaning": "Required full nonauthor M06 acceptance; source-only PASS cannot satisfy durability or owner gates.",
       "current_remaining_gates": [
-        "Restricted mandatory proof-failure experiments remain prohibited/unverified",
-        "Complete original M06 independent verdict and exact selected local policy/evidence reconciliation"
+        "Independent source-specific disposition of M06-SR-01 R2",
+        "Preserve bounded independently accepted SR02 source",
+        "Legitimate human disposition of restricted mandatory evidence gap M06-EVID-IR-01",
+        "Complete original M06 requirement/selected policy/evidence reconciliation and explicit full mission nonauthor verdict"
       ],
-      "reconciliation": "docs/PHASE5_M06_FULL_ACCEPTANCE_RECONCILIATION_20261209.md"
+      "reconciliation": "docs/PHASE5_M06_FULL_ACCEPTANCE_RECONCILIATION_20261209.md",
+      "gate_history": [
+        [
+          "Restricted mandatory proof-failure experiments remain prohibited/unverified",
+          "Complete original M06 independent verdict and exact selected local policy/evidence reconciliation",
+          "Independent exact-source disposition of M06-SR-01/SR-02 current remediation; original security evidence and complete mission verdict still mandatory"
+        ]
+      ]
     },
     {
       "id": "RECOVERY-AUTH",
@@ -409,7 +535,7 @@
     },
     {
       "id": "A6",
-      "status": "bounded_independently_accepted_restricted_experiment_unverified",
+      "status": "historical_bounded_pass_current_source_remediation_pending",
       "requires": [
         "M06-APP",
         "T1-CONNECTED",
@@ -449,11 +575,114 @@
           "security_block": "Malformed-seal/replay/old-observation/failed-proof restricted schedules experimentally unverified; no alternative reproduction permitted. Full M06 remains unaccepted.",
           "release": "COMPLETE/RELEASED; reviewer stopped owned cluster and released sole slot"
         }
+      ],
+      "source_revision_history": [
+        {
+          "prior_status": "bounded_independently_accepted_restricted_experiment_unverified",
+          "prior_meaning": "PASS — M06-A6-R1 ONLY; reviewed source/allowed16 PostgreSQL/11 offline per configuration. Restricted failures experimentally unverified; full M06 NOT ACCEPTED.",
+          "historical_acceptance_preserved": true,
+          "current_author_revision": "M06 source self-review remediation 20261209 R1"
+        }
+      ],
+      "current_author_revision": {
+        "id": "M06 source self-review remediation 20261209 R1",
+        "official_mission": "TC-EX-G02-M06",
+        "utc": "2026-12-09T20:01:52.119767+00:00",
+        "status": "AUTHOR VERIFIED; NEW SOURCE INDEPENDENT DISPOSITION PENDING",
+        "findings": [
+          "M06-SR-01",
+          "M06-SR-02"
+        ],
+        "report": "docs/G02_M06_ENGINEERING_SELF_REVIEW_20261209.md",
+        "evidence_root": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-m06-selfreview-01a25b8a",
+        "source_test_hashes": [
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs",
+            "sha256": "0cde8ce3dc5d15c1a0beef36f3e2985211a4a8023d9f0dfe8d2c17fb316a470e"
+          },
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+            "sha256": "5320ebb98a58be55d7f125447bad60fd199173204fbd8b59042a8d01c0598d87"
+          },
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+            "sha256": "297a3998883cdacf60af356c2742321d478764be38fe53bc74d47f67bf1a2f24"
+          },
+          {
+            "path": "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
+            "sha256": "5a05a8d9b85aec5fd4f2a48323d370aa1edc5f10bf5675b7dedccb18301e12ce"
+          },
+          {
+            "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionRollbackAdmissionPostgresTests.cs",
+            "sha256": "9dd19eec5907beb32ca3a174d143739db2ae2800b1b7dff59d4a3840d5ce0e59"
+          },
+          {
+            "path": "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs",
+            "sha256": "83a4a6ac6795198f05aa67724733db6ba64fcf32a64e52d684d1f06abd74d093"
+          }
+        ],
+        "author_each_configuration": {
+          "build_native_exit": 0,
+          "warnings": 0,
+          "errors": 0,
+          "unit": 25,
+          "actual_postgres": 24,
+          "failed": 0,
+          "skipped": 0,
+          "source_drift": 0
+        },
+        "historical_red_counts": [
+          8,
+          6
+        ],
+        "restricted_experiments_run": false,
+        "full_m06_accepted": false,
+        "phase5": "INCOMPLETE",
+        "new_top_level_phase": false
+      },
+      "author_revision_history": [
+        {
+          "utc": "2026-12-09T22:01:05.832250+00:00",
+          "official_mission": "TC-EX-G02-M06",
+          "revision": "M06-SR-01 R2",
+          "status": "AUTHOR VERIFIED; independent disposition PENDING",
+          "finding": "P2 M06-SR01-IR-01",
+          "independent_report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
+          "report": "docs/G02_M06_SR01_R2_REMEDIATION_20261210.md",
+          "source_test_hashes": [
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+              "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+              "bytes": 18304
+            },
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+              "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+              "bytes": 12345
+            },
+            {
+              "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+              "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+              "bytes": 8531
+            }
+          ],
+          "sr02": "INDEPENDENT PASS ONLY; three files exact",
+          "sec07_r2": "bounded independent PASS; source exact",
+          "each_configuration": {
+            "unit": 15,
+            "actual_postgres": 21,
+            "failed": 0,
+            "skipped": 0,
+            "source_drift": 0
+          },
+          "restricted_experiments_run": false,
+          "full_m06_accepted": false
+        }
       ]
     },
     {
       "id": "A7",
-      "status": "accepted_bounded",
+      "status": "historical_bounded_pass_current_source_remediation_pending",
       "requires": [
         "A6",
         "M06-APP",
@@ -465,6 +694,109 @@
         {
           "report_sha256": "ea98cdd926c3443cebd83f883e97d7f488c2e8735872aa05fef7c63710b28cfe",
           "verdict": "PASS ONLY"
+        }
+      ],
+      "source_revision_history": [
+        {
+          "prior_status": "accepted_bounded",
+          "prior_meaning": "Private one-use invocation/full genuine rollback/atomic completion/lifecycle disposal implemented and corrected. Current Debug/Release full-unit2378/focused18/connected52 pass; additional forced40001/40P01 and57014 actual probes pass without retry/fabricated Abort. All eight real fault/ACK modes have separate Debug/Release evidence with exact source manifests; original Debug prior-source runs are not relabelled current-source. UNKNOWN/Held/no replacement permit/original work/deadline/attempt preserved. Two abandoned author probes safely recorded InfrastructureFailure; final audit zero Charged/unheldUNKNOWN/active transactions. Independent A7/full-M06 acceptance pending.",
+          "historical_acceptance_preserved": true,
+          "current_author_revision": "M06 source self-review remediation 20261209 R1"
+        }
+      ],
+      "current_author_revision": {
+        "id": "M06 source self-review remediation 20261209 R1",
+        "official_mission": "TC-EX-G02-M06",
+        "utc": "2026-12-09T20:01:52.119767+00:00",
+        "status": "AUTHOR VERIFIED; NEW SOURCE INDEPENDENT DISPOSITION PENDING",
+        "findings": [
+          "M06-SR-01",
+          "M06-SR-02"
+        ],
+        "report": "docs/G02_M06_ENGINEERING_SELF_REVIEW_20261209.md",
+        "evidence_root": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-m06-selfreview-01a25b8a",
+        "source_test_hashes": [
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs",
+            "sha256": "0cde8ce3dc5d15c1a0beef36f3e2985211a4a8023d9f0dfe8d2c17fb316a470e"
+          },
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+            "sha256": "5320ebb98a58be55d7f125447bad60fd199173204fbd8b59042a8d01c0598d87"
+          },
+          {
+            "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+            "sha256": "297a3998883cdacf60af356c2742321d478764be38fe53bc74d47f67bf1a2f24"
+          },
+          {
+            "path": "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
+            "sha256": "5a05a8d9b85aec5fd4f2a48323d370aa1edc5f10bf5675b7dedccb18301e12ce"
+          },
+          {
+            "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionRollbackAdmissionPostgresTests.cs",
+            "sha256": "9dd19eec5907beb32ca3a174d143739db2ae2800b1b7dff59d4a3840d5ce0e59"
+          },
+          {
+            "path": "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs",
+            "sha256": "83a4a6ac6795198f05aa67724733db6ba64fcf32a64e52d684d1f06abd74d093"
+          }
+        ],
+        "author_each_configuration": {
+          "build_native_exit": 0,
+          "warnings": 0,
+          "errors": 0,
+          "unit": 25,
+          "actual_postgres": 24,
+          "failed": 0,
+          "skipped": 0,
+          "source_drift": 0
+        },
+        "historical_red_counts": [
+          8,
+          6
+        ],
+        "restricted_experiments_run": false,
+        "full_m06_accepted": false,
+        "phase5": "INCOMPLETE",
+        "new_top_level_phase": false
+      },
+      "author_revision_history": [
+        {
+          "utc": "2026-12-09T22:01:05.832250+00:00",
+          "official_mission": "TC-EX-G02-M06",
+          "revision": "M06-SR-01 R2",
+          "status": "AUTHOR VERIFIED; independent disposition PENDING",
+          "finding": "P2 M06-SR01-IR-01",
+          "independent_report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
+          "report": "docs/G02_M06_SR01_R2_REMEDIATION_20261210.md",
+          "source_test_hashes": [
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+              "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+              "bytes": 18304
+            },
+            {
+              "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+              "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+              "bytes": 12345
+            },
+            {
+              "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+              "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+              "bytes": 8531
+            }
+          ],
+          "sr02": "INDEPENDENT PASS ONLY; three files exact",
+          "sec07_r2": "bounded independent PASS; source exact",
+          "each_configuration": {
+            "unit": 15,
+            "actual_postgres": 21,
+            "failed": 0,
+            "skipped": 0,
+            "source_drift": 0
+          },
+          "restricted_experiments_run": false,
+          "full_m06_accepted": false
         }
       ]
     },
@@ -514,13 +846,13 @@
     },
     {
       "id": "API-RUNTIME",
-      "status": "r1_request_changes_r2_author_verified_independent_pending",
+      "status": "independently_accepted_bounded_r2",
       "requires": [
         "FOUNDATION",
         "DB-AUTH"
       ],
       "source": "docs/G02_SEC07_API_RUNTIME_GUARD_ASSIGNMENT.md",
-      "meaning": "P2 schema-name privilege blind spot author-corrected; Debug/Release18offline+22actualPG+2API/native0 verified. R1 REQUEST CHANGES preserved; R2 genuine independent disposition pending.",
+      "meaning": "Genuine same-reviewer R2-only PASS/P2 resolution on exact four-file source; full SEC07/M06/M11 not accepted.",
       "prior_revision_history": [
         {
           "id": "API-RUNTIME",
@@ -531,9 +863,44 @@
           ],
           "source": "docs/G02_SEC07_API_RUNTIME_GUARD_ASSIGNMENT.md",
           "meaning": "Production implemented, critically reviewed/corrected and AUTHOR final r7 Debug/Release18offline+7PG+2API/native0 verified; all89/catalog exact, normal owned stop; independent acceptance pending."
+        },
+        {
+          "id": "API-RUNTIME",
+          "status": "r1_request_changes_r2_author_verified_independent_pending",
+          "requires": [
+            "FOUNDATION",
+            "DB-AUTH"
+          ],
+          "source": "docs/G02_SEC07_API_RUNTIME_GUARD_ASSIGNMENT.md",
+          "meaning": "P2 schema-name privilege blind spot author-corrected; Debug/Release18offline+22actualPG+2API/native0 verified. R1 REQUEST CHANGES preserved; R2 genuine independent disposition pending.",
+          "current_revision": "G02-SEC07-RUNTIME-R2"
         }
       ],
-      "current_revision": "G02-SEC07-RUNTIME-R2"
+      "current_revision": "G02-SEC07-RUNTIME-R2",
+      "independent_acceptance": {
+        "utc": "2026-12-09T20:01:52.119767+00:00",
+        "scope": "G02-SEC07-RUNTIME-R2 ONLY",
+        "verdict": "PASS — G02-SEC07-RUNTIME-R2 ONLY",
+        "finding": "P2 SEC07-RUNTIME-IR-01",
+        "disposition": "RESOLVED FOR EXACT REVIEWED R2 SOURCE",
+        "report": "C:/Users/Tarahan/Documents/Codex/2026-12-09/tc-sec07-r2-review-01a23df8/SEC07_R2_INDEPENDENT_REVIEW.md",
+        "report_sha256": "064e7e2f6085c17d059c11ec1f831cdc4311d18a4b5e695485f6c86032e8fe8c",
+        "reviewer": "01a23df8-bd13-7ee0-a829-6779d317433c",
+        "source_identities_sha256": "22990494629b2e1b2e24f689598f3cbe1841dcb147c2a1f799627452a5246cf3",
+        "independently_executed_each_configuration": {
+          "build_native_exit": 0,
+          "unit": 18,
+          "integration": 28,
+          "actual_pg": 26,
+          "api": 2,
+          "failed": 0,
+          "skipped": 0,
+          "source_drift": 0
+        },
+        "all_four_reviewed_files_still_exact": true,
+        "full_m06_accepted": false,
+        "full_sec07_accepted": false
+      }
     }
   ],
   "requirements": [
@@ -19253,7 +19620,7 @@
         "API-RUNTIME"
       ],
       "current_gate_states": {
-        "API-RUNTIME": "r1_request_changes_r2_author_verified_independent_pending"
+        "API-RUNTIME": "independently_accepted_bounded_r2"
       },
       "acceptance": "R1 REQUEST CHANGES; R2 author verified, human-manual same-reviewer PASS pending",
       "current_status": "r1_request_changes_r2_author_verified_independent_pending"
@@ -19501,6 +19868,18 @@
       "revision": "M06-A5-A6-A8-R1",
       "status": "bounded_PASS_full_M06_NOT_ACCEPTED",
       "report_sha256": "db7dba797ef01fd0e306659cad424df908f7e7621565b0e35e5c50cd17c8619c"
+    },
+    {
+      "scope": "M06-SR-02 ONLY",
+      "verdict": "INDEPENDENT PASS",
+      "reviewer": "01a23df8-bd13-7ee0-a829-6779d317433c",
+      "report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
+      "sha256": "2c00b74b9438e5565af7d65dd4ef52dc02c6e1a8556dbd67e756a16e57c78da9",
+      "source_paths": [
+        "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs",
+        "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
+        "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs"
+      ]
     }
   ],
   "current_scope_assessments": [
@@ -19511,6 +19890,23 @@
       "restricted_experiment_verified": false,
       "selected_local_policy": "G02_OWNER_DECISION_PACKAGE.md; production numbers remain unapproved",
       "new_independent_prerequisite": "G02-SEC07-RUNTIME-R1"
+    },
+    {
+      "utc": "2026-12-09T20:01:52.119767+00:00",
+      "source": "docs/G02_M06_ENGINEERING_SELF_REVIEW_20261209.md",
+      "sec07_r2": "bounded independent PASS; source exact",
+      "m06_current_source": "new author corrections independent pending",
+      "full_m06_accepted": false,
+      "restricted_experiment_verified": false,
+      "phase5": "INCOMPLETE"
+    },
+    {
+      "source": "docs/G02_M06_SR01_R2_REMEDIATION_20261210.md",
+      "sr01": "R2 AUTHOR verified; independent pending",
+      "sr02": "bounded independently accepted; source exact",
+      "full_m06_accepted": false,
+      "restricted_experiment_verified": false,
+      "phase5": "INCOMPLETE"
     }
   ],
   "review_history": [
@@ -19534,6 +19930,30 @@
       "author_r7_inspected_only": true,
       "full_m06_accepted": false,
       "slot": "explicitly RELEASED after all reviewer operations"
+    },
+    {
+      "utc": "2026-12-09T20:01:52.119767+00:00",
+      "scope": "G02-SEC07-RUNTIME-R2 ONLY",
+      "verdict": "PASS — G02-SEC07-RUNTIME-R2 ONLY",
+      "finding": "P2 SEC07-RUNTIME-IR-01",
+      "disposition": "RESOLVED FOR EXACT REVIEWED R2 SOURCE",
+      "report": "C:/Users/Tarahan/Documents/Codex/2026-12-09/tc-sec07-r2-review-01a23df8/SEC07_R2_INDEPENDENT_REVIEW.md",
+      "report_sha256": "064e7e2f6085c17d059c11ec1f831cdc4311d18a4b5e695485f6c86032e8fe8c",
+      "reviewer": "01a23df8-bd13-7ee0-a829-6779d317433c",
+      "source_identities_sha256": "22990494629b2e1b2e24f689598f3cbe1841dcb147c2a1f799627452a5246cf3",
+      "independently_executed_each_configuration": {
+        "build_native_exit": 0,
+        "unit": 18,
+        "integration": 28,
+        "actual_pg": 26,
+        "api": 2,
+        "failed": 0,
+        "skipped": 0,
+        "source_drift": 0
+      },
+      "all_four_reviewed_files_still_exact": true,
+      "full_m06_accepted": false,
+      "full_sec07_accepted": false
     }
   ],
   "master_continuation_20261209": {
@@ -19564,5 +19984,100 @@
     "git_staged": 0,
     "committed_or_pushed": false,
     "schedule_changes": 0
-  }
+  },
+  "author_source_revision_history": [
+    {
+      "id": "M06 source self-review remediation 20261209 R1",
+      "official_mission": "TC-EX-G02-M06",
+      "utc": "2026-12-09T20:01:52.119767+00:00",
+      "status": "AUTHOR VERIFIED; NEW SOURCE INDEPENDENT DISPOSITION PENDING",
+      "findings": [
+        "M06-SR-01",
+        "M06-SR-02"
+      ],
+      "report": "docs/G02_M06_ENGINEERING_SELF_REVIEW_20261209.md",
+      "evidence_root": "C:\\Users\\Tarahan\\Documents\\Codex\\2026-12-09\\tc-m06-selfreview-01a25b8a",
+      "source_test_hashes": [
+        {
+          "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedPaperTestConnection.cs",
+          "sha256": "0cde8ce3dc5d15c1a0beef36f3e2985211a4a8023d9f0dfe8d2c17fb316a470e"
+        },
+        {
+          "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+          "sha256": "5320ebb98a58be55d7f125447bad60fd199173204fbd8b59042a8d01c0598d87"
+        },
+        {
+          "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+          "sha256": "297a3998883cdacf60af356c2742321d478764be38fe53bc74d47f67bf1a2f24"
+        },
+        {
+          "path": "tests/TradeCore.UnitTests/IsolatedPaperTestConnectionTests.cs",
+          "sha256": "5a05a8d9b85aec5fd4f2a48323d370aa1edc5f10bf5675b7dedccb18301e12ce"
+        },
+        {
+          "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionRollbackAdmissionPostgresTests.cs",
+          "sha256": "9dd19eec5907beb32ca3a174d143739db2ae2800b1b7dff59d4a3840d5ce0e59"
+        },
+        {
+          "path": "tests/TradeCore.IntegrationTests/IsolatedM06SchemaAdmissionPostgresTests.cs",
+          "sha256": "83a4a6ac6795198f05aa67724733db6ba64fcf32a64e52d684d1f06abd74d093"
+        }
+      ],
+      "author_each_configuration": {
+        "build_native_exit": 0,
+        "warnings": 0,
+        "errors": 0,
+        "unit": 25,
+        "actual_postgres": 24,
+        "failed": 0,
+        "skipped": 0,
+        "source_drift": 0
+      },
+      "historical_red_counts": [
+        8,
+        6
+      ],
+      "restricted_experiments_run": false,
+      "full_m06_accepted": false,
+      "phase5": "INCOMPLETE",
+      "new_top_level_phase": false
+    },
+    {
+      "utc": "2026-12-09T22:01:05.832250+00:00",
+      "official_mission": "TC-EX-G02-M06",
+      "revision": "M06-SR-01 R2",
+      "status": "AUTHOR VERIFIED; independent disposition PENDING",
+      "finding": "P2 M06-SR01-IR-01",
+      "independent_report": "docs/G02_M06_CURRENT_INDEPENDENT_REVIEW_20261210.md",
+      "report": "docs/G02_M06_SR01_R2_REMEDIATION_20261210.md",
+      "source_test_hashes": [
+        {
+          "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionAttempt.cs",
+          "sha256": "4e2428cc463a35a54847273e143cb261ba05073f745f26f7b942a224657e48f4",
+          "bytes": 18304
+        },
+        {
+          "path": "src/TradeCore.Infrastructure/Persistence/G02/IsolatedRetentionOutcome.cs",
+          "sha256": "4452aa04226fc315d8fd6a3bf73c9819509bc2bd035446be8fe89f518bae0990",
+          "bytes": 12345
+        },
+        {
+          "path": "tests/TradeCore.IntegrationTests/IsolatedRetentionOperationalAdmissionPostgresTests.cs",
+          "sha256": "71cc13c7a8c8fc5cd87447bbc81da67d796604523c8a9e2ba570774a65535c05",
+          "bytes": 8531
+        }
+      ],
+      "sr02": "INDEPENDENT PASS ONLY; three files exact",
+      "sec07_r2": "bounded independent PASS; source exact",
+      "each_configuration": {
+        "unit": 15,
+        "actual_postgres": 21,
+        "failed": 0,
+        "skipped": 0,
+        "source_drift": 0
+      },
+      "restricted_experiments_run": false,
+      "full_m06_accepted": false
+    }
+  ]
 }

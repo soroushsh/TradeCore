@@ -24,6 +24,11 @@ internal static class IsolatedRetentionAttempt
         private int consumed,finished,noPrior,staged,replay,completionAttempt,rollbackAcknowledged,disposed;
         private OneUsePermit(RetentionAttemptStart original)=>this.original=original;
 
+        // Immutable scope DATA for this live invocation's request admission,
+        // never rollback evidence or a way to restore the private capability.
+        internal TrustedRetentionResolutionIdentity OriginalIdentityData=>new(original.Context.Owner,
+            original.Context.Principal,original.Context.Deployment,original.Context.Writer);
+
         internal static async Task<ChargeResult> ChargeNewAsync(IsolatedPaperTestConnection operational,RetentionAttemptStart start,
             CancellationToken cancellationToken=default)
         {
@@ -94,14 +99,60 @@ internal static class IsolatedRetentionAttempt
             finally {lifecycle.Release();}
         }
 
-        internal async Task<RetentionAttemptStart> AcknowledgeWholeRollbackAsync(CancellationToken cancellationToken=default)
+        internal Task<RetentionAttemptStart> AcknowledgeWholeRollbackAsync(CancellationToken cancellationToken=default)
+            =>AcknowledgeWholeRollbackCoreAsync(null,null,null,cancellationToken);
+
+        internal Task<RetentionAttemptStart> AcknowledgeWholeRollbackForObservationAsync(IsolatedPaperTestConnection operational,
+            NpgsqlTransaction operationalTransaction,TrustedRetentionResolutionIdentity current,CancellationToken cancellationToken)
+        {
+            ArgumentNullException.ThrowIfNull(operational);ArgumentNullException.ThrowIfNull(operationalTransaction);
+            ArgumentNullException.ThrowIfNull(current);
+            return AcknowledgeWholeRollbackCoreAsync(operational,operationalTransaction,current,cancellationToken);
+        }
+
+        private async Task<RetentionAttemptStart> AcknowledgeWholeRollbackCoreAsync(IsolatedPaperTestConnection? operational,
+            NpgsqlTransaction? operationalTransaction,TrustedRetentionResolutionIdentity? current,CancellationToken cancellationToken)
         {
             await lifecycle.WaitAsync(CancellationToken.None);
             try
             {
             if(Volatile.Read(ref finished)!=1 || Volatile.Read(ref noPrior)!=1 || Volatile.Read(ref replay)!=0 ||
                 Volatile.Read(ref completionAttempt)==1 || Volatile.Read(ref disposed)!=0 || financial is null || transaction is null)throw Invalid();
+            if(operational is not null)
+            {
+                if(current!=OriginalIdentityData || operationalTransaction is null)throw Invalid();
+                await IsolatedRetentionOutcome.RequireRollbackObserverAsync(operational,operationalTransaction,cancellationToken);
+            }
             if(Volatile.Read(ref rollbackAcknowledged)==1)return original;
+            if(operational is not null)
+            {
+                // Dispatch already holds this original's authority/account locks.
+                // Recheck on their owning transaction, never wait on those locks
+                // from the operational connection before releasing finance.
+                await financial.VerifyAsync(transaction,cancellationToken);
+                const string savepoint="m06_rollback_authorization";
+                await transaction.SaveAsync(savepoint,cancellationToken);
+                try
+                {
+                    await using var query=new NpgsqlCommand("SELECT tc_finance.retention_attempt_authority_v1(@u,@a,@v)::text",financial.Connection,transaction);
+                    AddOriginal(query,original);
+                    using var authority=JsonDocument.Parse((string?)await query.ExecuteScalarAsync(cancellationToken) ?? throw Invalid());
+                    var value=authority.RootElement;var context=original.Context;
+                    if(value.GetProperty("principal").GetGuid()!=context.Principal || value.GetProperty("deployment").GetGuid()!=context.Deployment ||
+                        value.GetProperty("writer").GetGuid()!=context.Writer || value.GetProperty("generation").GetGuid()!=context.Generation ||
+                        value.GetProperty("grant").GetGuid()!=context.Grant || value.GetProperty("fence").GetString()!=context.Fence.ToString(System.Globalization.CultureInfo.InvariantCulture))throw Invalid();
+                    await transaction.ReleaseAsync(savepoint,cancellationToken);
+                }
+                catch
+                {
+                    // A known authority denial must not abort the original staged
+                    // transaction or consume its sole completion. No whole rollback
+                    // evidence is created by restoring this read-only savepoint.
+                    await transaction.RollbackAsync(savepoint,CancellationToken.None);
+                    await transaction.ReleaseAsync(savepoint,CancellationToken.None);
+                    throw;
+                }
+            }
             if(!ReferenceEquals(transaction.Connection,financial.Connection) || Interlocked.CompareExchange(ref completionAttempt,2,0)!=0)throw Invalid();
             await transaction.RollbackAsync(cancellationToken);
             Volatile.Write(ref rollbackAcknowledged,1);return original;
